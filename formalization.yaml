@@ -30,13 +30,12 @@ sources:
 - title: Saving profiles of escaping fires on lattice boxes
   authors:
   - Tyler B. Hughes
-  id: https://mathdiscoveries.org/results/firefighting-saving-profiles-on-lattice-boxes
+  id: "https://doi.org/10.5281/zenodo.25722401"
   type: paper
-  location: https://mathdiscoveries.org/results/firefighting-saving-profiles-on-lattice-boxes
+  location: "https://doi.org/10.5281/zenodo.25722401"
   relationship: formalizes
   author_endorsement: participated
-  note: Companion paper with the written proof. The package formalizes its results in seven compared theorems.
-    Generated and checked by AI systems. No human mathematician has yet refereed the proof.
+  note: "Companion paper with the written proof. The package formalizes its results in seven compared theorems. Generated and checked by AI systems. No human mathematician has yet refereed the proof. Companion page: https://mathdiscoveries.org/results/firefighting-saving-profiles-on-lattice-boxes."
 - title: Firefighting with a distance-based restriction
   authors:
   - Andrea C. Burgess
