@@ -1,0 +1,32 @@
+{
+  "checks": [
+    {
+      "detail": "",
+      "name": "unit_slab",
+      "ok": true
+    }
+  ],
+  "input_params": [],
+  "schema": "paper-numbers-v1",
+  "tables": {},
+  "values": {
+    "slabdenominator": {
+      "auxiliary": false,
+      "key": "slabdenominator",
+      "note": "Reduced denominator",
+      "ratio": null,
+      "raw": "24",
+      "tex": "24",
+      "word": "twenty-four"
+    },
+    "slabnumerator": {
+      "auxiliary": false,
+      "key": "slabnumerator",
+      "note": "Reduced numerator",
+      "ratio": null,
+      "raw": "13",
+      "tex": "13",
+      "word": "thirteen"
+    }
+  }
+}
