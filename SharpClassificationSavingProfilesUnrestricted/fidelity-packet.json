@@ -1,0 +1,768 @@
+{
+  "definitions": [
+    {
+      "kind": "def",
+      "name": "SharpClassificationSavingProfilesUnrestricted.Adj",
+      "type": "{d : ℕ} →\n  SharpClassificationSavingProfilesUnrestricted.Vertex d → SharpClassificationSavingProfilesUnrestricted.Vertex d → Prop",
+      "value": "fun {d : ℕ} (v w : SharpClassificationSavingProfilesUnrestricted.Vertex d) =>\n  ∃ (i : Fin d), (v i + 1 = w i ∨ w i + 1 = v i) ∧ ∀ (j : Fin d), j ≠ i → v j = w j"
+    },
+    {
+      "constructors": [
+        {
+          "arguments": [
+            {
+              "binder": "explicit",
+              "name": "scale_pos",
+              "type": "∀ (n : ℕ), 1 ≤ n → 0 < M n"
+            },
+            {
+              "binder": "explicit",
+              "name": "scale_tendsto",
+              "type": "Filter.Tendsto M Filter.atTop Filter.atTop"
+            },
+            {
+              "binder": "explicit",
+              "name": "scale_small",
+              "type": "(fun (n : ℕ) => ↑n * M n) =o[Filter.atTop] fun (n : ℕ) => ↑(SharpClassificationSavingProfilesUnrestricted.box (N n)).card",
+              "type_typed": "(fun (n : ℕ) => (↑n : ℝ) * M n) =o[Filter.atTop] fun (n : ℕ) => (↑(SharpClassificationSavingProfilesUnrestricted.box (N n)).card : ℝ)"
+            },
+            {
+              "binder": "explicit",
+              "name": "supply_tendsto",
+              "type": "∀ (u : ℝ), 0 ≤ u → Filter.Tendsto (fun (n : ℕ) => (∑ t ∈ Finset.range (⌊u * ↑n⌋₊ + 1), ↑(g n t)) / M n) Filter.atTop (nhds (F u))",
+              "type_typed": "∀ (u : ℝ), 0 ≤ u → Filter.Tendsto (fun (n : ℕ) => (∑ t ∈ Finset.range (⌊u * (↑n : ℝ)⌋₊ + 1), (↑(g n t) : ℝ)) / M n) Filter.atTop (nhds (F u))"
+            },
+            {
+              "binder": "explicit",
+              "name": "limit_continuous",
+              "type": "ContinuousOn F (Set.Ici 0)"
+            },
+            {
+              "binder": "explicit",
+              "name": "limit_monotone",
+              "type": "MonotoneOn F (Set.Ici 0)"
+            },
+            {
+              "binder": "explicit",
+              "name": "limit_zero",
+              "type": "F 0 = 0"
+            }
+          ],
+          "name": "SharpClassificationSavingProfilesUnrestricted.BudgetLimit.mk",
+          "type": "∀ {d : ℕ} {N : ℕ → Fin d → ℕ} {g : ℕ → ℕ → ℕ} {M : ℕ → ℝ} {F : ℝ → ℝ},\n  (∀ (n : ℕ), 1 ≤ n → 0 < M n) →\n    Filter.Tendsto M Filter.atTop Filter.atTop →\n      ((fun (n : ℕ) => ↑n * M n) =o[Filter.atTop] fun (n : ℕ) =>\n          ↑(SharpClassificationSavingProfilesUnrestricted.box (N n)).card) →\n        (∀ (u : ℝ),\n            0 ≤ u →\n              Filter.Tendsto (fun (n : ℕ) => (∑ t ∈ Finset.range (⌊u * ↑n⌋₊ + 1), ↑(g n t)) / M n) Filter.atTop\n                (nhds (F u))) →\n          ContinuousOn F (Set.Ici 0) →\n            MonotoneOn F (Set.Ici 0) → F 0 = 0 → SharpClassificationSavingProfilesUnrestricted.BudgetLimit N g M F"
+        }
+      ],
+      "fields": [
+        {
+          "binder": "explicit",
+          "name": "scale_pos",
+          "projection": "SharpClassificationSavingProfilesUnrestricted.BudgetLimit.scale_pos",
+          "type": "∀ (n : ℕ), 1 ≤ n → 0 < M n"
+        },
+        {
+          "binder": "explicit",
+          "name": "scale_tendsto",
+          "projection": "SharpClassificationSavingProfilesUnrestricted.BudgetLimit.scale_tendsto",
+          "type": "Filter.Tendsto M Filter.atTop Filter.atTop"
+        },
+        {
+          "binder": "explicit",
+          "name": "scale_small",
+          "projection": "SharpClassificationSavingProfilesUnrestricted.BudgetLimit.scale_small",
+          "type": "(fun (n : ℕ) => ↑n * M n) =o[Filter.atTop] fun (n : ℕ) => ↑(SharpClassificationSavingProfilesUnrestricted.box (N n)).card",
+          "type_typed": "(fun (n : ℕ) => (↑n : ℝ) * M n) =o[Filter.atTop] fun (n : ℕ) => (↑(SharpClassificationSavingProfilesUnrestricted.box (N n)).card : ℝ)"
+        },
+        {
+          "binder": "explicit",
+          "name": "supply_tendsto",
+          "projection": "SharpClassificationSavingProfilesUnrestricted.BudgetLimit.supply_tendsto",
+          "type": "∀ (u : ℝ), 0 ≤ u → Filter.Tendsto (fun (n : ℕ) => (∑ t ∈ Finset.range (⌊u * ↑n⌋₊ + 1), ↑(g n t)) / M n) Filter.atTop (nhds (F u))",
+          "type_typed": "∀ (u : ℝ), 0 ≤ u → Filter.Tendsto (fun (n : ℕ) => (∑ t ∈ Finset.range (⌊u * (↑n : ℝ)⌋₊ + 1), (↑(g n t) : ℝ)) / M n) Filter.atTop (nhds (F u))"
+        },
+        {
+          "binder": "explicit",
+          "name": "limit_continuous",
+          "projection": "SharpClassificationSavingProfilesUnrestricted.BudgetLimit.limit_continuous",
+          "type": "ContinuousOn F (Set.Ici 0)"
+        },
+        {
+          "binder": "explicit",
+          "name": "limit_monotone",
+          "projection": "SharpClassificationSavingProfilesUnrestricted.BudgetLimit.limit_monotone",
+          "type": "MonotoneOn F (Set.Ici 0)"
+        },
+        {
+          "binder": "explicit",
+          "name": "limit_zero",
+          "projection": "SharpClassificationSavingProfilesUnrestricted.BudgetLimit.limit_zero",
+          "type": "F 0 = 0"
+        }
+      ],
+      "kind": "structure",
+      "name": "SharpClassificationSavingProfilesUnrestricted.BudgetLimit",
+      "type": "{d : ℕ} → (ℕ → Fin d → ℕ) → (ℕ → ℕ → ℕ) → (ℕ → ℝ) → (ℝ → ℝ) → Prop"
+    },
+    {
+      "cast_targets": [
+        "Nat.cast : ℕ → ℝ"
+      ],
+      "kind": "def",
+      "name": "SharpClassificationSavingProfilesUnrestricted.Escaping",
+      "type": "{d : ℕ} →\n  (ℕ → Fin d → ℕ) →\n    (ℕ → SharpClassificationSavingProfilesUnrestricted.Vertex d) →\n      (ℕ → ℝ) → (ℕ → SharpClassificationSavingProfilesUnrestricted.Strategy d) → Prop",
+      "value": "fun {d : ℕ} (N : ℕ → Fin d → ℕ) (s : ℕ → SharpClassificationSavingProfilesUnrestricted.Vertex d) (M : ℕ → ℝ)\n    (σ : ℕ → SharpClassificationSavingProfilesUnrestricted.Strategy d) =>\n  ∃ (u : ℕ → ℕ),\n    ((fun (n : ℕ) => ↑(u n)) =o[Filter.atTop] fun (n : ℕ) => ↑n) ∧\n      Filter.Tendsto\n        (fun (n : ℕ) =>\n          ↑(SharpClassificationSavingProfilesUnrestricted.burning (N n) (s n) (σ n) (u n)).card /\n            (SharpClassificationSavingProfilesUnrestricted.firstScale (N n) (M n) * M n))\n        Filter.atTop Filter.atTop",
+      "value_typed": "fun {d : ℕ} (N : ℕ → Fin d → ℕ) (s : ℕ → SharpClassificationSavingProfilesUnrestricted.Vertex d) (M : ℕ → ℝ)\n    (σ : ℕ → SharpClassificationSavingProfilesUnrestricted.Strategy d) =>\n  ∃ (u : ℕ → ℕ),\n    ((fun (n : ℕ) => (↑(u n) : ℝ)) =o[Filter.atTop] fun (n : ℕ) => (↑n : ℝ)) ∧\n      Filter.Tendsto\n        (fun (n : ℕ) =>\n          (↑(SharpClassificationSavingProfilesUnrestricted.burning (N n) (s n) (σ n) (u n)).card : ℝ) /\n            (SharpClassificationSavingProfilesUnrestricted.firstScale (N n) (M n) * M n))\n        Filter.atTop Filter.atTop"
+    },
+    {
+      "kind": "def",
+      "name": "SharpClassificationSavingProfilesUnrestricted.IsCorner",
+      "type": "{d : ℕ} → (Fin d → ℝ) → (Fin d → ℝ) → Prop",
+      "value": "fun {d : ℕ} (a x : Fin d → ℝ) => ∀ (i : Fin d), x i = 0 ∨ x i = a i"
+    },
+    {
+      "constructors": [
+        {
+          "arguments": [
+            {
+              "binder": "explicit",
+              "name": "card_le",
+              "type": "∀ (t : ℕ), (σ t).card ≤ g t"
+            },
+            {
+              "binder": "explicit",
+              "name": "subset_box",
+              "type": "∀ (t : ℕ), σ t ⊆ SharpClassificationSavingProfilesUnrestricted.box N"
+            },
+            {
+              "binder": "explicit",
+              "name": "unburnt",
+              "type": "∀ (t : ℕ), ∀ v ∈ σ t, v ∉ SharpClassificationSavingProfilesUnrestricted.burning N s σ t"
+            },
+            {
+              "binder": "explicit",
+              "name": "undefended",
+              "type": "∀ (t t' : ℕ), t' < t → ∀ v ∈ σ t, v ∉ σ t'"
+            }
+          ],
+          "name": "SharpClassificationSavingProfilesUnrestricted.IsLegal.mk",
+          "type": "∀ {d : ℕ} {N : Fin d → ℕ} {s : SharpClassificationSavingProfilesUnrestricted.Vertex d} {g : ℕ → ℕ}\n  {σ : SharpClassificationSavingProfilesUnrestricted.Strategy d},\n  (∀ (t : ℕ), (σ t).card ≤ g t) →\n    (∀ (t : ℕ), σ t ⊆ SharpClassificationSavingProfilesUnrestricted.box N) →\n      (∀ (t : ℕ), ∀ v ∈ σ t, v ∉ SharpClassificationSavingProfilesUnrestricted.burning N s σ t) →\n        (∀ (t t' : ℕ), t' < t → ∀ v ∈ σ t, v ∉ σ t') → SharpClassificationSavingProfilesUnrestricted.IsLegal N s g σ"
+        }
+      ],
+      "fields": [
+        {
+          "binder": "explicit",
+          "name": "card_le",
+          "projection": "SharpClassificationSavingProfilesUnrestricted.IsLegal.card_le",
+          "type": "∀ (t : ℕ), (σ t).card ≤ g t"
+        },
+        {
+          "binder": "explicit",
+          "name": "subset_box",
+          "projection": "SharpClassificationSavingProfilesUnrestricted.IsLegal.subset_box",
+          "type": "∀ (t : ℕ), σ t ⊆ SharpClassificationSavingProfilesUnrestricted.box N"
+        },
+        {
+          "binder": "explicit",
+          "name": "unburnt",
+          "projection": "SharpClassificationSavingProfilesUnrestricted.IsLegal.unburnt",
+          "type": "∀ (t : ℕ), ∀ v ∈ σ t, v ∉ SharpClassificationSavingProfilesUnrestricted.burning N s σ t"
+        },
+        {
+          "binder": "explicit",
+          "name": "undefended",
+          "projection": "SharpClassificationSavingProfilesUnrestricted.IsLegal.undefended",
+          "type": "∀ (t t' : ℕ), t' < t → ∀ v ∈ σ t, v ∉ σ t'"
+        }
+      ],
+      "kind": "structure",
+      "name": "SharpClassificationSavingProfilesUnrestricted.IsLegal",
+      "type": "{d : ℕ} →\n  (Fin d → ℕ) →\n    SharpClassificationSavingProfilesUnrestricted.Vertex d →\n      (ℕ → ℕ) → SharpClassificationSavingProfilesUnrestricted.Strategy d → Prop"
+    },
+    {
+      "kind": "def",
+      "name": "SharpClassificationSavingProfilesUnrestricted.LegalSequence",
+      "type": "{d : ℕ} →\n  (ℕ → Fin d → ℕ) →\n    (ℕ → SharpClassificationSavingProfilesUnrestricted.Vertex d) →\n      (ℕ → ℕ → ℕ) → (ℕ → SharpClassificationSavingProfilesUnrestricted.Strategy d) → Prop",
+      "value": "fun {d : ℕ} (N : ℕ → Fin d → ℕ) (s : ℕ → SharpClassificationSavingProfilesUnrestricted.Vertex d) (g : ℕ → ℕ → ℕ)\n    (σ : ℕ → SharpClassificationSavingProfilesUnrestricted.Strategy d) =>\n  ∀ (n : ℕ), 1 ≤ n → SharpClassificationSavingProfilesUnrestricted.IsLegal (N n) (s n) (g n) (σ n)"
+    },
+    {
+      "constructors": [
+        {
+          "arguments": [
+            {
+              "binder": "explicit",
+              "name": "side_pos",
+              "type": "∀ (n : ℕ), 1 ≤ n → ∀ (i : Fin d), 0 < N n i"
+            },
+            {
+              "binder": "explicit",
+              "name": "side_tendsto",
+              "type": "∀ (i : Fin d), Filter.Tendsto (fun (n : ℕ) => ↑(N n i) / ↑n) Filter.atTop (nhds (a i))",
+              "type_typed": "∀ (i : Fin d), Filter.Tendsto (fun (n : ℕ) => (↑(N n i) : ℝ) / (↑n : ℝ)) Filter.atTop (nhds (a i))"
+            },
+            {
+              "binder": "explicit",
+              "name": "macroscopic",
+              "type": "∃ (i : Fin d), 0 < a i"
+            },
+            {
+              "binder": "explicit",
+              "name": "ignition_mem",
+              "type": "∀ (n : ℕ), 1 ≤ n → s n ∈ SharpClassificationSavingProfilesUnrestricted.box (N n)"
+            },
+            {
+              "binder": "explicit",
+              "name": "ignition_tendsto",
+              "type": "∀ (i : Fin d), Filter.Tendsto (fun (n : ℕ) => ↑(s n i) / ↑n) Filter.atTop (nhds (z i))",
+              "type_typed": "∀ (i : Fin d), Filter.Tendsto (fun (n : ℕ) => (↑(s n i) : ℝ) / (↑n : ℝ)) Filter.atTop (nhds (z i))"
+            }
+          ],
+          "name": "SharpClassificationSavingProfilesUnrestricted.ScaledBoxes.mk",
+          "type": "∀ {d : ℕ} {N : ℕ → Fin d → ℕ} {s : ℕ → SharpClassificationSavingProfilesUnrestricted.Vertex d} {a z : Fin d → ℝ},\n  (∀ (n : ℕ), 1 ≤ n → ∀ (i : Fin d), 0 < N n i) →\n    (∀ (i : Fin d), Filter.Tendsto (fun (n : ℕ) => ↑(N n i) / ↑n) Filter.atTop (nhds (a i))) →\n      (∃ (i : Fin d), 0 < a i) →\n        (∀ (n : ℕ), 1 ≤ n → s n ∈ SharpClassificationSavingProfilesUnrestricted.box (N n)) →\n          (∀ (i : Fin d), Filter.Tendsto (fun (n : ℕ) => ↑(s n i) / ↑n) Filter.atTop (nhds (z i))) →\n            SharpClassificationSavingProfilesUnrestricted.ScaledBoxes N s a z"
+        }
+      ],
+      "fields": [
+        {
+          "binder": "explicit",
+          "name": "side_pos",
+          "projection": "SharpClassificationSavingProfilesUnrestricted.ScaledBoxes.side_pos",
+          "type": "∀ (n : ℕ), 1 ≤ n → ∀ (i : Fin d), 0 < N n i"
+        },
+        {
+          "binder": "explicit",
+          "name": "side_tendsto",
+          "projection": "SharpClassificationSavingProfilesUnrestricted.ScaledBoxes.side_tendsto",
+          "type": "∀ (i : Fin d), Filter.Tendsto (fun (n : ℕ) => ↑(N n i) / ↑n) Filter.atTop (nhds (a i))",
+          "type_typed": "∀ (i : Fin d), Filter.Tendsto (fun (n : ℕ) => (↑(N n i) : ℝ) / (↑n : ℝ)) Filter.atTop (nhds (a i))"
+        },
+        {
+          "binder": "explicit",
+          "name": "macroscopic",
+          "projection": "SharpClassificationSavingProfilesUnrestricted.ScaledBoxes.macroscopic",
+          "type": "∃ (i : Fin d), 0 < a i"
+        },
+        {
+          "binder": "explicit",
+          "name": "ignition_mem",
+          "projection": "SharpClassificationSavingProfilesUnrestricted.ScaledBoxes.ignition_mem",
+          "type": "∀ (n : ℕ), 1 ≤ n → s n ∈ SharpClassificationSavingProfilesUnrestricted.box (N n)"
+        },
+        {
+          "binder": "explicit",
+          "name": "ignition_tendsto",
+          "projection": "SharpClassificationSavingProfilesUnrestricted.ScaledBoxes.ignition_tendsto",
+          "type": "∀ (i : Fin d), Filter.Tendsto (fun (n : ℕ) => ↑(s n i) / ↑n) Filter.atTop (nhds (z i))",
+          "type_typed": "∀ (i : Fin d), Filter.Tendsto (fun (n : ℕ) => (↑(s n i) : ℝ) / (↑n : ℝ)) Filter.atTop (nhds (z i))"
+        }
+      ],
+      "kind": "structure",
+      "name": "SharpClassificationSavingProfilesUnrestricted.ScaledBoxes",
+      "type": "{d : ℕ} →\n  (ℕ → Fin d → ℕ) → (ℕ → SharpClassificationSavingProfilesUnrestricted.Vertex d) → (Fin d → ℝ) → (Fin d → ℝ) → Prop"
+    },
+    {
+      "cast_targets": [
+        "Nat.cast : ℕ → ℝ"
+      ],
+      "kind": "def",
+      "name": "SharpClassificationSavingProfilesUnrestricted.SideRatios",
+      "type": "{d : ℕ} → (ℕ → Fin d → ℕ) → (ℕ → ℝ) → (Fin d → ENNReal) → Prop",
+      "value": "fun {d : ℕ} (N : ℕ → Fin d → ℕ) (M : ℕ → ℝ) (α : Fin d → ENNReal) =>\n  ∀ (i : Fin d),\n    Filter.Tendsto\n      (fun (n : ℕ) => ENNReal.ofReal (↑(N n i) / SharpClassificationSavingProfilesUnrestricted.firstScale (N n) (M n)))\n      Filter.atTop (nhds (α i))",
+      "value_typed": "fun {d : ℕ} (N : ℕ → Fin d → ℕ) (M : ℕ → ℝ) (α : Fin d → ENNReal) =>\n  ∀ (i : Fin d),\n    Filter.Tendsto\n      (fun (n : ℕ) =>\n        ENNReal.ofReal ((↑(N n i) : ℝ) / SharpClassificationSavingProfilesUnrestricted.firstScale (N n) (M n)))\n      Filter.atTop (nhds (α i))"
+    },
+    {
+      "kind": "def",
+      "name": "SharpClassificationSavingProfilesUnrestricted.Strategy",
+      "type": "ℕ → Type",
+      "value": "fun (d : ℕ) => ℕ → Finset (SharpClassificationSavingProfilesUnrestricted.Vertex d)"
+    },
+    {
+      "kind": "def",
+      "name": "SharpClassificationSavingProfilesUnrestricted.Vertex",
+      "type": "ℕ → Type",
+      "value": "fun (d : ℕ) => Fin d → ℕ"
+    },
+    {
+      "kind": "def",
+      "name": "SharpClassificationSavingProfilesUnrestricted.WeaklyConverges",
+      "type": "{d : ℕ} → (ℕ → MeasureTheory.Measure (Fin d → ℝ)) → MeasureTheory.Measure (Fin d → ℝ) → Prop",
+      "value": "fun {d : ℕ} (μs : ℕ → MeasureTheory.Measure (Fin d → ℝ)) (μ : MeasureTheory.Measure (Fin d → ℝ)) =>\n  MeasureTheory.IsFiniteMeasure μ ∧\n    ∀ (h : BoundedContinuousFunction (Fin d → ℝ) ℝ),\n      Filter.Tendsto (fun (j : ℕ) => ∫ (x : Fin d → ℝ), h x ∂μs j) Filter.atTop (nhds (∫ (x : Fin d → ℝ), h x ∂μ))",
+      "value_typed": "fun {d : ℕ} (μs : ℕ → MeasureTheory.Measure (Fin d → ℝ)) (μ : MeasureTheory.Measure (Fin d → ℝ)) =>\n  MeasureTheory.IsFiniteMeasure μ ∧\n    ∀ (h : BoundedContinuousFunction (Fin d → ℝ) ℝ),\n      Filter.Tendsto (fun (j : ℕ) => ∫ (x : Fin d → ℝ), (h : (Fin d → ℝ) → ℝ) x ∂μs j) Filter.atTop\n        (nhds (∫ (x : Fin d → ℝ), (h : (Fin d → ℝ) → ℝ) x ∂μ))"
+    },
+    {
+      "kind": "def",
+      "name": "SharpClassificationSavingProfilesUnrestricted.ballCount",
+      "type": "{d : ℕ} → (Fin d → ℕ) → ℕ → ℕ",
+      "value": "fun {d : ℕ} (N : Fin d → ℕ) (h : ℕ) =>\n  {v ∈ SharpClassificationSavingProfilesUnrestricted.box N | ∑ i : Fin d, v i ≤ h}.card"
+    },
+    {
+      "kind": "def",
+      "name": "SharpClassificationSavingProfilesUnrestricted.box",
+      "type": "{d : ℕ} → (Fin d → ℕ) → Finset (SharpClassificationSavingProfilesUnrestricted.Vertex d)",
+      "value": "fun {d : ℕ} (N : Fin d → ℕ) => Fintype.piFinset fun (i : Fin d) => Finset.range (N i)"
+    },
+    {
+      "cast_targets": [
+        "Nat.cast : ℕ → ℝ"
+      ],
+      "kind": "def",
+      "name": "SharpClassificationSavingProfilesUnrestricted.boxVolume",
+      "type": "{d : ℕ} → (Fin d → ℕ) → ℝ → ℝ",
+      "value": "fun {d : ℕ} (N : Fin d → ℕ) (t : ℝ) => ∏ i : Fin d, min t ↑(N i)",
+      "value_typed": "fun {d : ℕ} (N : Fin d → ℕ) (t : ℝ) => ∏ i : Fin d, min t (↑(N i) : ℝ)"
+    },
+    {
+      "equations": [
+        {
+          "name": "SharpClassificationSavingProfilesUnrestricted.burning.eq_1",
+          "statement": "∀ {d : ℕ} (N : Fin d → ℕ) (s : SharpClassificationSavingProfilesUnrestricted.Vertex d) (σ : SharpClassificationSavingProfilesUnrestricted.Strategy d), SharpClassificationSavingProfilesUnrestricted.burning N s σ 0 = {s}"
+        },
+        {
+          "name": "SharpClassificationSavingProfilesUnrestricted.burning.eq_2",
+          "statement": "∀ {d : ℕ} (N : Fin d → ℕ) (s : SharpClassificationSavingProfilesUnrestricted.Vertex d) (σ : SharpClassificationSavingProfilesUnrestricted.Strategy d) (t : ℕ), SharpClassificationSavingProfilesUnrestricted.burning N s σ t.succ = SharpClassificationSavingProfilesUnrestricted.burning N s σ t ∪ {w ∈ SharpClassificationSavingProfilesUnrestricted.box N | w ∉ SharpClassificationSavingProfilesUnrestricted.defended σ t ∧ ∃ v ∈ SharpClassificationSavingProfilesUnrestricted.burning N s σ t, SharpClassificationSavingProfilesUnrestricted.Adj v w}"
+        }
+      ],
+      "kind": "def",
+      "name": "SharpClassificationSavingProfilesUnrestricted.burning",
+      "type": "{d : ℕ} →\n  (Fin d → ℕ) →\n    SharpClassificationSavingProfilesUnrestricted.Vertex d →\n      SharpClassificationSavingProfilesUnrestricted.Strategy d →\n        ℕ → Finset (SharpClassificationSavingProfilesUnrestricted.Vertex d)",
+      "value": "fun {d : ℕ} (N : Fin d → ℕ) (s : SharpClassificationSavingProfilesUnrestricted.Vertex d)\n    (σ : SharpClassificationSavingProfilesUnrestricted.Strategy d) (x : ℕ) =>\n  Nat.brecOn x (SharpClassificationSavingProfilesUnrestricted.burning._f N s σ)"
+    },
+    {
+      "kind": "def",
+      "name": "SharpClassificationSavingProfilesUnrestricted.deadlineProfiles",
+      "type": "{d : ℕ} → (Fin d → ℝ) → (Fin d → ℝ) → (Fin d → ENNReal) → (ℝ → ℝ) → Set (MeasureTheory.Measure (Fin d → ℝ))",
+      "value": "fun {d : ℕ} (a z : Fin d → ℝ) (α : Fin d → ENNReal) (F : ℝ → ℝ) =>\n  {μ : MeasureTheory.Measure (Fin d → ℝ) |\n    ∃ (X : Set (Fin d → ℝ)) (b : (Fin d → ℝ) → ℝ),\n      X.Countable ∧\n        X ⊆ Set.Icc 0 a ∧\n          (∀ x ∈ X, 0 < b x) ∧\n            (∀ (r : ℝ),\n                0 ≤ r →\n                  ∑' (x : { x : Fin d → ℝ // x ∈ X ∧ SharpClassificationSavingProfilesUnrestricted.l1Dist x z ≤ r }),\n                      ENNReal.ofReal (b ↑x) ≤\n                    ENNReal.ofReal (F r)) ∧\n              μ =\n                MeasureTheory.Measure.sum fun (x : ↑X) =>\n                  ENNReal.ofReal\n                      (SharpClassificationSavingProfilesUnrestricted.savedMass α\n                        (SharpClassificationSavingProfilesUnrestricted.interiorCount a ↑x) (b ↑x)) •\n                    MeasureTheory.Measure.dirac ↑x}",
+      "value_typed": "fun {d : ℕ} (a z : Fin d → ℝ) (α : Fin d → ENNReal) (F : ℝ → ℝ) =>\n  {μ : MeasureTheory.Measure (Fin d → ℝ) |\n    ∃ (X : Set (Fin d → ℝ)) (b : (Fin d → ℝ) → ℝ),\n      X.Countable ∧\n        X ⊆ Set.Icc 0 a ∧\n          (∀ x ∈ X, 0 < b x) ∧\n            (∀ (r : ℝ),\n                0 ≤ r →\n                  ∑' (x : { x : Fin d → ℝ // x ∈ X ∧ SharpClassificationSavingProfilesUnrestricted.l1Dist x z ≤ r }),\n                      ENNReal.ofReal (b (↑x : Fin d → ℝ)) ≤\n                    ENNReal.ofReal (F r)) ∧\n              μ =\n                MeasureTheory.Measure.sum fun (x : (↑X : Type)) =>\n                  ENNReal.ofReal\n                      (SharpClassificationSavingProfilesUnrestricted.savedMass α\n                        (SharpClassificationSavingProfilesUnrestricted.interiorCount a (↑x : Fin d → ℝ))\n                        (b (↑x : Fin d → ℝ))) •\n                    MeasureTheory.Measure.dirac (↑x : Fin d → ℝ)}"
+    },
+    {
+      "kind": "def",
+      "name": "SharpClassificationSavingProfilesUnrestricted.defended",
+      "type": "{d : ℕ} →\n  SharpClassificationSavingProfilesUnrestricted.Strategy d →\n    ℕ → Finset (SharpClassificationSavingProfilesUnrestricted.Vertex d)",
+      "value": "fun {d : ℕ} (σ : SharpClassificationSavingProfilesUnrestricted.Strategy d) (t : ℕ) => (Finset.range (t + 1)).biUnion σ"
+    },
+    {
+      "kind": "def",
+      "name": "SharpClassificationSavingProfilesUnrestricted.escapingLimits",
+      "type": "{d : ℕ} →\n  (ℕ → Fin d → ℕ) →\n    (ℕ → SharpClassificationSavingProfilesUnrestricted.Vertex d) →\n      (ℕ → ℕ → ℕ) → (ℕ → ℝ) → Set (MeasureTheory.Measure (Fin d → ℝ))",
+      "value": "fun {d : ℕ} (N : ℕ → Fin d → ℕ) (s : ℕ → SharpClassificationSavingProfilesUnrestricted.Vertex d) (g : ℕ → ℕ → ℕ)\n    (M : ℕ → ℝ) =>\n  {μ : MeasureTheory.Measure (Fin d → ℝ) |\n    ∃ (σ : ℕ → SharpClassificationSavingProfilesUnrestricted.Strategy d),\n      SharpClassificationSavingProfilesUnrestricted.LegalSequence N s g σ ∧\n        SharpClassificationSavingProfilesUnrestricted.Escaping N s M σ ∧\n          ∃ (φ : ℕ → ℕ),\n            StrictMono φ ∧\n              SharpClassificationSavingProfilesUnrestricted.WeaklyConverges\n                (fun (j : ℕ) =>\n                  SharpClassificationSavingProfilesUnrestricted.savedMeasure (N (φ j)) (s (φ j)) (σ (φ j)) (φ j)\n                    (M (φ j)))\n                μ}"
+    },
+    {
+      "cast_targets": [
+        "Nat.cast : ℕ → ℝ"
+      ],
+      "kind": "def",
+      "name": "SharpClassificationSavingProfilesUnrestricted.firstLayer",
+      "type": "{d : ℕ} → (Fin d → ℕ) → ℝ → ℕ",
+      "value": "fun {d : ℕ} (N : Fin d → ℕ) (b : ℝ) =>\n  sInf {h : ℕ | b ≤ ↑(SharpClassificationSavingProfilesUnrestricted.layerCount N h)}",
+      "value_typed": "fun {d : ℕ} (N : Fin d → ℕ) (b : ℝ) =>\n  sInf {h : ℕ | b ≤ (↑(SharpClassificationSavingProfilesUnrestricted.layerCount N h) : ℝ)}"
+    },
+    {
+      "kind": "def",
+      "name": "SharpClassificationSavingProfilesUnrestricted.firstScale",
+      "type": "{d : ℕ} → (Fin d → ℕ) → ℝ → ℝ",
+      "value": "fun {d : ℕ} (N : Fin d → ℕ) (M : ℝ) =>\n  sInf {t : ℝ | 1 ≤ t ∧ SharpClassificationSavingProfilesUnrestricted.boxVolume N t / t = M}"
+    },
+    {
+      "kind": "def",
+      "name": "SharpClassificationSavingProfilesUnrestricted.freeCoordinates",
+      "type": "{d : ℕ} → (ℕ → Fin d → ℕ) → (ℕ → SharpClassificationSavingProfilesUnrestricted.Vertex d) → Finset (Fin d)",
+      "value": "fun {d : ℕ} (N : ℕ → Fin d → ℕ) (s : ℕ → SharpClassificationSavingProfilesUnrestricted.Vertex d) =>\n  {i : Fin d | Filter.Tendsto (fun (n : ℕ) => min (s n i) (N n i - 1 - s n i)) Filter.atTop Filter.atTop}"
+    },
+    {
+      "kind": "def",
+      "name": "SharpClassificationSavingProfilesUnrestricted.interiorCount",
+      "type": "{d : ℕ} → (Fin d → ℝ) → (Fin d → ℝ) → ℕ",
+      "value": "fun {d : ℕ} (a x : Fin d → ℝ) => {i : Fin d | 0 < x i ∧ x i < a i}.card"
+    },
+    {
+      "kind": "def",
+      "name": "SharpClassificationSavingProfilesUnrestricted.l1Dist",
+      "type": "{d : ℕ} → (Fin d → ℝ) → (Fin d → ℝ) → ℝ",
+      "value": "fun {d : ℕ} (x y : Fin d → ℝ) => ∑ i : Fin d, |x i - y i|"
+    },
+    {
+      "kind": "def",
+      "name": "SharpClassificationSavingProfilesUnrestricted.layerCount",
+      "type": "{d : ℕ} → (Fin d → ℕ) → ℕ → ℕ",
+      "value": "fun {d : ℕ} (N : Fin d → ℕ) (h : ℕ) =>\n  {v ∈ SharpClassificationSavingProfilesUnrestricted.box N | ∑ i : Fin d, v i = h}.card"
+    },
+    {
+      "kind": "def",
+      "name": "SharpClassificationSavingProfilesUnrestricted.layerDensity",
+      "type": "{d : ℕ} → (Fin d → ENNReal) → ℝ → ℝ",
+      "value": "fun {d : ℕ} (α : Fin d → ENNReal) (r : ℝ) =>\n  derivWithin (SharpClassificationSavingProfilesUnrestricted.profileVolume α) (Set.Ici 0) r"
+    },
+    {
+      "kind": "def",
+      "name": "SharpClassificationSavingProfilesUnrestricted.layerInverse",
+      "type": "{d : ℕ} → (Fin d → ENNReal) → ℝ → ℝ",
+      "value": "fun {d : ℕ} (α : Fin d → ENNReal) (b : ℝ) =>\n  Function.invFunOn (SharpClassificationSavingProfilesUnrestricted.layerDensity α) (Set.Ici 0) b"
+    },
+    {
+      "kind": "def",
+      "name": "SharpClassificationSavingProfilesUnrestricted.maxSaved",
+      "type": "{d : ℕ} → (Fin d → ℕ) → SharpClassificationSavingProfilesUnrestricted.Vertex d → (ℕ → ℕ) → ℕ",
+      "value": "fun {d : ℕ} (N : Fin d → ℕ) (s : SharpClassificationSavingProfilesUnrestricted.Vertex d) (g : ℕ → ℕ) =>\n  sSup\n    {m : ℕ |\n      ∃ (σ : SharpClassificationSavingProfilesUnrestricted.Strategy d),\n        SharpClassificationSavingProfilesUnrestricted.IsLegal N s g σ ∧\n          (SharpClassificationSavingProfilesUnrestricted.saved N s σ).card = m}"
+    },
+    {
+      "kind": "def",
+      "name": "SharpClassificationSavingProfilesUnrestricted.profileVolume",
+      "type": "{d : ℕ} → (Fin d → ENNReal) → ℝ → ℝ",
+      "value": "fun {d : ℕ} (α : Fin d → ENNReal) (r : ℝ) =>\n  (MeasureTheory.volume\n        {y : { i : Fin d // 0 < α i } → ℝ |\n          (∀ (i : { i : Fin d // 0 < α i }), 0 ≤ y i ∧ ENNReal.ofReal (y i) ≤ α ↑i) ∧\n            ∑ i : { i : Fin d // 0 < α i }, y i ≤ r}).toReal /\n    ∏ i : { i : Fin d // 0 < α i }, (min 1 (α ↑i)).toReal",
+      "value_typed": "fun {d : ℕ} (α : Fin d → ENNReal) (r : ℝ) =>\n  ((MeasureTheory.volume : Set ({ i : Fin d // 0 < α i } → ℝ) → ENNReal)\n        {y : { i : Fin d // 0 < α i } → ℝ |\n          (∀ (i : { i : Fin d // 0 < α i }), 0 ≤ y i ∧ ENNReal.ofReal (y i) ≤ α (↑i : Fin d)) ∧\n            ∑ i : { i : Fin d // 0 < α i }, y i ≤ r}).toReal /\n    ∏ i : { i : Fin d // 0 < α i }, (min 1 (α (↑i : Fin d))).toReal"
+    },
+    {
+      "kind": "def",
+      "name": "SharpClassificationSavingProfilesUnrestricted.radius",
+      "type": "{d : ℕ} → (Fin d → ℝ) → (Fin d → ℝ) → ℝ",
+      "value": "fun {d : ℕ} (a z : Fin d → ℝ) =>\n  sSup ((fun (x : Fin d → ℝ) => SharpClassificationSavingProfilesUnrestricted.l1Dist x z) '' Set.Icc 0 a)"
+    },
+    {
+      "kind": "def",
+      "name": "SharpClassificationSavingProfilesUnrestricted.saved",
+      "type": "{d : ℕ} →\n  (Fin d → ℕ) →\n    SharpClassificationSavingProfilesUnrestricted.Vertex d →\n      SharpClassificationSavingProfilesUnrestricted.Strategy d →\n        Finset (SharpClassificationSavingProfilesUnrestricted.Vertex d)",
+      "value": "fun {d : ℕ} (N : Fin d → ℕ) (s : SharpClassificationSavingProfilesUnrestricted.Vertex d)\n    (σ : SharpClassificationSavingProfilesUnrestricted.Strategy d) =>\n  {v ∈ SharpClassificationSavingProfilesUnrestricted.box N |\n    ∀ (t : ℕ), v ∉ SharpClassificationSavingProfilesUnrestricted.burning N s σ t}"
+    },
+    {
+      "equations": [
+        {
+          "name": "SharpClassificationSavingProfilesUnrestricted.savedMass.eq_1",
+          "statement": "∀ {d : ℕ} (α : Fin d → ENNReal) (q : ℕ) (b : ℝ), SharpClassificationSavingProfilesUnrestricted.savedMass α q b = 2 ^ q * SharpClassificationSavingProfilesUnrestricted.profileVolume α (SharpClassificationSavingProfilesUnrestricted.layerInverse α (b / 2 ^ q))"
+        }
+      ],
+      "kind": "def",
+      "name": "SharpClassificationSavingProfilesUnrestricted.savedMass",
+      "type": "{d : ℕ} → (Fin d → ENNReal) → ℕ → ℝ → ℝ",
+      "value": "fun {d : ℕ} (α : Fin d → ENNReal) (q : ℕ) (b : ℝ) =>\n  2 ^ q *\n    SharpClassificationSavingProfilesUnrestricted.profileVolume α\n      (SharpClassificationSavingProfilesUnrestricted.layerInverse α (b / 2 ^ q))"
+    },
+    {
+      "cast_targets": [
+        "Nat.cast : ℕ → ℝ"
+      ],
+      "equations": [
+        {
+          "cast_targets": [
+            "Nat.cast : ℕ → ℝ"
+          ],
+          "name": "SharpClassificationSavingProfilesUnrestricted.savedMeasure.eq_1",
+          "statement": "∀ {d : ℕ} (N : Fin d → ℕ) (s : SharpClassificationSavingProfilesUnrestricted.Vertex d) (σ : SharpClassificationSavingProfilesUnrestricted.Strategy d) (n : ℕ) (M : ℝ), SharpClassificationSavingProfilesUnrestricted.savedMeasure N s σ n M = ENNReal.ofReal (SharpClassificationSavingProfilesUnrestricted.firstScale N M * M)⁻¹ • ∑ v ∈ SharpClassificationSavingProfilesUnrestricted.saved N s σ, MeasureTheory.Measure.dirac fun (i : Fin d) => (↑(v i) : ℝ) / (↑n : ℝ)"
+        }
+      ],
+      "kind": "def",
+      "name": "SharpClassificationSavingProfilesUnrestricted.savedMeasure",
+      "type": "{d : ℕ} →\n  (Fin d → ℕ) →\n    SharpClassificationSavingProfilesUnrestricted.Vertex d →\n      SharpClassificationSavingProfilesUnrestricted.Strategy d → ℕ → ℝ → MeasureTheory.Measure (Fin d → ℝ)",
+      "value": "fun {d : ℕ} (N : Fin d → ℕ) (s : SharpClassificationSavingProfilesUnrestricted.Vertex d)\n    (σ : SharpClassificationSavingProfilesUnrestricted.Strategy d) (n : ℕ) (M : ℝ) =>\n  ENNReal.ofReal (SharpClassificationSavingProfilesUnrestricted.firstScale N M * M)⁻¹ •\n    ∑ v ∈ SharpClassificationSavingProfilesUnrestricted.saved N s σ,\n      MeasureTheory.Measure.dirac fun (i : Fin d) => ↑(v i) / ↑n",
+      "value_typed": "fun {d : ℕ} (N : Fin d → ℕ) (s : SharpClassificationSavingProfilesUnrestricted.Vertex d)\n    (σ : SharpClassificationSavingProfilesUnrestricted.Strategy d) (n : ℕ) (M : ℝ) =>\n  ENNReal.ofReal (SharpClassificationSavingProfilesUnrestricted.firstScale N M * M)⁻¹ •\n    ∑ v ∈ SharpClassificationSavingProfilesUnrestricted.saved N s σ,\n      MeasureTheory.Measure.dirac fun (i : Fin d) => (↑(v i) : ℝ) / (↑n : ℝ)"
+    },
+    {
+      "equations": [
+        {
+          "name": "SharpClassificationSavingProfilesUnrestricted.slabLambda.eq_1",
+          "statement": "∀ (b c : ℝ), SharpClassificationSavingProfilesUnrestricted.slabLambda b c = if c ≤ √(2 * b) then b ^ 2 / (2 * c) + c ^ 3 / 24 else √2 / 3 * b ^ (3 / 2)"
+        }
+      ],
+      "kind": "def",
+      "name": "SharpClassificationSavingProfilesUnrestricted.slabLambda",
+      "type": "ℝ → ℝ → ℝ",
+      "value": "fun (b c : ℝ) => if c ≤ √(2 * b) then b ^ 2 / (2 * c) + c ^ 3 / 24 else √2 / 3 * b ^ (3 / 2)"
+    }
+  ],
+  "footguns": [
+    {
+      "declaration": "SharpClassificationSavingProfilesUnrestricted.BudgetLimit.mk",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "SharpClassificationSavingProfilesUnrestricted.BudgetLimit.rec",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "SharpClassificationSavingProfilesUnrestricted.Escaping",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "SharpClassificationSavingProfilesUnrestricted.ScaledBoxes.mk",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "SharpClassificationSavingProfilesUnrestricted.ScaledBoxes.rec",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "SharpClassificationSavingProfilesUnrestricted.SideRatios",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "SharpClassificationSavingProfilesUnrestricted.WeaklyConverges",
+      "details": [
+        "MeasureTheory.integral"
+      ],
+      "kind": "junk_value_api"
+    },
+    {
+      "declaration": "SharpClassificationSavingProfilesUnrestricted.constant_strength_escape_and_optimum",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "SharpClassificationSavingProfilesUnrestricted.constant_strength_escape_and_optimum",
+      "details": [
+        "HSub.hSub at Nat"
+      ],
+      "kind": "nat_truncating_sub"
+    },
+    {
+      "declaration": "SharpClassificationSavingProfilesUnrestricted.deadlineProfiles",
+      "details": [
+        "tsum"
+      ],
+      "kind": "junk_value_api"
+    },
+    {
+      "declaration": "SharpClassificationSavingProfilesUnrestricted.exact_next_strengths",
+      "details": [
+        "iInf"
+      ],
+      "kind": "junk_value_api"
+    },
+    {
+      "declaration": "SharpClassificationSavingProfilesUnrestricted.exact_next_strengths",
+      "details": [
+        "HSub.hSub at Nat"
+      ],
+      "kind": "nat_truncating_sub"
+    },
+    {
+      "declaration": "SharpClassificationSavingProfilesUnrestricted.firstLayer",
+      "details": [
+        "InfSet.sInf"
+      ],
+      "kind": "junk_value_api"
+    },
+    {
+      "declaration": "SharpClassificationSavingProfilesUnrestricted.firstScale",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "SharpClassificationSavingProfilesUnrestricted.firstScale",
+      "details": [
+        "InfSet.sInf"
+      ],
+      "kind": "junk_value_api"
+    },
+    {
+      "declaration": "SharpClassificationSavingProfilesUnrestricted.first_scale_and_ratio_subsequence",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "SharpClassificationSavingProfilesUnrestricted.freeCoordinates",
+      "details": [
+        "HSub.hSub at Nat"
+      ],
+      "kind": "nat_truncating_sub"
+    },
+    {
+      "declaration": "SharpClassificationSavingProfilesUnrestricted.layerDensity",
+      "details": [
+        "derivWithin"
+      ],
+      "kind": "junk_value_api"
+    },
+    {
+      "declaration": "SharpClassificationSavingProfilesUnrestricted.maxSaved",
+      "details": [
+        "SupSet.sSup"
+      ],
+      "kind": "junk_value_api"
+    },
+    {
+      "declaration": "SharpClassificationSavingProfilesUnrestricted.profileVolume",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "SharpClassificationSavingProfilesUnrestricted.profileVolume",
+      "details": [
+        "ENNReal.toReal"
+      ],
+      "kind": "junk_value_api"
+    },
+    {
+      "declaration": "SharpClassificationSavingProfilesUnrestricted.radius",
+      "details": [
+        "SupSet.sSup"
+      ],
+      "kind": "junk_value_api"
+    },
+    {
+      "declaration": "SharpClassificationSavingProfilesUnrestricted.savedMass",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "SharpClassificationSavingProfilesUnrestricted.savedMeasure",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real",
+        "Inv.inv",
+        "Inv.inv at Real"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "SharpClassificationSavingProfilesUnrestricted.saving_profile_classification",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "SharpClassificationSavingProfilesUnrestricted.saving_profiles_on_boxes",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "SharpClassificationSavingProfilesUnrestricted.saving_profiles_on_boxes",
+      "details": [
+        "Real.sqrt",
+        "iInf"
+      ],
+      "kind": "junk_value_api"
+    },
+    {
+      "declaration": "SharpClassificationSavingProfilesUnrestricted.saving_profiles_on_boxes",
+      "details": [
+        "HSub.hSub at Nat"
+      ],
+      "kind": "nat_truncating_sub"
+    },
+    {
+      "declaration": "SharpClassificationSavingProfilesUnrestricted.slabLambda",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "SharpClassificationSavingProfilesUnrestricted.slabLambda",
+      "details": [
+        "Real.sqrt"
+      ],
+      "kind": "junk_value_api"
+    },
+    {
+      "declaration": "SharpClassificationSavingProfilesUnrestricted.slab_crossover",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "SharpClassificationSavingProfilesUnrestricted.slab_crossover",
+      "details": [
+        "Real.sqrt"
+      ],
+      "kind": "junk_value_api"
+    }
+  ],
+  "kind": "fidelity-packet",
+  "schema_version": 1,
+  "spec_module": "Challenge",
+  "theorems": [
+    {
+      "cast_targets": [
+        "Nat.cast : ℕ → ℝ"
+      ],
+      "name": "SharpClassificationSavingProfilesUnrestricted.constant_strength_escape_and_optimum",
+      "statement": "∀ {d : ℕ}, 3 ≤ d → ∀ (N : ℕ → Fin d → ℕ) (s : ℕ → SharpClassificationSavingProfilesUnrestricted.Vertex d) (a z : Fin d → ℝ), SharpClassificationSavingProfilesUnrestricted.ScaledBoxes N s a z → (∀ (i : Fin d), Filter.Tendsto (fun (n : ℕ) => N n i) Filter.atTop Filter.atTop) → ((fun (n : ℕ) => ↑n ^ 2) =o[Filter.atTop] fun (n : ℕ) => ↑(SharpClassificationSavingProfilesUnrestricted.box (N n)).card) → ∀ f ≤ (SharpClassificationSavingProfilesUnrestricted.freeCoordinates N s).card, ∀ (k : ℕ), 1 ≤ k → k ≤ d + f - 2 → (∀ (σ : ℕ → SharpClassificationSavingProfilesUnrestricted.Strategy d), SharpClassificationSavingProfilesUnrestricted.LegalSequence N s (fun (x x_1 : ℕ) => k) σ → SharpClassificationSavingProfilesUnrestricted.Escaping N s (fun (n : ℕ) => ↑n) σ) ∧ (SharpClassificationSavingProfilesUnrestricted.BudgetLimit N (fun (x x_1 : ℕ) => k) (fun (n : ℕ) => ↑n) fun (r : ℝ) => ↑k * r) ∧ (∀ (α : Fin d → ENNReal), SharpClassificationSavingProfilesUnrestricted.SideRatios N (fun (n : ℕ) => ↑n) α → Filter.Tendsto (fun (n : ℕ) => ↑(SharpClassificationSavingProfilesUnrestricted.maxSaved (N n) (s n) fun (x : ℕ) => k) / (SharpClassificationSavingProfilesUnrestricted.firstScale (N n) ↑n * ↑n)) Filter.atTop (nhds (SharpClassificationSavingProfilesUnrestricted.savedMass α 0 (↑k * SharpClassificationSavingProfilesUnrestricted.radius a z))) ∧ ((SharpClassificationSavingProfilesUnrestricted.escapingLimits N s (fun (x x_1 : ℕ) => k) fun (n : ℕ) => ↑n) = SharpClassificationSavingProfilesUnrestricted.deadlineProfiles a z α fun (r : ℝ) => ↑k * r) ∧ ∀ μ ∈ SharpClassificationSavingProfilesUnrestricted.deadlineProfiles a z α fun (r : ℝ) => ↑k * r, ∃ (σ : ℕ → SharpClassificationSavingProfilesUnrestricted.Strategy d), SharpClassificationSavingProfilesUnrestricted.LegalSequence N s (fun (x x_1 : ℕ) => k) σ ∧ SharpClassificationSavingProfilesUnrestricted.Escaping N s (fun (n : ℕ) => ↑n) σ ∧ SharpClassificationSavingProfilesUnrestricted.WeaklyConverges (fun (n : ℕ) => SharpClassificationSavingProfilesUnrestricted.savedMeasure (N n) (s n) (σ n) n ↑n) μ) ∧ (∀ᶠ (n : ℕ) in Filter.atTop, ∃ (h : ℕ), ↑k * SharpClassificationSavingProfilesUnrestricted.radius a z * ↑n ≤ ↑(SharpClassificationSavingProfilesUnrestricted.layerCount (N n) h)) ∧ (Asymptotics.IsEquivalent Filter.atTop (fun (n : ℕ) => ↑(SharpClassificationSavingProfilesUnrestricted.maxSaved (N n) (s n) fun (x : ℕ) => k)) fun (n : ℕ) => ↑(SharpClassificationSavingProfilesUnrestricted.ballCount (N n) (SharpClassificationSavingProfilesUnrestricted.firstLayer (N n) (↑k * SharpClassificationSavingProfilesUnrestricted.radius a z * ↑n)))) ∧ ∀ (σ : ℕ → SharpClassificationSavingProfilesUnrestricted.Strategy d), SharpClassificationSavingProfilesUnrestricted.LegalSequence N s (fun (x x_1 : ℕ) => k) σ → Filter.Tendsto (fun (n : ℕ) => ↑(SharpClassificationSavingProfilesUnrestricted.saved (N n) (s n) (σ n)).card / ↑(SharpClassificationSavingProfilesUnrestricted.maxSaved (N n) (s n) fun (x : ℕ) => k)) Filter.atTop (nhds 1) → ∀ (φ : ℕ → ℕ), StrictMono φ → ∀ (μ : MeasureTheory.Measure (Fin d → ℝ)), SharpClassificationSavingProfilesUnrestricted.WeaklyConverges (fun (j : ℕ) => SharpClassificationSavingProfilesUnrestricted.savedMeasure (N (φ j)) (s (φ j)) (σ (φ j)) (φ j) ↑(φ j)) μ → 0 < μ Set.univ ∧ ∃ (x : Fin d → ℝ), SharpClassificationSavingProfilesUnrestricted.IsCorner a x ∧ SharpClassificationSavingProfilesUnrestricted.l1Dist x z = SharpClassificationSavingProfilesUnrestricted.radius a z ∧ μ = μ Set.univ • MeasureTheory.Measure.dirac x",
+      "statement_sha256": "7cfdd1f56a8f38d4668f2a4e4ec19468b7d8d6e7a9c16e3f8748cb681924899c",
+      "statement_typed": "∀ {d : ℕ}, 3 ≤ d → ∀ (N : ℕ → Fin d → ℕ) (s : ℕ → SharpClassificationSavingProfilesUnrestricted.Vertex d) (a z : Fin d → ℝ), SharpClassificationSavingProfilesUnrestricted.ScaledBoxes N s a z → (∀ (i : Fin d), Filter.Tendsto (fun (n : ℕ) => N n i) Filter.atTop Filter.atTop) → ((fun (n : ℕ) => (↑n : ℝ) ^ 2) =o[Filter.atTop] fun (n : ℕ) => (↑(SharpClassificationSavingProfilesUnrestricted.box (N n)).card : ℝ)) → ∀ f ≤ (SharpClassificationSavingProfilesUnrestricted.freeCoordinates N s).card, ∀ (k : ℕ), 1 ≤ k → k ≤ d + f - 2 → (∀ (σ : ℕ → SharpClassificationSavingProfilesUnrestricted.Strategy d), SharpClassificationSavingProfilesUnrestricted.LegalSequence N s (fun (x x_1 : ℕ) => k) σ → SharpClassificationSavingProfilesUnrestricted.Escaping N s (fun (n : ℕ) => (↑n : ℝ)) σ) ∧ (SharpClassificationSavingProfilesUnrestricted.BudgetLimit N (fun (x x_1 : ℕ) => k) (fun (n : ℕ) => (↑n : ℝ)) fun (r : ℝ) => (↑k : ℝ) * r) ∧ (∀ (α : Fin d → ENNReal), SharpClassificationSavingProfilesUnrestricted.SideRatios N (fun (n : ℕ) => (↑n : ℝ)) α → Filter.Tendsto (fun (n : ℕ) => (↑(SharpClassificationSavingProfilesUnrestricted.maxSaved (N n) (s n) fun (x : ℕ) => k) : ℝ) / (SharpClassificationSavingProfilesUnrestricted.firstScale (N n) (↑n : ℝ) * (↑n : ℝ))) Filter.atTop (nhds (SharpClassificationSavingProfilesUnrestricted.savedMass α 0 ((↑k : ℝ) * SharpClassificationSavingProfilesUnrestricted.radius a z))) ∧ ((SharpClassificationSavingProfilesUnrestricted.escapingLimits N s (fun (x x_1 : ℕ) => k) fun (n : ℕ) => (↑n : ℝ)) = SharpClassificationSavingProfilesUnrestricted.deadlineProfiles a z α fun (r : ℝ) => (↑k : ℝ) * r) ∧ ∀ μ ∈ SharpClassificationSavingProfilesUnrestricted.deadlineProfiles a z α fun (r : ℝ) => (↑k : ℝ) * r, ∃ (σ : ℕ → SharpClassificationSavingProfilesUnrestricted.Strategy d), SharpClassificationSavingProfilesUnrestricted.LegalSequence N s (fun (x x_1 : ℕ) => k) σ ∧ SharpClassificationSavingProfilesUnrestricted.Escaping N s (fun (n : ℕ) => (↑n : ℝ)) σ ∧ SharpClassificationSavingProfilesUnrestricted.WeaklyConverges (fun (n : ℕ) => SharpClassificationSavingProfilesUnrestricted.savedMeasure (N n) (s n) (σ n) n (↑n : ℝ)) μ) ∧ (∀ᶠ (n : ℕ) in Filter.atTop, ∃ (h : ℕ), (↑k : ℝ) * SharpClassificationSavingProfilesUnrestricted.radius a z * (↑n : ℝ) ≤ (↑(SharpClassificationSavingProfilesUnrestricted.layerCount (N n) h) : ℝ)) ∧ (Asymptotics.IsEquivalent Filter.atTop (fun (n : ℕ) => (↑(SharpClassificationSavingProfilesUnrestricted.maxSaved (N n) (s n) fun (x : ℕ) => k) : ℝ)) fun (n : ℕ) => (↑(SharpClassificationSavingProfilesUnrestricted.ballCount (N n) (SharpClassificationSavingProfilesUnrestricted.firstLayer (N n) ((↑k : ℝ) * SharpClassificationSavingProfilesUnrestricted.radius a z * (↑n : ℝ)))) : ℝ)) ∧ ∀ (σ : ℕ → SharpClassificationSavingProfilesUnrestricted.Strategy d), SharpClassificationSavingProfilesUnrestricted.LegalSequence N s (fun (x x_1 : ℕ) => k) σ → Filter.Tendsto (fun (n : ℕ) => (↑(SharpClassificationSavingProfilesUnrestricted.saved (N n) (s n) (σ n)).card : ℝ) / (↑(SharpClassificationSavingProfilesUnrestricted.maxSaved (N n) (s n) fun (x : ℕ) => k) : ℝ)) Filter.atTop (nhds 1) → ∀ (φ : ℕ → ℕ), StrictMono φ → ∀ (μ : MeasureTheory.Measure (Fin d → ℝ)), SharpClassificationSavingProfilesUnrestricted.WeaklyConverges (fun (j : ℕ) => SharpClassificationSavingProfilesUnrestricted.savedMeasure (N (φ j)) (s (φ j)) (σ (φ j)) (φ j) (↑(φ j) : ℝ)) μ → 0 < (μ : Set (Fin d → ℝ) → ENNReal) Set.univ ∧ ∃ (x : Fin d → ℝ), SharpClassificationSavingProfilesUnrestricted.IsCorner a x ∧ SharpClassificationSavingProfilesUnrestricted.l1Dist x z = SharpClassificationSavingProfilesUnrestricted.radius a z ∧ μ = (μ : Set (Fin d → ℝ) → ENNReal) Set.univ • MeasureTheory.Measure.dirac x"
+    },
+    {
+      "name": "SharpClassificationSavingProfilesUnrestricted.exact_next_strengths",
+      "statement": "∀ {d : ℕ}, 2 ≤ d → ∀ (N : ℕ → Fin d → ℕ) (s : ℕ → SharpClassificationSavingProfilesUnrestricted.Vertex d), (∀ (n : ℕ), 1 ≤ n → s n ∈ SharpClassificationSavingProfilesUnrestricted.box (N n)) → (∀ (i : Fin d), Filter.Tendsto (fun (n : ℕ) => N n i) Filter.atTop Filter.atTop) → (∀ i ∉ SharpClassificationSavingProfilesUnrestricted.freeCoordinates N s, ∀ (n : ℕ), 1 ≤ n → s n i = 0 ∨ s n i = N n i - 1) → (1 ≤ (SharpClassificationSavingProfilesUnrestricted.freeCoordinates N s).card → ∀ᶠ (n : ℕ) in Filter.atTop, (SharpClassificationSavingProfilesUnrestricted.maxSaved (N n) (s n) fun (x : ℕ) => d + (SharpClassificationSavingProfilesUnrestricted.freeCoordinates N s).card - 1) + 2 = (SharpClassificationSavingProfilesUnrestricted.box (N n)).card) ∧ ((SharpClassificationSavingProfilesUnrestricted.freeCoordinates N s).card = 0 → ∀ᶠ (n : ℕ) in Filter.atTop, (SharpClassificationSavingProfilesUnrestricted.maxSaved (N n) (s n) fun (x : ℕ) => d - 1) + 1 + ⨅ (i : Fin d), N n i - 1 = (SharpClassificationSavingProfilesUnrestricted.box (N n)).card) ∧ ∀ (k : ℕ), d + (SharpClassificationSavingProfilesUnrestricted.freeCoordinates N s).card ≤ k → ∀ᶠ (n : ℕ) in Filter.atTop, (SharpClassificationSavingProfilesUnrestricted.maxSaved (N n) (s n) fun (x : ℕ) => k) + 1 = (SharpClassificationSavingProfilesUnrestricted.box (N n)).card",
+      "statement_sha256": "c85a29a226febcc97b8ad592e4270909605fae1d06f4feb6e98248f15df6d832"
+    },
+    {
+      "name": "SharpClassificationSavingProfilesUnrestricted.first_scale_and_ratio_subsequence",
+      "statement": "∀ {d : ℕ}, 2 ≤ d → ∀ (N : ℕ → Fin d → ℕ) (s : ℕ → SharpClassificationSavingProfilesUnrestricted.Vertex d) (a z : Fin d → ℝ), SharpClassificationSavingProfilesUnrestricted.ScaledBoxes N s a z → ∀ (g : ℕ → ℕ → ℕ) (M : ℕ → ℝ) (F : ℝ → ℝ), SharpClassificationSavingProfilesUnrestricted.BudgetLimit N g M F → (∀ᶠ (n : ℕ) in Filter.atTop, IsLeast {t : ℝ | 1 ≤ t ∧ SharpClassificationSavingProfilesUnrestricted.boxVolume (N n) t / t = M n} (SharpClassificationSavingProfilesUnrestricted.firstScale (N n) (M n))) ∧ ∃ (φ : ℕ → ℕ), StrictMono φ ∧ ∃ (α : Fin d → ENNReal), SharpClassificationSavingProfilesUnrestricted.SideRatios (N ∘ φ) (M ∘ φ) α",
+      "statement_sha256": "86ea06dcd2fcce772a72ef20a54e1c086c6e2d281923469c23b00dde6dfe40d0"
+    },
+    {
+      "name": "SharpClassificationSavingProfilesUnrestricted.layer_density_bijection",
+      "statement": "∀ {d : ℕ}, 2 ≤ d → ∀ (N : ℕ → Fin d → ℕ) (s : ℕ → SharpClassificationSavingProfilesUnrestricted.Vertex d) (a z : Fin d → ℝ), SharpClassificationSavingProfilesUnrestricted.ScaledBoxes N s a z → ∀ (g : ℕ → ℕ → ℕ) (M : ℕ → ℝ) (F : ℝ → ℝ), SharpClassificationSavingProfilesUnrestricted.BudgetLimit N g M F → ∀ (α : Fin d → ENNReal), SharpClassificationSavingProfilesUnrestricted.SideRatios N M α → (∃ (i : Fin d) (j : Fin d), i ≠ j ∧ α i = ⊤ ∧ α j = ⊤) ∧ (∀ (r : ℝ), 0 ≤ r → HasDerivWithinAt (SharpClassificationSavingProfilesUnrestricted.profileVolume α) (SharpClassificationSavingProfilesUnrestricted.layerDensity α r) (Set.Ici 0) r) ∧ ContinuousOn (SharpClassificationSavingProfilesUnrestricted.layerDensity α) (Set.Ici 0) ∧ StrictMonoOn (SharpClassificationSavingProfilesUnrestricted.layerDensity α) (Set.Ici 0) ∧ Set.BijOn (SharpClassificationSavingProfilesUnrestricted.layerDensity α) (Set.Ici 0) (Set.Ici 0)",
+      "statement_sha256": "16bda85d2688cf09e9bacec3f452d75f02b0d2fdc41cfca60fc67f3259bb7210"
+    },
+    {
+      "cast_targets": [
+        "Nat.cast : ℕ → ℝ"
+      ],
+      "name": "SharpClassificationSavingProfilesUnrestricted.saving_profile_classification",
+      "statement": "∀ {d : ℕ}, 2 ≤ d → ∀ (N : ℕ → Fin d → ℕ) (s : ℕ → SharpClassificationSavingProfilesUnrestricted.Vertex d) (a z : Fin d → ℝ), SharpClassificationSavingProfilesUnrestricted.ScaledBoxes N s a z → ∀ (g : ℕ → ℕ → ℕ) (M : ℕ → ℝ) (F : ℝ → ℝ), SharpClassificationSavingProfilesUnrestricted.BudgetLimit N g M F → ∀ (α : Fin d → ENNReal), SharpClassificationSavingProfilesUnrestricted.SideRatios N M α → (∃ (σ : ℕ → SharpClassificationSavingProfilesUnrestricted.Strategy d), SharpClassificationSavingProfilesUnrestricted.LegalSequence N s g σ ∧ SharpClassificationSavingProfilesUnrestricted.Escaping N s M σ) → SharpClassificationSavingProfilesUnrestricted.escapingLimits N s g M = SharpClassificationSavingProfilesUnrestricted.deadlineProfiles a z α F ∧ (∀ μ ∈ SharpClassificationSavingProfilesUnrestricted.deadlineProfiles a z α F, ∃ (σ : ℕ → SharpClassificationSavingProfilesUnrestricted.Strategy d), SharpClassificationSavingProfilesUnrestricted.LegalSequence N s g σ ∧ SharpClassificationSavingProfilesUnrestricted.Escaping N s M σ ∧ SharpClassificationSavingProfilesUnrestricted.WeaklyConverges (fun (n : ℕ) => SharpClassificationSavingProfilesUnrestricted.savedMeasure (N n) (s n) (σ n) n (M n)) μ) ∧ (∀ (σ : ℕ → SharpClassificationSavingProfilesUnrestricted.Strategy d), SharpClassificationSavingProfilesUnrestricted.LegalSequence N s g σ → SharpClassificationSavingProfilesUnrestricted.Escaping N s M σ → ∀ (ε : ℝ), 0 < ε → ∀ᶠ (n : ℕ) in Filter.atTop, ↑(SharpClassificationSavingProfilesUnrestricted.saved (N n) (s n) (σ n)).card / (SharpClassificationSavingProfilesUnrestricted.firstScale (N n) (M n) * M n) ≤ SharpClassificationSavingProfilesUnrestricted.savedMass α 0 (F (SharpClassificationSavingProfilesUnrestricted.radius a z)) + ε) ∧ (∃ (σ : ℕ → SharpClassificationSavingProfilesUnrestricted.Strategy d), SharpClassificationSavingProfilesUnrestricted.LegalSequence N s g σ ∧ SharpClassificationSavingProfilesUnrestricted.Escaping N s M σ ∧ Filter.Tendsto (fun (n : ℕ) => ↑(SharpClassificationSavingProfilesUnrestricted.saved (N n) (s n) (σ n)).card / (SharpClassificationSavingProfilesUnrestricted.firstScale (N n) (M n) * M n)) Filter.atTop (nhds (SharpClassificationSavingProfilesUnrestricted.savedMass α 0 (F (SharpClassificationSavingProfilesUnrestricted.radius a z))))) ∧ (0 < F (SharpClassificationSavingProfilesUnrestricted.radius a z) → ∀ μ ∈ SharpClassificationSavingProfilesUnrestricted.escapingLimits N s g M, μ Set.univ = ENNReal.ofReal (SharpClassificationSavingProfilesUnrestricted.savedMass α 0 (F (SharpClassificationSavingProfilesUnrestricted.radius a z))) → ∃ (x : Fin d → ℝ), SharpClassificationSavingProfilesUnrestricted.IsCorner a x ∧ F (SharpClassificationSavingProfilesUnrestricted.l1Dist x z) = F (SharpClassificationSavingProfilesUnrestricted.radius a z) ∧ μ = ENNReal.ofReal (SharpClassificationSavingProfilesUnrestricted.savedMass α 0 (F (SharpClassificationSavingProfilesUnrestricted.radius a z))) • MeasureTheory.Measure.dirac x)",
+      "statement_sha256": "aa9a3d3d2b45169c9e21764a23d1cf504430b10d3dce8d0e7f9de7bd14315999",
+      "statement_typed": "∀ {d : ℕ}, 2 ≤ d → ∀ (N : ℕ → Fin d → ℕ) (s : ℕ → SharpClassificationSavingProfilesUnrestricted.Vertex d) (a z : Fin d → ℝ), SharpClassificationSavingProfilesUnrestricted.ScaledBoxes N s a z → ∀ (g : ℕ → ℕ → ℕ) (M : ℕ → ℝ) (F : ℝ → ℝ), SharpClassificationSavingProfilesUnrestricted.BudgetLimit N g M F → ∀ (α : Fin d → ENNReal), SharpClassificationSavingProfilesUnrestricted.SideRatios N M α → (∃ (σ : ℕ → SharpClassificationSavingProfilesUnrestricted.Strategy d), SharpClassificationSavingProfilesUnrestricted.LegalSequence N s g σ ∧ SharpClassificationSavingProfilesUnrestricted.Escaping N s M σ) → SharpClassificationSavingProfilesUnrestricted.escapingLimits N s g M = SharpClassificationSavingProfilesUnrestricted.deadlineProfiles a z α F ∧ (∀ μ ∈ SharpClassificationSavingProfilesUnrestricted.deadlineProfiles a z α F, ∃ (σ : ℕ → SharpClassificationSavingProfilesUnrestricted.Strategy d), SharpClassificationSavingProfilesUnrestricted.LegalSequence N s g σ ∧ SharpClassificationSavingProfilesUnrestricted.Escaping N s M σ ∧ SharpClassificationSavingProfilesUnrestricted.WeaklyConverges (fun (n : ℕ) => SharpClassificationSavingProfilesUnrestricted.savedMeasure (N n) (s n) (σ n) n (M n)) μ) ∧ (∀ (σ : ℕ → SharpClassificationSavingProfilesUnrestricted.Strategy d), SharpClassificationSavingProfilesUnrestricted.LegalSequence N s g σ → SharpClassificationSavingProfilesUnrestricted.Escaping N s M σ → ∀ (ε : ℝ), 0 < ε → ∀ᶠ (n : ℕ) in Filter.atTop, (↑(SharpClassificationSavingProfilesUnrestricted.saved (N n) (s n) (σ n)).card : ℝ) / (SharpClassificationSavingProfilesUnrestricted.firstScale (N n) (M n) * M n) ≤ SharpClassificationSavingProfilesUnrestricted.savedMass α 0 (F (SharpClassificationSavingProfilesUnrestricted.radius a z)) + ε) ∧ (∃ (σ : ℕ → SharpClassificationSavingProfilesUnrestricted.Strategy d), SharpClassificationSavingProfilesUnrestricted.LegalSequence N s g σ ∧ SharpClassificationSavingProfilesUnrestricted.Escaping N s M σ ∧ Filter.Tendsto (fun (n : ℕ) => (↑(SharpClassificationSavingProfilesUnrestricted.saved (N n) (s n) (σ n)).card : ℝ) / (SharpClassificationSavingProfilesUnrestricted.firstScale (N n) (M n) * M n)) Filter.atTop (nhds (SharpClassificationSavingProfilesUnrestricted.savedMass α 0 (F (SharpClassificationSavingProfilesUnrestricted.radius a z))))) ∧ (0 < F (SharpClassificationSavingProfilesUnrestricted.radius a z) → ∀ μ ∈ SharpClassificationSavingProfilesUnrestricted.escapingLimits N s g M, (μ : Set (Fin d → ℝ) → ENNReal) Set.univ = ENNReal.ofReal (SharpClassificationSavingProfilesUnrestricted.savedMass α 0 (F (SharpClassificationSavingProfilesUnrestricted.radius a z))) → ∃ (x : Fin d → ℝ), SharpClassificationSavingProfilesUnrestricted.IsCorner a x ∧ F (SharpClassificationSavingProfilesUnrestricted.l1Dist x z) = F (SharpClassificationSavingProfilesUnrestricted.radius a z) ∧ μ = ENNReal.ofReal (SharpClassificationSavingProfilesUnrestricted.savedMass α 0 (F (SharpClassificationSavingProfilesUnrestricted.radius a z))) • MeasureTheory.Measure.dirac x)"
+    },
+    {
+      "cast_targets": [
+        "Nat.cast : ℕ → ℝ"
+      ],
+      "name": "SharpClassificationSavingProfilesUnrestricted.saving_profiles_on_boxes",
+      "statement": "∀ {d : ℕ}, 2 ≤ d → ∀ (N : ℕ → Fin d → ℕ) (s : ℕ → SharpClassificationSavingProfilesUnrestricted.Vertex d) (a z : Fin d → ℝ), SharpClassificationSavingProfilesUnrestricted.ScaledBoxes N s a z → (∀ (g : ℕ → ℕ → ℕ) (M : ℕ → ℝ) (F : ℝ → ℝ), SharpClassificationSavingProfilesUnrestricted.BudgetLimit N g M F → (∀ᶠ (n : ℕ) in Filter.atTop, IsLeast {t : ℝ | 1 ≤ t ∧ SharpClassificationSavingProfilesUnrestricted.boxVolume (N n) t / t = M n} (SharpClassificationSavingProfilesUnrestricted.firstScale (N n) (M n))) ∧ (∃ (φ : ℕ → ℕ), StrictMono φ ∧ ∃ (α : Fin d → ENNReal), SharpClassificationSavingProfilesUnrestricted.SideRatios (N ∘ φ) (M ∘ φ) α) ∧ ∀ (α : Fin d → ENNReal), SharpClassificationSavingProfilesUnrestricted.SideRatios N M α → ((∃ (i : Fin d) (j : Fin d), i ≠ j ∧ α i = ⊤ ∧ α j = ⊤) ∧ (∀ (r : ℝ), 0 ≤ r → HasDerivWithinAt (SharpClassificationSavingProfilesUnrestricted.profileVolume α) (SharpClassificationSavingProfilesUnrestricted.layerDensity α r) (Set.Ici 0) r) ∧ ContinuousOn (SharpClassificationSavingProfilesUnrestricted.layerDensity α) (Set.Ici 0) ∧ StrictMonoOn (SharpClassificationSavingProfilesUnrestricted.layerDensity α) (Set.Ici 0) ∧ Set.BijOn (SharpClassificationSavingProfilesUnrestricted.layerDensity α) (Set.Ici 0) (Set.Ici 0)) ∧ ((∃ (σ : ℕ → SharpClassificationSavingProfilesUnrestricted.Strategy d), SharpClassificationSavingProfilesUnrestricted.LegalSequence N s g σ ∧ SharpClassificationSavingProfilesUnrestricted.Escaping N s M σ) → SharpClassificationSavingProfilesUnrestricted.escapingLimits N s g M = SharpClassificationSavingProfilesUnrestricted.deadlineProfiles a z α F ∧ (∀ μ ∈ SharpClassificationSavingProfilesUnrestricted.deadlineProfiles a z α F, ∃ (σ : ℕ → SharpClassificationSavingProfilesUnrestricted.Strategy d), SharpClassificationSavingProfilesUnrestricted.LegalSequence N s g σ ∧ SharpClassificationSavingProfilesUnrestricted.Escaping N s M σ ∧ SharpClassificationSavingProfilesUnrestricted.WeaklyConverges (fun (n : ℕ) => SharpClassificationSavingProfilesUnrestricted.savedMeasure (N n) (s n) (σ n) n (M n)) μ) ∧ (∀ (σ : ℕ → SharpClassificationSavingProfilesUnrestricted.Strategy d), SharpClassificationSavingProfilesUnrestricted.LegalSequence N s g σ → SharpClassificationSavingProfilesUnrestricted.Escaping N s M σ → ∀ (ε : ℝ), 0 < ε → ∀ᶠ (n : ℕ) in Filter.atTop, ↑(SharpClassificationSavingProfilesUnrestricted.saved (N n) (s n) (σ n)).card / (SharpClassificationSavingProfilesUnrestricted.firstScale (N n) (M n) * M n) ≤ SharpClassificationSavingProfilesUnrestricted.savedMass α 0 (F (SharpClassificationSavingProfilesUnrestricted.radius a z)) + ε) ∧ (∃ (σ : ℕ → SharpClassificationSavingProfilesUnrestricted.Strategy d), SharpClassificationSavingProfilesUnrestricted.LegalSequence N s g σ ∧ SharpClassificationSavingProfilesUnrestricted.Escaping N s M σ ∧ Filter.Tendsto (fun (n : ℕ) => ↑(SharpClassificationSavingProfilesUnrestricted.saved (N n) (s n) (σ n)).card / (SharpClassificationSavingProfilesUnrestricted.firstScale (N n) (M n) * M n)) Filter.atTop (nhds (SharpClassificationSavingProfilesUnrestricted.savedMass α 0 (F (SharpClassificationSavingProfilesUnrestricted.radius a z))))) ∧ (0 < F (SharpClassificationSavingProfilesUnrestricted.radius a z) → ∀ μ ∈ SharpClassificationSavingProfilesUnrestricted.escapingLimits N s g M, μ Set.univ = ENNReal.ofReal (SharpClassificationSavingProfilesUnrestricted.savedMass α 0 (F (SharpClassificationSavingProfilesUnrestricted.radius a z))) → ∃ (x : Fin d → ℝ), SharpClassificationSavingProfilesUnrestricted.IsCorner a x ∧ F (SharpClassificationSavingProfilesUnrestricted.l1Dist x z) = F (SharpClassificationSavingProfilesUnrestricted.radius a z) ∧ μ = ENNReal.ofReal (SharpClassificationSavingProfilesUnrestricted.savedMass α 0 (F (SharpClassificationSavingProfilesUnrestricted.radius a z))) • MeasureTheory.Measure.dirac x))) ∧ (3 ≤ d → (∀ (i : Fin d), Filter.Tendsto (fun (n : ℕ) => N n i) Filter.atTop Filter.atTop) → ((fun (n : ℕ) => ↑n ^ 2) =o[Filter.atTop] fun (n : ℕ) => ↑(SharpClassificationSavingProfilesUnrestricted.box (N n)).card) → (∀ f ≤ (SharpClassificationSavingProfilesUnrestricted.freeCoordinates N s).card, ∀ (k : ℕ), 1 ≤ k → k ≤ d + f - 2 → (∀ (σ : ℕ → SharpClassificationSavingProfilesUnrestricted.Strategy d), SharpClassificationSavingProfilesUnrestricted.LegalSequence N s (fun (x x_1 : ℕ) => k) σ → SharpClassificationSavingProfilesUnrestricted.Escaping N s (fun (n : ℕ) => ↑n) σ) ∧ (SharpClassificationSavingProfilesUnrestricted.BudgetLimit N (fun (x x_1 : ℕ) => k) (fun (n : ℕ) => ↑n) fun (r : ℝ) => ↑k * r) ∧ (∀ (α : Fin d → ENNReal), SharpClassificationSavingProfilesUnrestricted.SideRatios N (fun (n : ℕ) => ↑n) α → Filter.Tendsto (fun (n : ℕ) => ↑(SharpClassificationSavingProfilesUnrestricted.maxSaved (N n) (s n) fun (x : ℕ) => k) / (SharpClassificationSavingProfilesUnrestricted.firstScale (N n) ↑n * ↑n)) Filter.atTop (nhds (SharpClassificationSavingProfilesUnrestricted.savedMass α 0 (↑k * SharpClassificationSavingProfilesUnrestricted.radius a z))) ∧ ((SharpClassificationSavingProfilesUnrestricted.escapingLimits N s (fun (x x_1 : ℕ) => k) fun (n : ℕ) => ↑n) = SharpClassificationSavingProfilesUnrestricted.deadlineProfiles a z α fun (r : ℝ) => ↑k * r) ∧ ∀ μ ∈ SharpClassificationSavingProfilesUnrestricted.deadlineProfiles a z α fun (r : ℝ) => ↑k * r, ∃ (σ : ℕ → SharpClassificationSavingProfilesUnrestricted.Strategy d), SharpClassificationSavingProfilesUnrestricted.LegalSequence N s (fun (x x_1 : ℕ) => k) σ ∧ SharpClassificationSavingProfilesUnrestricted.Escaping N s (fun (n : ℕ) => ↑n) σ ∧ SharpClassificationSavingProfilesUnrestricted.WeaklyConverges (fun (n : ℕ) => SharpClassificationSavingProfilesUnrestricted.savedMeasure (N n) (s n) (σ n) n ↑n) μ) ∧ (∀ᶠ (n : ℕ) in Filter.atTop, ∃ (h : ℕ), ↑k * SharpClassificationSavingProfilesUnrestricted.radius a z * ↑n ≤ ↑(SharpClassificationSavingProfilesUnrestricted.layerCount (N n) h)) ∧ (Asymptotics.IsEquivalent Filter.atTop (fun (n : ℕ) => ↑(SharpClassificationSavingProfilesUnrestricted.maxSaved (N n) (s n) fun (x : ℕ) => k)) fun (n : ℕ) => ↑(SharpClassificationSavingProfilesUnrestricted.ballCount (N n) (SharpClassificationSavingProfilesUnrestricted.firstLayer (N n) (↑k * SharpClassificationSavingProfilesUnrestricted.radius a z * ↑n)))) ∧ ∀ (σ : ℕ → SharpClassificationSavingProfilesUnrestricted.Strategy d), SharpClassificationSavingProfilesUnrestricted.LegalSequence N s (fun (x x_1 : ℕ) => k) σ → Filter.Tendsto (fun (n : ℕ) => ↑(SharpClassificationSavingProfilesUnrestricted.saved (N n) (s n) (σ n)).card / ↑(SharpClassificationSavingProfilesUnrestricted.maxSaved (N n) (s n) fun (x : ℕ) => k)) Filter.atTop (nhds 1) → ∀ (φ : ℕ → ℕ), StrictMono φ → ∀ (μ : MeasureTheory.Measure (Fin d → ℝ)), SharpClassificationSavingProfilesUnrestricted.WeaklyConverges (fun (j : ℕ) => SharpClassificationSavingProfilesUnrestricted.savedMeasure (N (φ j)) (s (φ j)) (σ (φ j)) (φ j) ↑(φ j)) μ → 0 < μ Set.univ ∧ ∃ (x : Fin d → ℝ), SharpClassificationSavingProfilesUnrestricted.IsCorner a x ∧ SharpClassificationSavingProfilesUnrestricted.l1Dist x z = SharpClassificationSavingProfilesUnrestricted.radius a z ∧ μ = μ Set.univ • MeasureTheory.Measure.dirac x) ∧ ((∀ i ∉ SharpClassificationSavingProfilesUnrestricted.freeCoordinates N s, ∀ (n : ℕ), 1 ≤ n → s n i = 0 ∨ s n i = N n i - 1) → (1 ≤ (SharpClassificationSavingProfilesUnrestricted.freeCoordinates N s).card → ∀ᶠ (n : ℕ) in Filter.atTop, (SharpClassificationSavingProfilesUnrestricted.maxSaved (N n) (s n) fun (x : ℕ) => d + (SharpClassificationSavingProfilesUnrestricted.freeCoordinates N s).card - 1) + 2 = (SharpClassificationSavingProfilesUnrestricted.box (N n)).card) ∧ ((SharpClassificationSavingProfilesUnrestricted.freeCoordinates N s).card = 0 → ∀ᶠ (n : ℕ) in Filter.atTop, (SharpClassificationSavingProfilesUnrestricted.maxSaved (N n) (s n) fun (x : ℕ) => d - 1) + 1 + ⨅ (i : Fin d), N n i - 1 = (SharpClassificationSavingProfilesUnrestricted.box (N n)).card) ∧ ∀ (k : ℕ), d + (SharpClassificationSavingProfilesUnrestricted.freeCoordinates N s).card ≤ k → ∀ᶠ (n : ℕ) in Filter.atTop, (SharpClassificationSavingProfilesUnrestricted.maxSaved (N n) (s n) fun (x : ℕ) => k) + 1 = (SharpClassificationSavingProfilesUnrestricted.box (N n)).card)) ∧ ∀ (w : ℕ → ℕ) (s' : ℕ → SharpClassificationSavingProfilesUnrestricted.Vertex 3) (z' : Fin 3 → ℝ), (∀ (n : ℕ), 1 ≤ n → 0 < w n) → Filter.Tendsto w Filter.atTop Filter.atTop → ((fun (n : ℕ) => ↑(w n)) =o[Filter.atTop] fun (n : ℕ) => ↑n) → (∀ (n : ℕ), 1 ≤ n → s' n ∈ SharpClassificationSavingProfilesUnrestricted.box ![n, n, w n]) → (∀ (i : Fin 3), Filter.Tendsto (fun (n : ℕ) => ↑(s' n i) / ↑n) Filter.atTop (nhds (z' i))) → (Asymptotics.IsEquivalent Filter.atTop (fun (n : ℕ) => ↑(SharpClassificationSavingProfilesUnrestricted.maxSaved ![n, n, w n] (s' n) fun (x : ℕ) => 1)) fun (n : ℕ) => ↑n ^ (3 / 2) * SharpClassificationSavingProfilesUnrestricted.slabLambda (SharpClassificationSavingProfilesUnrestricted.radius ![1, 1, 0] z') (↑(w n) / √↑n)) ∧ (Filter.Tendsto (fun (n : ℕ) => ↑(w n) / √↑n) Filter.atTop (nhds 0) → Asymptotics.IsEquivalent Filter.atTop (fun (n : ℕ) => ↑(SharpClassificationSavingProfilesUnrestricted.maxSaved ![n, n, w n] (s' n) fun (x : ℕ) => 1)) fun (n : ℕ) => SharpClassificationSavingProfilesUnrestricted.radius ![1, 1, 0] z' ^ 2 * ↑n ^ 2 / (2 * ↑(w n))) ∧ ((∀ᶠ (n : ℕ) in Filter.atTop, √(2 * SharpClassificationSavingProfilesUnrestricted.radius ![1, 1, 0] z') ≤ ↑(w n) / √↑n) → Asymptotics.IsEquivalent Filter.atTop (fun (n : ℕ) => ↑(SharpClassificationSavingProfilesUnrestricted.maxSaved ![n, n, w n] (s' n) fun (x : ℕ) => 1)) fun (n : ℕ) => √2 / 3 * SharpClassificationSavingProfilesUnrestricted.radius ![1, 1, 0] z' ^ (3 / 2) * ↑n ^ (3 / 2)) ∧ ¬∃ (K : ℝ) (p : ℝ), ∀ (c : ℝ), 0 < c → c ≤ √(2 * SharpClassificationSavingProfilesUnrestricted.radius ![1, 1, 0] z') → SharpClassificationSavingProfilesUnrestricted.slabLambda (SharpClassificationSavingProfilesUnrestricted.radius ![1, 1, 0] z') c = K * c ^ p",
+      "statement_sha256": "21322650f751d155b95b2573b6ce8d39fdfaf797c4ed3c9c536c231cd63c8223",
+      "statement_typed": "∀ {d : ℕ}, 2 ≤ d → ∀ (N : ℕ → Fin d → ℕ) (s : ℕ → SharpClassificationSavingProfilesUnrestricted.Vertex d) (a z : Fin d → ℝ), SharpClassificationSavingProfilesUnrestricted.ScaledBoxes N s a z → (∀ (g : ℕ → ℕ → ℕ) (M : ℕ → ℝ) (F : ℝ → ℝ), SharpClassificationSavingProfilesUnrestricted.BudgetLimit N g M F → (∀ᶠ (n : ℕ) in Filter.atTop, IsLeast {t : ℝ | 1 ≤ t ∧ SharpClassificationSavingProfilesUnrestricted.boxVolume (N n) t / t = M n} (SharpClassificationSavingProfilesUnrestricted.firstScale (N n) (M n))) ∧ (∃ (φ : ℕ → ℕ), StrictMono φ ∧ ∃ (α : Fin d → ENNReal), SharpClassificationSavingProfilesUnrestricted.SideRatios (N ∘ φ) (M ∘ φ) α) ∧ ∀ (α : Fin d → ENNReal), SharpClassificationSavingProfilesUnrestricted.SideRatios N M α → ((∃ (i : Fin d) (j : Fin d), i ≠ j ∧ α i = ⊤ ∧ α j = ⊤) ∧ (∀ (r : ℝ), 0 ≤ r → HasDerivWithinAt (SharpClassificationSavingProfilesUnrestricted.profileVolume α) (SharpClassificationSavingProfilesUnrestricted.layerDensity α r) (Set.Ici 0) r) ∧ ContinuousOn (SharpClassificationSavingProfilesUnrestricted.layerDensity α) (Set.Ici 0) ∧ StrictMonoOn (SharpClassificationSavingProfilesUnrestricted.layerDensity α) (Set.Ici 0) ∧ Set.BijOn (SharpClassificationSavingProfilesUnrestricted.layerDensity α) (Set.Ici 0) (Set.Ici 0)) ∧ ((∃ (σ : ℕ → SharpClassificationSavingProfilesUnrestricted.Strategy d), SharpClassificationSavingProfilesUnrestricted.LegalSequence N s g σ ∧ SharpClassificationSavingProfilesUnrestricted.Escaping N s M σ) → SharpClassificationSavingProfilesUnrestricted.escapingLimits N s g M = SharpClassificationSavingProfilesUnrestricted.deadlineProfiles a z α F ∧ (∀ μ ∈ SharpClassificationSavingProfilesUnrestricted.deadlineProfiles a z α F, ∃ (σ : ℕ → SharpClassificationSavingProfilesUnrestricted.Strategy d), SharpClassificationSavingProfilesUnrestricted.LegalSequence N s g σ ∧ SharpClassificationSavingProfilesUnrestricted.Escaping N s M σ ∧ SharpClassificationSavingProfilesUnrestricted.WeaklyConverges (fun (n : ℕ) => SharpClassificationSavingProfilesUnrestricted.savedMeasure (N n) (s n) (σ n) n (M n)) μ) ∧ (∀ (σ : ℕ → SharpClassificationSavingProfilesUnrestricted.Strategy d), SharpClassificationSavingProfilesUnrestricted.LegalSequence N s g σ → SharpClassificationSavingProfilesUnrestricted.Escaping N s M σ → ∀ (ε : ℝ), 0 < ε → ∀ᶠ (n : ℕ) in Filter.atTop, (↑(SharpClassificationSavingProfilesUnrestricted.saved (N n) (s n) (σ n)).card : ℝ) / (SharpClassificationSavingProfilesUnrestricted.firstScale (N n) (M n) * M n) ≤ SharpClassificationSavingProfilesUnrestricted.savedMass α 0 (F (SharpClassificationSavingProfilesUnrestricted.radius a z)) + ε) ∧ (∃ (σ : ℕ → SharpClassificationSavingProfilesUnrestricted.Strategy d), SharpClassificationSavingProfilesUnrestricted.LegalSequence N s g σ ∧ SharpClassificationSavingProfilesUnrestricted.Escaping N s M σ ∧ Filter.Tendsto (fun (n : ℕ) => (↑(SharpClassificationSavingProfilesUnrestricted.saved (N n) (s n) (σ n)).card : ℝ) / (SharpClassificationSavingProfilesUnrestricted.firstScale (N n) (M n) * M n)) Filter.atTop (nhds (SharpClassificationSavingProfilesUnrestricted.savedMass α 0 (F (SharpClassificationSavingProfilesUnrestricted.radius a z))))) ∧ (0 < F (SharpClassificationSavingProfilesUnrestricted.radius a z) → ∀ μ ∈ SharpClassificationSavingProfilesUnrestricted.escapingLimits N s g M, (μ : Set (Fin d → ℝ) → ENNReal) Set.univ = ENNReal.ofReal (SharpClassificationSavingProfilesUnrestricted.savedMass α 0 (F (SharpClassificationSavingProfilesUnrestricted.radius a z))) → ∃ (x : Fin d → ℝ), SharpClassificationSavingProfilesUnrestricted.IsCorner a x ∧ F (SharpClassificationSavingProfilesUnrestricted.l1Dist x z) = F (SharpClassificationSavingProfilesUnrestricted.radius a z) ∧ μ = ENNReal.ofReal (SharpClassificationSavingProfilesUnrestricted.savedMass α 0 (F (SharpClassificationSavingProfilesUnrestricted.radius a z))) • MeasureTheory.Measure.dirac x))) ∧ (3 ≤ d → (∀ (i : Fin d), Filter.Tendsto (fun (n : ℕ) => N n i) Filter.atTop Filter.atTop) → ((fun (n : ℕ) => (↑n : ℝ) ^ 2) =o[Filter.atTop] fun (n : ℕ) => (↑(SharpClassificationSavingProfilesUnrestricted.box (N n)).card : ℝ)) → (∀ f ≤ (SharpClassificationSavingProfilesUnrestricted.freeCoordinates N s).card, ∀ (k : ℕ), 1 ≤ k → k ≤ d + f - 2 → (∀ (σ : ℕ → SharpClassificationSavingProfilesUnrestricted.Strategy d), SharpClassificationSavingProfilesUnrestricted.LegalSequence N s (fun (x x_1 : ℕ) => k) σ → SharpClassificationSavingProfilesUnrestricted.Escaping N s (fun (n : ℕ) => (↑n : ℝ)) σ) ∧ (SharpClassificationSavingProfilesUnrestricted.BudgetLimit N (fun (x x_1 : ℕ) => k) (fun (n : ℕ) => (↑n : ℝ)) fun (r : ℝ) => (↑k : ℝ) * r) ∧ (∀ (α : Fin d → ENNReal), SharpClassificationSavingProfilesUnrestricted.SideRatios N (fun (n : ℕ) => (↑n : ℝ)) α → Filter.Tendsto (fun (n : ℕ) => (↑(SharpClassificationSavingProfilesUnrestricted.maxSaved (N n) (s n) fun (x : ℕ) => k) : ℝ) / (SharpClassificationSavingProfilesUnrestricted.firstScale (N n) (↑n : ℝ) * (↑n : ℝ))) Filter.atTop (nhds (SharpClassificationSavingProfilesUnrestricted.savedMass α 0 ((↑k : ℝ) * SharpClassificationSavingProfilesUnrestricted.radius a z))) ∧ ((SharpClassificationSavingProfilesUnrestricted.escapingLimits N s (fun (x x_1 : ℕ) => k) fun (n : ℕ) => (↑n : ℝ)) = SharpClassificationSavingProfilesUnrestricted.deadlineProfiles a z α fun (r : ℝ) => (↑k : ℝ) * r) ∧ ∀ μ ∈ SharpClassificationSavingProfilesUnrestricted.deadlineProfiles a z α fun (r : ℝ) => (↑k : ℝ) * r, ∃ (σ : ℕ → SharpClassificationSavingProfilesUnrestricted.Strategy d), SharpClassificationSavingProfilesUnrestricted.LegalSequence N s (fun (x x_1 : ℕ) => k) σ ∧ SharpClassificationSavingProfilesUnrestricted.Escaping N s (fun (n : ℕ) => (↑n : ℝ)) σ ∧ SharpClassificationSavingProfilesUnrestricted.WeaklyConverges (fun (n : ℕ) => SharpClassificationSavingProfilesUnrestricted.savedMeasure (N n) (s n) (σ n) n (↑n : ℝ)) μ) ∧ (∀ᶠ (n : ℕ) in Filter.atTop, ∃ (h : ℕ), (↑k : ℝ) * SharpClassificationSavingProfilesUnrestricted.radius a z * (↑n : ℝ) ≤ (↑(SharpClassificationSavingProfilesUnrestricted.layerCount (N n) h) : ℝ)) ∧ (Asymptotics.IsEquivalent Filter.atTop (fun (n : ℕ) => (↑(SharpClassificationSavingProfilesUnrestricted.maxSaved (N n) (s n) fun (x : ℕ) => k) : ℝ)) fun (n : ℕ) => (↑(SharpClassificationSavingProfilesUnrestricted.ballCount (N n) (SharpClassificationSavingProfilesUnrestricted.firstLayer (N n) ((↑k : ℝ) * SharpClassificationSavingProfilesUnrestricted.radius a z * (↑n : ℝ)))) : ℝ)) ∧ ∀ (σ : ℕ → SharpClassificationSavingProfilesUnrestricted.Strategy d), SharpClassificationSavingProfilesUnrestricted.LegalSequence N s (fun (x x_1 : ℕ) => k) σ → Filter.Tendsto (fun (n : ℕ) => (↑(SharpClassificationSavingProfilesUnrestricted.saved (N n) (s n) (σ n)).card : ℝ) / (↑(SharpClassificationSavingProfilesUnrestricted.maxSaved (N n) (s n) fun (x : ℕ) => k) : ℝ)) Filter.atTop (nhds 1) → ∀ (φ : ℕ → ℕ), StrictMono φ → ∀ (μ : MeasureTheory.Measure (Fin d → ℝ)), SharpClassificationSavingProfilesUnrestricted.WeaklyConverges (fun (j : ℕ) => SharpClassificationSavingProfilesUnrestricted.savedMeasure (N (φ j)) (s (φ j)) (σ (φ j)) (φ j) (↑(φ j) : ℝ)) μ → 0 < (μ : Set (Fin d → ℝ) → ENNReal) Set.univ ∧ ∃ (x : Fin d → ℝ), SharpClassificationSavingProfilesUnrestricted.IsCorner a x ∧ SharpClassificationSavingProfilesUnrestricted.l1Dist x z = SharpClassificationSavingProfilesUnrestricted.radius a z ∧ μ = (μ : Set (Fin d → ℝ) → ENNReal) Set.univ • MeasureTheory.Measure.dirac x) ∧ ((∀ i ∉ SharpClassificationSavingProfilesUnrestricted.freeCoordinates N s, ∀ (n : ℕ), 1 ≤ n → s n i = 0 ∨ s n i = N n i - 1) → (1 ≤ (SharpClassificationSavingProfilesUnrestricted.freeCoordinates N s).card → ∀ᶠ (n : ℕ) in Filter.atTop, (SharpClassificationSavingProfilesUnrestricted.maxSaved (N n) (s n) fun (x : ℕ) => d + (SharpClassificationSavingProfilesUnrestricted.freeCoordinates N s).card - 1) + 2 = (SharpClassificationSavingProfilesUnrestricted.box (N n)).card) ∧ ((SharpClassificationSavingProfilesUnrestricted.freeCoordinates N s).card = 0 → ∀ᶠ (n : ℕ) in Filter.atTop, (SharpClassificationSavingProfilesUnrestricted.maxSaved (N n) (s n) fun (x : ℕ) => d - 1) + 1 + ⨅ (i : Fin d), N n i - 1 = (SharpClassificationSavingProfilesUnrestricted.box (N n)).card) ∧ ∀ (k : ℕ), d + (SharpClassificationSavingProfilesUnrestricted.freeCoordinates N s).card ≤ k → ∀ᶠ (n : ℕ) in Filter.atTop, (SharpClassificationSavingProfilesUnrestricted.maxSaved (N n) (s n) fun (x : ℕ) => k) + 1 = (SharpClassificationSavingProfilesUnrestricted.box (N n)).card)) ∧ ∀ (w : ℕ → ℕ) (s' : ℕ → SharpClassificationSavingProfilesUnrestricted.Vertex 3) (z' : Fin 3 → ℝ), (∀ (n : ℕ), 1 ≤ n → 0 < w n) → Filter.Tendsto w Filter.atTop Filter.atTop → ((fun (n : ℕ) => (↑(w n) : ℝ)) =o[Filter.atTop] fun (n : ℕ) => (↑n : ℝ)) → (∀ (n : ℕ), 1 ≤ n → s' n ∈ SharpClassificationSavingProfilesUnrestricted.box ![n, n, w n]) → (∀ (i : Fin 3), Filter.Tendsto (fun (n : ℕ) => (↑(s' n i) : ℝ) / (↑n : ℝ)) Filter.atTop (nhds (z' i))) → (Asymptotics.IsEquivalent Filter.atTop (fun (n : ℕ) => (↑(SharpClassificationSavingProfilesUnrestricted.maxSaved ![n, n, w n] (s' n) fun (x : ℕ) => 1) : ℝ)) fun (n : ℕ) => (↑n : ℝ) ^ (3 / 2) * SharpClassificationSavingProfilesUnrestricted.slabLambda (SharpClassificationSavingProfilesUnrestricted.radius ![1, 1, 0] z') ((↑(w n) : ℝ) / √(↑n : ℝ))) ∧ (Filter.Tendsto (fun (n : ℕ) => (↑(w n) : ℝ) / √(↑n : ℝ)) Filter.atTop (nhds 0) → Asymptotics.IsEquivalent Filter.atTop (fun (n : ℕ) => (↑(SharpClassificationSavingProfilesUnrestricted.maxSaved ![n, n, w n] (s' n) fun (x : ℕ) => 1) : ℝ)) fun (n : ℕ) => SharpClassificationSavingProfilesUnrestricted.radius ![1, 1, 0] z' ^ 2 * (↑n : ℝ) ^ 2 / (2 * (↑(w n) : ℝ))) ∧ ((∀ᶠ (n : ℕ) in Filter.atTop, √(2 * SharpClassificationSavingProfilesUnrestricted.radius ![1, 1, 0] z') ≤ (↑(w n) : ℝ) / √(↑n : ℝ)) → Asymptotics.IsEquivalent Filter.atTop (fun (n : ℕ) => (↑(SharpClassificationSavingProfilesUnrestricted.maxSaved ![n, n, w n] (s' n) fun (x : ℕ) => 1) : ℝ)) fun (n : ℕ) => √2 / 3 * SharpClassificationSavingProfilesUnrestricted.radius ![1, 1, 0] z' ^ (3 / 2) * (↑n : ℝ) ^ (3 / 2)) ∧ ¬∃ (K : ℝ) (p : ℝ), ∀ (c : ℝ), 0 < c → c ≤ √(2 * SharpClassificationSavingProfilesUnrestricted.radius ![1, 1, 0] z') → SharpClassificationSavingProfilesUnrestricted.slabLambda (SharpClassificationSavingProfilesUnrestricted.radius ![1, 1, 0] z') c = K * c ^ p"
+    },
+    {
+      "cast_targets": [
+        "Nat.cast : ℕ → ℝ"
+      ],
+      "name": "SharpClassificationSavingProfilesUnrestricted.slab_crossover",
+      "statement": "∀ (w : ℕ → ℕ) (s : ℕ → SharpClassificationSavingProfilesUnrestricted.Vertex 3) (z : Fin 3 → ℝ), (∀ (n : ℕ), 1 ≤ n → 0 < w n) → Filter.Tendsto w Filter.atTop Filter.atTop → ((fun (n : ℕ) => ↑(w n)) =o[Filter.atTop] fun (n : ℕ) => ↑n) → (∀ (n : ℕ), 1 ≤ n → s n ∈ SharpClassificationSavingProfilesUnrestricted.box ![n, n, w n]) → (∀ (i : Fin 3), Filter.Tendsto (fun (n : ℕ) => ↑(s n i) / ↑n) Filter.atTop (nhds (z i))) → (Asymptotics.IsEquivalent Filter.atTop (fun (n : ℕ) => ↑(SharpClassificationSavingProfilesUnrestricted.maxSaved ![n, n, w n] (s n) fun (x : ℕ) => 1)) fun (n : ℕ) => ↑n ^ (3 / 2) * SharpClassificationSavingProfilesUnrestricted.slabLambda (SharpClassificationSavingProfilesUnrestricted.radius ![1, 1, 0] z) (↑(w n) / √↑n)) ∧ (Filter.Tendsto (fun (n : ℕ) => ↑(w n) / √↑n) Filter.atTop (nhds 0) → Asymptotics.IsEquivalent Filter.atTop (fun (n : ℕ) => ↑(SharpClassificationSavingProfilesUnrestricted.maxSaved ![n, n, w n] (s n) fun (x : ℕ) => 1)) fun (n : ℕ) => SharpClassificationSavingProfilesUnrestricted.radius ![1, 1, 0] z ^ 2 * ↑n ^ 2 / (2 * ↑(w n))) ∧ ((∀ᶠ (n : ℕ) in Filter.atTop, √(2 * SharpClassificationSavingProfilesUnrestricted.radius ![1, 1, 0] z) ≤ ↑(w n) / √↑n) → Asymptotics.IsEquivalent Filter.atTop (fun (n : ℕ) => ↑(SharpClassificationSavingProfilesUnrestricted.maxSaved ![n, n, w n] (s n) fun (x : ℕ) => 1)) fun (n : ℕ) => √2 / 3 * SharpClassificationSavingProfilesUnrestricted.radius ![1, 1, 0] z ^ (3 / 2) * ↑n ^ (3 / 2)) ∧ ¬∃ (K : ℝ) (p : ℝ), ∀ (c : ℝ), 0 < c → c ≤ √(2 * SharpClassificationSavingProfilesUnrestricted.radius ![1, 1, 0] z) → SharpClassificationSavingProfilesUnrestricted.slabLambda (SharpClassificationSavingProfilesUnrestricted.radius ![1, 1, 0] z) c = K * c ^ p",
+      "statement_sha256": "b33664be40d51871f3b0be902190243dae9f5a97da9b45b4e06083d633d1e410",
+      "statement_typed": "∀ (w : ℕ → ℕ) (s : ℕ → SharpClassificationSavingProfilesUnrestricted.Vertex 3) (z : Fin 3 → ℝ), (∀ (n : ℕ), 1 ≤ n → 0 < w n) → Filter.Tendsto w Filter.atTop Filter.atTop → ((fun (n : ℕ) => (↑(w n) : ℝ)) =o[Filter.atTop] fun (n : ℕ) => (↑n : ℝ)) → (∀ (n : ℕ), 1 ≤ n → s n ∈ SharpClassificationSavingProfilesUnrestricted.box ![n, n, w n]) → (∀ (i : Fin 3), Filter.Tendsto (fun (n : ℕ) => (↑(s n i) : ℝ) / (↑n : ℝ)) Filter.atTop (nhds (z i))) → (Asymptotics.IsEquivalent Filter.atTop (fun (n : ℕ) => (↑(SharpClassificationSavingProfilesUnrestricted.maxSaved ![n, n, w n] (s n) fun (x : ℕ) => 1) : ℝ)) fun (n : ℕ) => (↑n : ℝ) ^ (3 / 2) * SharpClassificationSavingProfilesUnrestricted.slabLambda (SharpClassificationSavingProfilesUnrestricted.radius ![1, 1, 0] z) ((↑(w n) : ℝ) / √(↑n : ℝ))) ∧ (Filter.Tendsto (fun (n : ℕ) => (↑(w n) : ℝ) / √(↑n : ℝ)) Filter.atTop (nhds 0) → Asymptotics.IsEquivalent Filter.atTop (fun (n : ℕ) => (↑(SharpClassificationSavingProfilesUnrestricted.maxSaved ![n, n, w n] (s n) fun (x : ℕ) => 1) : ℝ)) fun (n : ℕ) => SharpClassificationSavingProfilesUnrestricted.radius ![1, 1, 0] z ^ 2 * (↑n : ℝ) ^ 2 / (2 * (↑(w n) : ℝ))) ∧ ((∀ᶠ (n : ℕ) in Filter.atTop, √(2 * SharpClassificationSavingProfilesUnrestricted.radius ![1, 1, 0] z) ≤ (↑(w n) : ℝ) / √(↑n : ℝ)) → Asymptotics.IsEquivalent Filter.atTop (fun (n : ℕ) => (↑(SharpClassificationSavingProfilesUnrestricted.maxSaved ![n, n, w n] (s n) fun (x : ℕ) => 1) : ℝ)) fun (n : ℕ) => √2 / 3 * SharpClassificationSavingProfilesUnrestricted.radius ![1, 1, 0] z ^ (3 / 2) * (↑n : ℝ) ^ (3 / 2)) ∧ ¬∃ (K : ℝ) (p : ℝ), ∀ (c : ℝ), 0 < c → c ≤ √(2 * SharpClassificationSavingProfilesUnrestricted.radius ![1, 1, 0] z) → SharpClassificationSavingProfilesUnrestricted.slabLambda (SharpClassificationSavingProfilesUnrestricted.radius ![1, 1, 0] z) c = K * c ^ p"
+    }
+  ]
+}

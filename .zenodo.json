@@ -1,0 +1,77 @@
+{
+  "creators": [
+    {
+      "name": "Hughes, Tyler B.",
+      "orcid": "0000-0001-6221-9014"
+    }
+  ],
+  "title": "Saving profiles of escaping fires on lattice boxes",
+  "description": "A fire starts at one vertex of a d-dimensional lattice box. In every turn a limited number of vertices anywhere may be defended, then the fire spreads to all undefended neighbours. Under scaling hypotheses that the theorems state in full, we classify the weak subsequential limits of the normalized counting measures of the saved vertices over all sequences of strategies under which the fire escapes, if one exists. They are exactly the countable sums of point masses satisfying an explicit budget inequality at every distance from the ignition. This gives the sharp maximum of the limiting normalized number saved. For constant numbers of firefighters we find, under further hypotheses, the asymptotic maximum at small strengths for d >= 3 and the exact maximum at larger strengths in large boxes. For slabs n x n x w with one firefighter, w tending to infinity, w = o(n) and ignition/n converging, we find an explicit crossover at thickness order sqrt(n). Lean proves 7 of 7 compared statements. Generated and checked by AI systems. No human mathematician has yet refereed the proof.",
+  "upload_type": "software",
+  "access_right": "open",
+  "license": "apache-2.0",
+  "language": "eng",
+  "keywords": [
+    "Lean 4",
+    "formalized mathematics",
+    "theorem proving",
+    "firefighter problem",
+    "lattice boxes",
+    "vertex isoperimetry",
+    "weak convergence of measures",
+    "math.CO",
+    "math.PR",
+    "MSC 2020: 05C57",
+    "MSC 2020: 05C35",
+    "MSC 2020: 60B10"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://mathdiscoveries.org/results/firefighting-saving-profiles-on-lattice-boxes",
+      "relation": "isSupplementTo",
+      "resource_type": "other",
+      "scheme": "url"
+    },
+    {
+      "identifier": "10.1016/j.dam.2025.08.026",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.1016/j.dam.2007.06.002",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.1016/0097-3165(91)90021-8",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "arXiv:1101.0964",
+      "relation": "references",
+      "scheme": "arxiv"
+    },
+    {
+      "identifier": "arXiv:1305.7076",
+      "relation": "references",
+      "scheme": "arxiv"
+    },
+    {
+      "identifier": "10.1016/j.disc.2022.113103",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "arXiv:1907.07450",
+      "relation": "references",
+      "scheme": "arxiv"
+    },
+    {
+      "identifier": "arXiv:2612.06458",
+      "relation": "references",
+      "scheme": "arxiv"
+    }
+  ],
+  "notes": "Unrefereed. Generated and checked by AI systems."
+}

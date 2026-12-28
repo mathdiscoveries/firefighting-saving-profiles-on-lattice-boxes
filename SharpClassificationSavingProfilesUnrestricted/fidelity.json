@@ -1,0 +1,349 @@
+{
+  "schema_version": 2,
+  "discipline": "pure-math",
+  "sources_sha256": "b976d61c5a22b3eee00322762a0ccc4fd706cb6b7672ff4216d1ecae7710ab64",
+  "scope": {
+    "axiom_reports": 463,
+    "specification_definitions": 42,
+    "compared_theorems": 7,
+    "supporting": 456,
+    "note": "Verify.lean lists 463 distinct axiom queries, comprising the seven compared theorems and 456 other reports, including 100 Sanity theorems. The comparator checked 42 definition entries. The packet names 33 source definitions, abbreviations and structures. The receipt separately records a trusted definition surface of 108 entries. Definitions and helpers such as the savedMeasure_finite instance have no standalone query in this list."
+  },
+  "claims": [
+    {
+      "id": "C1",
+      "claim_id": "C1",
+      "is_main": true,
+      "informal_statement": "Let T_n be the smallest solution of V_n(T_n)/T_n=M_n, which exists for all\nsufficiently large n. [Theorem context: Let d >= 2, let the sides N_{i,n} divided by n converge to a_i with some a_i > 0, let the ignition divided by n converge to z, and let the allowances g_n, the scale M_n and the limit F satisfy the budget hypotheses: M_n > 0 tends to infinity, n M_n = o(|Q_n|), the allowances through turn floor(un) divided by M_n tend to F(u) for every u >= 0, and F is continuous and nondecreasing with F(0) = 0. For all large n the equation V_n(t)/t = M_n has a smallest solution T_n >= 1. Along some subsequence all ratios N_{i,n}/T_n converge in [0, infinity].]",
+      "lean_theorem": "SharpClassificationSavingProfilesUnrestricted.first_scale_and_ratio_subsequence",
+      "lean_statement_sha256": "86ea06dcd2fcce772a72ef20a54e1c086c6e2d281923469c23b00dde6dfe40d0",
+      "witness_coverage": "required",
+      "nonvacuous_witness": "SharpClassificationSavingProfilesUnrestricted.Sanity.first_scale_and_ratio_subsequence_nonvacuous",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "justification": "Under ScaledBoxes and BudgetLimit the first conjunct gives eventual IsLeast for the real solution set with t ≥ 1. This supplies membership, the equation for the product of truncated sides and minimality of firstScale, even if there is another root."
+    },
+    {
+      "id": "C2",
+      "claim_id": "C2",
+      "is_main": true,
+      "informal_statement": "Suppose N_{i,n}/T_n→α_i∈[0,∞] for every i; this additional\nconvergence can always be obtained by passage to a subsequence. [Theorem context: Let d >= 2, let the sides N_{i,n} divided by n converge to a_i with some a_i > 0, let the ignition divided by n converge to z, and let the allowances g_n, the scale M_n and the limit F satisfy the budget hypotheses: M_n > 0 tends to infinity, n M_n = o(|Q_n|), the allowances through turn floor(un) divided by M_n tend to F(u) for every u >= 0, and F is continuous and nondecreasing with F(0) = 0. For all large n the equation V_n(t)/t = M_n has a smallest solution T_n >= 1. Along some subsequence all ratios N_{i,n}/T_n converge in [0, infinity].]",
+      "lean_theorem": "SharpClassificationSavingProfilesUnrestricted.first_scale_and_ratio_subsequence",
+      "lean_statement_sha256": "86ea06dcd2fcce772a72ef20a54e1c086c6e2d281923469c23b00dde6dfe40d0",
+      "witness_coverage": "required",
+      "nonvacuous_witness": "SharpClassificationSavingProfilesUnrestricted.Sanity.first_scale_and_ratio_subsequence_nonvacuous",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "justification": "The second conjunct selects one StrictMono map φ for all coordinates. SideRatios composes both N and M with φ and allows both zero and infinity in the limit. Eventual positivity of the first scale makes the extended ratios the stated quotients."
+    },
+    {
+      "id": "C3",
+      "claim_id": "C3",
+      "is_main": true,
+      "informal_statement": "Then at least two α_i are infinite, and A is a continuous strictly\nincreasing bijection of [0,∞) onto itself.",
+      "lean_theorem": "SharpClassificationSavingProfilesUnrestricted.layer_density_bijection",
+      "lean_statement_sha256": "16bda85d2688cf09e9bacec3f452d75f02b0d2fdc41cfca60fc67f3259bb7210",
+      "witness_coverage": "required",
+      "nonvacuous_witness": "SharpClassificationSavingProfilesUnrestricted.Sanity.layer_density_bijection_nonvacuous",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "justification": "With SideRatios, two distinct indices have value ⊤. The volume uses precisely the positive indices, the sum cutoff and the product normalizer. HasDerivWithinAt on [0,∞) certifies the derivative even at zero. ContinuousOn, StrictMonoOn and BijOn give all three properties with that same domain and range."
+    },
+    {
+      "id": "C4",
+      "claim_id": "C4",
+      "is_main": true,
+      "informal_statement": "Suppose at least one escaping sequence exists. The complete set\nof weak subsequential limits over escaping sequences of the measures (T_nM_n)^(−1)Σ_{v∈E_n}δ_{v/n} is\nexactly the zero measure and the measures Σ_i H_{q(x_i)}(b_i)δ_{x_i}, where the index set is finite or\ncountably infinite, the x_i are distinct points of Q, the b_i are positive real numbers, and\nΣ_{i:||x_i−z||₁≤r}b_i≤F(r) for every r≥0. Every listed measure is realizable along the full sequence. [Theorem context: Under the hypotheses of layer_density_bijection, suppose that a legal escaping sequence exists. Then the weak subsequential limits of the saved measures over all legal escaping sequences are exactly the countable sums of point masses H_{q(x)}(b_x) at distinct points x of the limiting box with b_x > 0, where the b_x with |x - z|_1 <= r add up to at most F(r) for every r >= 0. Each of them is the limit along the full sequence of one legal escaping sequence. The normalized number saved by a legal escaping sequence is at most H_0(F(R)) + epsilon for every epsilon > 0 and all large n, and some legal escaping sequence attains H_0(F(R)) in the limit. If F(R) > 0, every limit of mass H_0(F(R)) is a point mass at one corner x of the limiting box with F(|x - z|_1) = F(R).]",
+      "lean_theorem": "SharpClassificationSavingProfilesUnrestricted.saving_profile_classification",
+      "lean_statement_sha256": "aa9a3d3d2b45169c9e21764a23d1cf504430b10d3dce8d0e7f9de7bd14315999",
+      "witness_coverage": "required",
+      "nonvacuous_witness": "SharpClassificationSavingProfilesUnrestricted.Sanity.saving_profile_classification_nonvacuous",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "justification": "Given the stated existence of a legal escaping sequence and convergent ratios, the first two conjuncts identify all weak subsequential limits and realize each on the full sequence. The original index scales both locations and masses. A countable subset of the limit box gives distinct sites and permits the empty profile. Costs are positive there and summed at every closed distance cutoff. The weights are exactly H at the strict interior count."
+    },
+    {
+      "id": "C5",
+      "claim_id": "C5",
+      "is_main": true,
+      "informal_statement": "In particular, the sharp upper bound on the limiting\nnormalized number saved is H_0(F(R)), and it is attained. If F(R)>0, every maximizing limiting\nmeasure is supported on one corner x of Q with F(||x−z||₁)=F(R). [Theorem context: Under the hypotheses of layer_density_bijection, suppose that a legal escaping sequence exists. Then the weak subsequential limits of the saved measures over all legal escaping sequences are exactly the countable sums of point masses H_{q(x)}(b_x) at distinct points x of the limiting box with b_x > 0, where the b_x with |x - z|_1 <= r add up to at most F(r) for every r >= 0. Each of them is the limit along the full sequence of one legal escaping sequence. The normalized number saved by a legal escaping sequence is at most H_0(F(R)) + epsilon for every epsilon > 0 and all large n, and some legal escaping sequence attains H_0(F(R)) in the limit. If F(R) > 0, every limit of mass H_0(F(R)) is a point mass at one corner x of the limiting box with F(|x - z|_1) = F(R).]",
+      "lean_theorem": "SharpClassificationSavingProfilesUnrestricted.saving_profile_classification",
+      "lean_statement_sha256": "aa9a3d3d2b45169c9e21764a23d1cf504430b10d3dce8d0e7f9de7bd14315999",
+      "witness_coverage": "required",
+      "nonvacuous_witness": "SharpClassificationSavingProfilesUnrestricted.Sanity.saving_profile_classification_nonvacuous",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "justification": "With the same ratio and escape premises, the last three conjuncts give an eventual bound for each positive tolerance, a legal escaping sequence tending to the bound, and the Dirac identity for every maximizing limit when F(R) is positive. The condition is equality of F values, so it allows a plateau."
+    },
+    {
+      "id": "C6",
+      "claim_id": "C6",
+      "is_main": true,
+      "informal_statement": "For every fixed integer 1≤k≤d+f−2, every strategy sequence with k\nfirefighters per turn is escaping for M_n=n. [Theorem context: Let d >= 3, let the sides and the ignition divided by n converge as above, let all sides tend to infinity, let n^2 = o(|Q_n|), let at least f coordinates of the ignition recede from both ends, and let 1 <= k <= d + f - 2. With k firefighters per turn every legal sequence escapes for M_n = n, and the budget hypotheses hold with F(r) = kr. If the side ratios converge, S_n/(T_n n) tends to H_0(kR) and the limits of the saved measures are as in saving_profile_classification. Without that convergence, S_n is asymptotic to the number of vertices with coordinate sum at most h_n, where h_n is the smallest sum whose layer has at least kRn vertices. Every weak subsequential limit of the saved measures of a legal sequence that saves (1 + o(1)) S_n vertices is a positive point mass at one corner at distance R from z.]",
+      "lean_theorem": "SharpClassificationSavingProfilesUnrestricted.constant_strength_escape_and_optimum",
+      "lean_statement_sha256": "7cfdd1f56a8f38d4668f2a4e4ec19468b7d8d6e7a9c16e3f8748cb681924899c",
+      "witness_coverage": "required",
+      "nonvacuous_witness": "SharpClassificationSavingProfilesUnrestricted.Sanity.constant_strength_escape_and_optimum_nonvacuous",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "justification": "Every legal sequence escapes with M n = n under the side and volume growth conditions. The fixed f may be any lower bound on the number of coordinates receding from both ends. The strength interval includes both endpoints and imposes no endpoint condition on other coordinates."
+    },
+    {
+      "id": "C7",
+      "claim_id": "C7",
+      "is_main": true,
+      "informal_statement": "Consequently the unrestricted maximum satisfies\nS_n=(H_0(kR)+o(1))T_n n, and the full profile assertion holds with F(r)=kr. [Theorem context: Let d >= 3, let the sides and the ignition divided by n converge as above, let all sides tend to infinity, let n^2 = o(|Q_n|), let at least f coordinates of the ignition recede from both ends, and let 1 <= k <= d + f - 2. With k firefighters per turn every legal sequence escapes for M_n = n, and the budget hypotheses hold with F(r) = kr. If the side ratios converge, S_n/(T_n n) tends to H_0(kR) and the limits of the saved measures are as in saving_profile_classification. Without that convergence, S_n is asymptotic to the number of vertices with coordinate sum at most h_n, where h_n is the smallest sum whose layer has at least kRn vertices. Every weak subsequential limit of the saved measures of a legal sequence that saves (1 + o(1)) S_n vertices is a positive point mass at one corner at distance R from z.]",
+      "lean_theorem": "SharpClassificationSavingProfilesUnrestricted.constant_strength_escape_and_optimum",
+      "lean_statement_sha256": "7cfdd1f56a8f38d4668f2a4e4ec19468b7d8d6e7a9c16e3f8748cb681924899c",
+      "witness_coverage": "required",
+      "nonvacuous_witness": "SharpClassificationSavingProfilesUnrestricted.Sanity.constant_strength_escape_and_optimum_nonvacuous",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "justification": "The theorem establishes BudgetLimit for constant k with F(r) = kr. For every convergent ratio vector it gives the stated limit of maxSaved divided by Tₙ n, the profile equality and full realization. Automatic escape applied to the idle strategy also supplies the existence premise of saving_profile_classification for the sharp bound and equality case."
+    },
+    {
+      "id": "C8",
+      "claim_id": "C8",
+      "is_main": true,
+      "informal_statement": "Equivalently, without requiring convergence of the α_i, let h_n be\nthe smallest nonnegative integer h for which |{v∈Q_n:Σ_i v_i=h}|≥kRn. Then\nS_n=(1+o(1))|{v∈Q_n:Σ_i v_i≤h_n}|. [Theorem context: Let d >= 3, let the sides and the ignition divided by n converge as above, let all sides tend to infinity, let n^2 = o(|Q_n|), let at least f coordinates of the ignition recede from both ends, and let 1 <= k <= d + f - 2. With k firefighters per turn every legal sequence escapes for M_n = n, and the budget hypotheses hold with F(r) = kr. If the side ratios converge, S_n/(T_n n) tends to H_0(kR) and the limits of the saved measures are as in saving_profile_classification. Without that convergence, S_n is asymptotic to the number of vertices with coordinate sum at most h_n, where h_n is the smallest sum whose layer has at least kRn vertices. Every weak subsequential limit of the saved measures of a legal sequence that saves (1 + o(1)) S_n vertices is a positive point mass at one corner at distance R from z.]",
+      "lean_theorem": "SharpClassificationSavingProfilesUnrestricted.constant_strength_escape_and_optimum",
+      "lean_statement_sha256": "7cfdd1f56a8f38d4668f2a4e4ec19468b7d8d6e7a9c16e3f8748cb681924899c",
+      "witness_coverage": "required",
+      "nonvacuous_witness": "SharpClassificationSavingProfilesUnrestricted.Sanity.constant_strength_escape_and_optimum_nonvacuous",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "justification": "Outside the ratio implication Lean gives eventual existence at the real threshold kRn and asymptotic equivalence to ballCount at firstLayer. The natural infimum selects the first layer of size at least the threshold. The ball includes that layer, and its count is eventually positive."
+    },
+    {
+      "id": "C9",
+      "claim_id": "C9",
+      "is_main": true,
+      "informal_statement": "Every asymptotically optimal sequence concentrates\nits normalized savings at a single farthest macroscopic corner along each convergent profile\nsubsequence. [Theorem context: Let d >= 3, let the sides and the ignition divided by n converge as above, let all sides tend to infinity, let n^2 = o(|Q_n|), let at least f coordinates of the ignition recede from both ends, and let 1 <= k <= d + f - 2. With k firefighters per turn every legal sequence escapes for M_n = n, and the budget hypotheses hold with F(r) = kr. If the side ratios converge, S_n/(T_n n) tends to H_0(kR) and the limits of the saved measures are as in saving_profile_classification. Without that convergence, S_n is asymptotic to the number of vertices with coordinate sum at most h_n, where h_n is the smallest sum whose layer has at least kRn vertices. Every weak subsequential limit of the saved measures of a legal sequence that saves (1 + o(1)) S_n vertices is a positive point mass at one corner at distance R from z.]",
+      "lean_theorem": "SharpClassificationSavingProfilesUnrestricted.constant_strength_escape_and_optimum",
+      "lean_statement_sha256": "7cfdd1f56a8f38d4668f2a4e4ec19468b7d8d6e7a9c16e3f8748cb681924899c",
+      "witness_coverage": "required",
+      "nonvacuous_witness": "SharpClassificationSavingProfilesUnrestricted.Sanity.constant_strength_escape_and_optimum_nonvacuous",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "justification": "For each legal sequence whose saved count divided by maxSaved tends to one, every weak limit along a strictly increasing subsequence has positive mass and equals that mass times a Dirac measure at a corner of distance R. No global ratio convergence or common corner across subsequences is imposed."
+    },
+    {
+      "id": "C10",
+      "claim_id": "C10",
+      "is_main": true,
+      "informal_statement": "If exactly f coordinates have distances to both endpoints tending to infinity\nand every other coordinate of s_n is an endpoint, the next strength has the following exact behavior\nfor all sufficiently large n. For f≥1 and k=d+f−1, S_n=|Q_n|−2. For f=0 and k=d−1,\nS_n=|Q_n|−1−min_i(N_{i,n}−1). For k≥d+f, S_n=|Q_n|−1.",
+      "lean_theorem": "SharpClassificationSavingProfilesUnrestricted.saving_profiles_on_boxes",
+      "lean_statement_sha256": "21322650f751d155b95b2573b6ce8d39fdfaf797c4ed3c9c536c231cd63c8223",
+      "witness_coverage": "required",
+      "nonvacuous_witness": "SharpClassificationSavingProfilesUnrestricted.Sanity.saving_profiles_on_boxes_nonvacuous",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "justification": "The last clause of the second block uses d ≥ 3, the scaled data, divergent sides and the square growth condition. It counts all free coordinates and requires each other coordinate to be an endpoint at every positive index. The three eventual identities add back 2, 1 plus the minimum side distance, or 1, with exactly the stated strength cutoffs. Main.lean derives this clause from exact_next_strengths."
+    },
+    {
+      "id": "C11",
+      "claim_id": "C11",
+      "is_main": true,
+      "informal_statement": "For Q_n=P_n×P_n×P_{w_n}, where w_n→∞ and w_n=o(n), with one firefighter and\nany ignition satisfying s_n/n→z, put c_n=w_n/√n and b=R. Then S_n=(1+o(1))n^(3/2)Λ_b(c_n), where\nΛ_b(c)=b²/(2c)+c³/24 for 0<c≤√(2b), and Λ_b(c)=(√2/3)b^(3/2) for c≥√(2b). Thus the precise crossover\nfrom S_n∼b²n²/(2w_n) to the three-dimensional corner law occurs on the thickness scale √n, with an\nexplicit non-power-law transition function.",
+      "lean_theorem": "SharpClassificationSavingProfilesUnrestricted.slab_crossover",
+      "lean_statement_sha256": "b33664be40d51871f3b0be902190243dae9f5a97da9b45b4e06083d633d1e410",
+      "witness_coverage": "required",
+      "nonvacuous_witness": "SharpClassificationSavingProfilesUnrestricted.Sanity.slab_crossover_nonvacuous",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "justification": "The slab has sides n,n,w n, one defense per turn, arbitrary admitted ignition and radius for the limiting sides 1,1,0. The equivalent uses the actual w n / √n even when it oscillates. The two formulas coincide at the switch by slabLambda_of_ge. The remaining clauses give the thin and eventual upper regimes and exclude a single real power law on the full lower branch."
+    },
+    {
+      "id": "C10-generalization",
+      "claim_id": "C10-generalization",
+      "is_main": false,
+      "informal_statement": "A more general theorem: `exact_next_strengths`, proved in\n  `SharpClassificationSavingProfilesUnrestricted/NextStrength.lean`, gives the same equations for\n  d ≥ 2, without the limits of N_{i,n}/n and s_n/n and without n² = o(|Q_n|). It keeps s_n ∈ Q_n, every\n  side tending to infinity and the hypothesis on the other coordinates.",
+      "lean_theorem": "SharpClassificationSavingProfilesUnrestricted.exact_next_strengths",
+      "lean_statement_sha256": "c85a29a226febcc97b8ad592e4270909605fae1d06f4feb6e98248f15df6d832",
+      "witness_coverage": "required",
+      "nonvacuous_witness": "SharpClassificationSavingProfilesUnrestricted.Sanity.exact_next_strengths_nonvacuous",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "justification": "This separate generalization in the C10 discussion has d ≥ 2, ignition membership for every positive index, divergence of each side and the endpoint condition off freeCoordinates. It proves all three eventual equations without scaled limits or the square growth hypothesis. It is additional to the eleven numbered target claims."
+    }
+  ],
+  "footgun_signoffs": [
+    {
+      "declaration": "SharpClassificationSavingProfilesUnrestricted.BudgetLimit",
+      "kind": "division_operator",
+      "justification": "The inclusive cumulative sum is cast to ℝ and divided by M n. The scale_pos field ensures positivity from n = 1 and the limit ignores n = 0."
+    },
+    {
+      "declaration": "SharpClassificationSavingProfilesUnrestricted.BudgetLimit.mk",
+      "kind": "division_operator",
+      "justification": "The constructor takes the same real supply quotient and requires a proof of scale_pos for every positive index."
+    },
+    {
+      "declaration": "SharpClassificationSavingProfilesUnrestricted.BudgetLimit.rec",
+      "kind": "division_operator",
+      "justification": "The recursor exposes supply_tendsto together with scale_pos. It introduces no new denominator or limit at index zero."
+    },
+    {
+      "declaration": "SharpClassificationSavingProfilesUnrestricted.Escaping",
+      "kind": "division_operator",
+      "justification": "Escaping uses real division by firstScale times M. In the stated regimes scale_spec gives T ≥ 1 eventually and BudgetLimit gives positive M for n ≥ 1. A finite initial segment cannot determine divergence."
+    },
+    {
+      "declaration": "SharpClassificationSavingProfilesUnrestricted.ScaledBoxes",
+      "kind": "division_operator",
+      "justification": "Side and ignition ratios are real quotients by n. Both convergence conditions are at infinity and ignore the value at zero."
+    },
+    {
+      "declaration": "SharpClassificationSavingProfilesUnrestricted.ScaledBoxes.mk",
+      "kind": "division_operator",
+      "justification": "The constructor fields for the two limits cast n to ℝ. The denominator is positive for every n ≥ 1."
+    },
+    {
+      "declaration": "SharpClassificationSavingProfilesUnrestricted.ScaledBoxes.rec",
+      "kind": "division_operator",
+      "justification": "Eliminating ScaledBoxes retains both limits at infinity. The index-zero quotient in the field types cannot affect either limit."
+    },
+    {
+      "declaration": "SharpClassificationSavingProfilesUnrestricted.SideRatios",
+      "kind": "division_operator",
+      "justification": "The quotient is formed in ℝ before ENNReal.ofReal. Eventual T ≥ 1 and natural side lengths ensure no clipping of the ratios in the limit."
+    },
+    {
+      "declaration": "SharpClassificationSavingProfilesUnrestricted.WeaklyConverges",
+      "kind": "junk_value_api",
+      "justification": "WeaklyConverges requires a finite limit. The instance savedMeasure_finite makes each input measure in these claims finite too. Bounded continuous real tests are therefore integrable, avoiding the default integral for nonintegrable functions."
+    },
+    {
+      "declaration": "SharpClassificationSavingProfilesUnrestricted.constant_strength_escape_and_optimum",
+      "kind": "division_operator",
+      "justification": "The normalized optimum uses eventually positive Tₙ n. In the optimality test the denominator Sₙ is eventually positive by the positive common scaled limit along each refining ultrafilter in Constant.lean, also implied by the first-layer equivalent."
+    },
+    {
+      "declaration": "SharpClassificationSavingProfilesUnrestricted.constant_strength_escape_and_optimum",
+      "kind": "nat_truncating_sub",
+      "justification": "The hypothesis d ≥ 3 gives d + f ≥ 3 for every natural f. Subtracting two produces the intended inclusive cutoff."
+    },
+    {
+      "declaration": "SharpClassificationSavingProfilesUnrestricted.deadlineProfiles",
+      "kind": "junk_value_api",
+      "justification": "Costs are summed in ℝ≥0∞ by suprema of finite subsums, so divergence would give top. The closed deadline at R bounds all costs by finite F(R). total_cost and profile_mass_le bound expenditure and mass respectively."
+    },
+    {
+      "declaration": "SharpClassificationSavingProfilesUnrestricted.exact_next_strengths",
+      "kind": "junk_value_api",
+      "justification": "With d ≥ 2, Fin d is nonempty and finite. The indexed infimum of the natural distances is attained, as witnessed by exists_eq_ciInf_of_finite in NextStrength.lean."
+    },
+    {
+      "declaration": "SharpClassificationSavingProfilesUnrestricted.exact_next_strengths",
+      "kind": "nat_truncating_sub",
+      "justification": "For n ≥ 1 ignition membership implies N n i ≥ 1 and s n i ≤ N n i − 1. Also d ≥ 2 protects both strength differences. Counts of burns are added to the maximum."
+    },
+    {
+      "declaration": "SharpClassificationSavingProfilesUnrestricted.firstLayer",
+      "kind": "junk_value_api",
+      "justification": "Setting.first_layer supplies eventual existence of a qualifying natural layer. Nat.sInf_mem and Nat.sInf_le give the least such index. An empty early set with infimum zero has no effect on the equivalent."
+    },
+    {
+      "declaration": "SharpClassificationSavingProfilesUnrestricted.firstScale",
+      "kind": "division_operator",
+      "justification": "Candidate roots require real t ≥ 1. Their equation therefore divides by a strictly positive number."
+    },
+    {
+      "declaration": "SharpClassificationSavingProfilesUnrestricted.firstScale",
+      "kind": "junk_value_api",
+      "justification": "The root set is bounded below by one and closed. exists_scale gives eventual nonemptiness and firstScale_isLeast proves attainment, so the empty-set fallback cannot supply the asserted root."
+    },
+    {
+      "declaration": "SharpClassificationSavingProfilesUnrestricted.first_scale_and_ratio_subsequence",
+      "kind": "division_operator",
+      "justification": "The real quotient appears inside the constraint t ≥ 1. IsLeast includes that constraint for the selected root and the assertion is eventual."
+    },
+    {
+      "declaration": "SharpClassificationSavingProfilesUnrestricted.freeCoordinates",
+      "kind": "nat_truncating_sub",
+      "justification": "The filter uses natural N − 1 − s. Box membership for each positive index gives s < N and hence the exact distance to the upper endpoint. The divergence test ignores any initial exception."
+    },
+    {
+      "declaration": "SharpClassificationSavingProfilesUnrestricted.l1Dist",
+      "kind": "nat_truncating_sub",
+      "justification": "The static subtraction warning is a false positive. Both coordinates have type ℝ. The absolute value applies to their signed difference, including negative values."
+    },
+    {
+      "declaration": "SharpClassificationSavingProfilesUnrestricted.layerDensity",
+      "kind": "junk_value_api",
+      "justification": "derivWithin is total. Under the ratio hypotheses density_facts and layer_density_bijection supply HasDerivWithinAt at every nonnegative radius, with the right derivative at zero."
+    },
+    {
+      "declaration": "SharpClassificationSavingProfilesUnrestricted.maxSaved",
+      "kind": "junk_value_api",
+      "justification": "The idle strategy is legal and every saved count is bounded by the finite box size. exists_maxSaved supplies an attaining strategy, so the natural supremum agrees with the intended maximum."
+    },
+    {
+      "declaration": "SharpClassificationSavingProfilesUnrestricted.profileVolume",
+      "kind": "division_operator",
+      "justification": "The product is over indices with α i > 0. Each min(1,α i) is finite and strictly positive, including when α i is infinite. Its real product is positive, with empty product one."
+    },
+    {
+      "declaration": "SharpClassificationSavingProfilesUnrestricted.profileVolume",
+      "kind": "junk_value_api",
+      "justification": "The nonnegative coordinates satisfying the sum cap lie in a bounded box for any finite real radius, or the region is empty. Its volume is finite and the truncated factors are at most one. None of the conversions sends infinity to zero."
+    },
+    {
+      "declaration": "SharpClassificationSavingProfilesUnrestricted.radius",
+      "kind": "junk_value_api",
+      "justification": "ScaledBoxes.limit_nonneg makes the limiting interval nonempty and compact. radius_eq realizes its distance supremum at farCorner, and radius_pos gives positivity under the macroscopic hypothesis."
+    },
+    {
+      "declaration": "SharpClassificationSavingProfilesUnrestricted.savedMass",
+      "kind": "division_operator",
+      "justification": "For natural q the divisor is the positive real power 2^q. Nonnegative costs remain nonnegative and layer_density_bijection ensures the inverse has the intended preimage."
+    },
+    {
+      "declaration": "SharpClassificationSavingProfilesUnrestricted.savedMeasure",
+      "kind": "division_operator",
+      "justification": "The reciprocal of T M is taken in ℝ before ofReal, and positions divide in ℝ by n. The normalizers are eventually positive and n ≥ 1 eventually, including along strictly increasing subsequences. Early measures are still finite."
+    },
+    {
+      "declaration": "SharpClassificationSavingProfilesUnrestricted.saving_profile_classification",
+      "kind": "division_operator",
+      "justification": "Both numerical conclusions divide real counts by Tₙ Mₙ. BudgetLimit.scale_pos and the eventual least root at least one guarantee positive denominators for all sufficiently large n."
+    },
+    {
+      "declaration": "SharpClassificationSavingProfilesUnrestricted.saving_profiles_on_boxes",
+      "kind": "division_operator",
+      "justification": "The general block has t ≥ 1 for roots and eventually positive T M. The constant block has eventually positive T n and optimum by the layer equivalent. The slab quotients have positive √n and 2w for positive indices, and the lower branch uses positive c there."
+    },
+    {
+      "declaration": "SharpClassificationSavingProfilesUnrestricted.saving_profiles_on_boxes",
+      "kind": "junk_value_api",
+      "justification": "In the exact block the infimum is over an inhabited finite coordinate type. In the independent slab block n is nonnegative and radius_slab_pos gives positive R, so both square roots are on their intended domains."
+    },
+    {
+      "declaration": "SharpClassificationSavingProfilesUnrestricted.saving_profiles_on_boxes",
+      "kind": "nat_truncating_sub",
+      "justification": "The strength cutoffs are under d ≥ 3. For positive indices the ignition lies in the box, so N − 1 is exact. The three identities use addition for burned counts."
+    },
+    {
+      "declaration": "SharpClassificationSavingProfilesUnrestricted.slabLambda",
+      "kind": "division_operator",
+      "justification": "The definition is total at c = 0. The lower branch is evaluated for positive c in the power test and at w n / √n > 0 for positive indices in the slab. All constant divisors are positive and 3/2 is real."
+    },
+    {
+      "declaration": "SharpClassificationSavingProfilesUnrestricted.slabLambda",
+      "kind": "junk_value_api",
+      "justification": "The square root is total for arbitrary b. In slab_crossover the argument is twice a positive radius by radius_slab_pos, and slabLambda_of_ge proves agreement at equality."
+    },
+    {
+      "declaration": "SharpClassificationSavingProfilesUnrestricted.slab_crossover",
+      "kind": "division_operator",
+      "justification": "At every positive index w n and √n are positive. The equivalent ignores n = 0. The exponent is explicitly (3 / 2 : ℝ), and the quantified lower branch excludes c = 0."
+    },
+    {
+      "declaration": "SharpClassificationSavingProfilesUnrestricted.slab_crossover",
+      "kind": "junk_value_api",
+      "justification": "The real square roots use n, 2 and twice the slab radius. radius_slab_pos gives strict positivity of the radius for any z. The switch belongs to the lower branch and also satisfies the upper formula."
+    }
+  ],
+  "verdict": "PASS",
+  "blocking_reds": 0
+}

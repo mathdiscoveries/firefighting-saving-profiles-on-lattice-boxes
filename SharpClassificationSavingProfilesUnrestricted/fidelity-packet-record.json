@@ -1,0 +1,281 @@
+{
+  "inputs_sha256": {
+    "Challenge.lean": "3df8e336d5e18c7d345583231a49a0f5781ee019b09485c9e5e5eb7251f7467f",
+    "lake-manifest.json": "b0d7c7cef459b62d8f7472f8cc1f666387b035c99fe3093a946a5085821dbd44",
+    "lakefile.toml": "56aa80d78ccefd1147c9235e08a57ed4dbcb6dcb7085a94bacbcde62f1c30c6f",
+    "lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c"
+  },
+  "kind": "fidelity-packet-record",
+  "open_problems": [],
+  "packet_file_sha256": "33ce3a653b5786dd75ca68aae38f567cebf3f62ec840d8cf03e80f2398236a5f",
+  "rec": {
+    "footguns": [
+      {
+        "declaration": "SharpClassificationSavingProfilesUnrestricted.BudgetLimit.mk",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "kind": "division_operator"
+      },
+      {
+        "declaration": "SharpClassificationSavingProfilesUnrestricted.BudgetLimit.rec",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "kind": "division_operator"
+      },
+      {
+        "declaration": "SharpClassificationSavingProfilesUnrestricted.Escaping",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "kind": "division_operator"
+      },
+      {
+        "declaration": "SharpClassificationSavingProfilesUnrestricted.ScaledBoxes.mk",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "kind": "division_operator"
+      },
+      {
+        "declaration": "SharpClassificationSavingProfilesUnrestricted.ScaledBoxes.rec",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "kind": "division_operator"
+      },
+      {
+        "declaration": "SharpClassificationSavingProfilesUnrestricted.SideRatios",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "kind": "division_operator"
+      },
+      {
+        "declaration": "SharpClassificationSavingProfilesUnrestricted.WeaklyConverges",
+        "details": [
+          "MeasureTheory.integral"
+        ],
+        "kind": "junk_value_api"
+      },
+      {
+        "declaration": "SharpClassificationSavingProfilesUnrestricted.constant_strength_escape_and_optimum",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "kind": "division_operator"
+      },
+      {
+        "declaration": "SharpClassificationSavingProfilesUnrestricted.constant_strength_escape_and_optimum",
+        "details": [
+          "HSub.hSub at Nat"
+        ],
+        "kind": "nat_truncating_sub"
+      },
+      {
+        "declaration": "SharpClassificationSavingProfilesUnrestricted.deadlineProfiles",
+        "details": [
+          "tsum"
+        ],
+        "kind": "junk_value_api"
+      },
+      {
+        "declaration": "SharpClassificationSavingProfilesUnrestricted.exact_next_strengths",
+        "details": [
+          "iInf"
+        ],
+        "kind": "junk_value_api"
+      },
+      {
+        "declaration": "SharpClassificationSavingProfilesUnrestricted.exact_next_strengths",
+        "details": [
+          "HSub.hSub at Nat"
+        ],
+        "kind": "nat_truncating_sub"
+      },
+      {
+        "declaration": "SharpClassificationSavingProfilesUnrestricted.firstLayer",
+        "details": [
+          "InfSet.sInf"
+        ],
+        "kind": "junk_value_api"
+      },
+      {
+        "declaration": "SharpClassificationSavingProfilesUnrestricted.firstScale",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "kind": "division_operator"
+      },
+      {
+        "declaration": "SharpClassificationSavingProfilesUnrestricted.firstScale",
+        "details": [
+          "InfSet.sInf"
+        ],
+        "kind": "junk_value_api"
+      },
+      {
+        "declaration": "SharpClassificationSavingProfilesUnrestricted.first_scale_and_ratio_subsequence",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "kind": "division_operator"
+      },
+      {
+        "declaration": "SharpClassificationSavingProfilesUnrestricted.freeCoordinates",
+        "details": [
+          "HSub.hSub at Nat"
+        ],
+        "kind": "nat_truncating_sub"
+      },
+      {
+        "declaration": "SharpClassificationSavingProfilesUnrestricted.layerDensity",
+        "details": [
+          "derivWithin"
+        ],
+        "kind": "junk_value_api"
+      },
+      {
+        "declaration": "SharpClassificationSavingProfilesUnrestricted.maxSaved",
+        "details": [
+          "SupSet.sSup"
+        ],
+        "kind": "junk_value_api"
+      },
+      {
+        "declaration": "SharpClassificationSavingProfilesUnrestricted.profileVolume",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "kind": "division_operator"
+      },
+      {
+        "declaration": "SharpClassificationSavingProfilesUnrestricted.profileVolume",
+        "details": [
+          "ENNReal.toReal"
+        ],
+        "kind": "junk_value_api"
+      },
+      {
+        "declaration": "SharpClassificationSavingProfilesUnrestricted.radius",
+        "details": [
+          "SupSet.sSup"
+        ],
+        "kind": "junk_value_api"
+      },
+      {
+        "declaration": "SharpClassificationSavingProfilesUnrestricted.savedMass",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "kind": "division_operator"
+      },
+      {
+        "declaration": "SharpClassificationSavingProfilesUnrestricted.savedMeasure",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real",
+          "Inv.inv",
+          "Inv.inv at Real"
+        ],
+        "kind": "division_operator"
+      },
+      {
+        "declaration": "SharpClassificationSavingProfilesUnrestricted.saving_profile_classification",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "kind": "division_operator"
+      },
+      {
+        "declaration": "SharpClassificationSavingProfilesUnrestricted.saving_profiles_on_boxes",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "kind": "division_operator"
+      },
+      {
+        "declaration": "SharpClassificationSavingProfilesUnrestricted.saving_profiles_on_boxes",
+        "details": [
+          "Real.sqrt",
+          "iInf"
+        ],
+        "kind": "junk_value_api"
+      },
+      {
+        "declaration": "SharpClassificationSavingProfilesUnrestricted.saving_profiles_on_boxes",
+        "details": [
+          "HSub.hSub at Nat"
+        ],
+        "kind": "nat_truncating_sub"
+      },
+      {
+        "declaration": "SharpClassificationSavingProfilesUnrestricted.slabLambda",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "kind": "division_operator"
+      },
+      {
+        "declaration": "SharpClassificationSavingProfilesUnrestricted.slabLambda",
+        "details": [
+          "Real.sqrt"
+        ],
+        "kind": "junk_value_api"
+      },
+      {
+        "declaration": "SharpClassificationSavingProfilesUnrestricted.slab_crossover",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "kind": "division_operator"
+      },
+      {
+        "declaration": "SharpClassificationSavingProfilesUnrestricted.slab_crossover",
+        "details": [
+          "Real.sqrt"
+        ],
+        "kind": "junk_value_api"
+      }
+    ],
+    "nonvacuity": {
+      "SharpClassificationSavingProfilesUnrestricted.constant_strength_escape_and_optimum": "∃ (d : ℕ) (_ : 3 ≤ d) (N : ℕ → Fin d → ℕ) (s : ℕ → SharpClassificationSavingProfilesUnrestricted.Vertex d) (a : Fin d → ℝ) (z : Fin d → ℝ) (_ : SharpClassificationSavingProfilesUnrestricted.ScaledBoxes N s a z) (_ : ∀ (i : Fin d), Filter.Tendsto (fun (n : ℕ) => N n i) Filter.atTop Filter.atTop) (_ : (fun (n : ℕ) => ↑n ^ 2) =o[Filter.atTop] fun (n : ℕ) => ↑(SharpClassificationSavingProfilesUnrestricted.box (N n)).card) (f : ℕ) (_ : f ≤ (SharpClassificationSavingProfilesUnrestricted.freeCoordinates N s).card) (k : ℕ) (_ : 1 ≤ k) (_ : k ≤ d + f - 2), True",
+      "SharpClassificationSavingProfilesUnrestricted.exact_next_strengths": "∃ (d : ℕ) (_ : 2 ≤ d) (N : ℕ → Fin d → ℕ) (s : ℕ → SharpClassificationSavingProfilesUnrestricted.Vertex d) (_ : ∀ (n : ℕ), 1 ≤ n → s n ∈ SharpClassificationSavingProfilesUnrestricted.box (N n)) (_ : ∀ (i : Fin d), Filter.Tendsto (fun (n : ℕ) => N n i) Filter.atTop Filter.atTop) (_ : ∀ i ∉ SharpClassificationSavingProfilesUnrestricted.freeCoordinates N s, ∀ (n : ℕ), 1 ≤ n → s n i = 0 ∨ s n i = N n i - 1), True",
+      "SharpClassificationSavingProfilesUnrestricted.first_scale_and_ratio_subsequence": "∃ (d : ℕ) (_ : 2 ≤ d) (N : ℕ → Fin d → ℕ) (s : ℕ → SharpClassificationSavingProfilesUnrestricted.Vertex d) (a : Fin d → ℝ) (z : Fin d → ℝ) (_ : SharpClassificationSavingProfilesUnrestricted.ScaledBoxes N s a z) (g : ℕ → ℕ → ℕ) (M : ℕ → ℝ) (F : ℝ → ℝ) (_ : SharpClassificationSavingProfilesUnrestricted.BudgetLimit N g M F), True",
+      "SharpClassificationSavingProfilesUnrestricted.layer_density_bijection": "∃ (d : ℕ) (_ : 2 ≤ d) (N : ℕ → Fin d → ℕ) (s : ℕ → SharpClassificationSavingProfilesUnrestricted.Vertex d) (a : Fin d → ℝ) (z : Fin d → ℝ) (_ : SharpClassificationSavingProfilesUnrestricted.ScaledBoxes N s a z) (g : ℕ → ℕ → ℕ) (M : ℕ → ℝ) (F : ℝ → ℝ) (_ : SharpClassificationSavingProfilesUnrestricted.BudgetLimit N g M F) (α : Fin d → ENNReal) (_ : SharpClassificationSavingProfilesUnrestricted.SideRatios N M α), True",
+      "SharpClassificationSavingProfilesUnrestricted.saving_profile_classification": "∃ (d : ℕ) (_ : 2 ≤ d) (N : ℕ → Fin d → ℕ) (s : ℕ → SharpClassificationSavingProfilesUnrestricted.Vertex d) (a : Fin d → ℝ) (z : Fin d → ℝ) (_ : SharpClassificationSavingProfilesUnrestricted.ScaledBoxes N s a z) (g : ℕ → ℕ → ℕ) (M : ℕ → ℝ) (F : ℝ → ℝ) (_ : SharpClassificationSavingProfilesUnrestricted.BudgetLimit N g M F) (α : Fin d → ENNReal) (_ : SharpClassificationSavingProfilesUnrestricted.SideRatios N M α) (_ : ∃ (σ : ℕ → SharpClassificationSavingProfilesUnrestricted.Strategy d), SharpClassificationSavingProfilesUnrestricted.LegalSequence N s g σ ∧ SharpClassificationSavingProfilesUnrestricted.Escaping N s M σ), True",
+      "SharpClassificationSavingProfilesUnrestricted.saving_profiles_on_boxes": "∃ (d : ℕ) (_ : 2 ≤ d) (N : ℕ → Fin d → ℕ) (s : ℕ → SharpClassificationSavingProfilesUnrestricted.Vertex d) (a : Fin d → ℝ) (z : Fin d → ℝ) (_ : SharpClassificationSavingProfilesUnrestricted.ScaledBoxes N s a z), True",
+      "SharpClassificationSavingProfilesUnrestricted.slab_crossover": "∃ (w : ℕ → ℕ) (s : ℕ → SharpClassificationSavingProfilesUnrestricted.Vertex 3) (z : Fin 3 → ℝ) (_ : ∀ (n : ℕ), 1 ≤ n → 0 < w n) (_ : Filter.Tendsto w Filter.atTop Filter.atTop) (_ : (fun (n : ℕ) => ↑(w n)) =o[Filter.atTop] fun (n : ℕ) => ↑n) (_ : ∀ (n : ℕ), 1 ≤ n → s n ∈ SharpClassificationSavingProfilesUnrestricted.box ![n, n, w n]) (_ : ∀ (i : Fin 3), Filter.Tendsto (fun (n : ℕ) => ↑(s n i) / ↑n) Filter.atTop (nhds (z i))), True"
+    },
+    "spec_module": "Challenge",
+    "statement_sha256": {
+      "SharpClassificationSavingProfilesUnrestricted.constant_strength_escape_and_optimum": "7cfdd1f56a8f38d4668f2a4e4ec19468b7d8d6e7a9c16e3f8748cb681924899c",
+      "SharpClassificationSavingProfilesUnrestricted.exact_next_strengths": "c85a29a226febcc97b8ad592e4270909605fae1d06f4feb6e98248f15df6d832",
+      "SharpClassificationSavingProfilesUnrestricted.first_scale_and_ratio_subsequence": "86ea06dcd2fcce772a72ef20a54e1c086c6e2d281923469c23b00dde6dfe40d0",
+      "SharpClassificationSavingProfilesUnrestricted.layer_density_bijection": "16bda85d2688cf09e9bacec3f452d75f02b0d2fdc41cfca60fc67f3259bb7210",
+      "SharpClassificationSavingProfilesUnrestricted.saving_profile_classification": "aa9a3d3d2b45169c9e21764a23d1cf504430b10d3dce8d0e7f9de7bd14315999",
+      "SharpClassificationSavingProfilesUnrestricted.saving_profiles_on_boxes": "21322650f751d155b95b2573b6ce8d39fdfaf797c4ed3c9c536c231cd63c8223",
+      "SharpClassificationSavingProfilesUnrestricted.slab_crossover": "b33664be40d51871f3b0be902190243dae9f5a97da9b45b4e06083d633d1e410"
+    },
+    "status": "PASS"
+  },
+  "spec_file": "Challenge.lean",
+  "status": "PASS",
+  "target": "SharpClassificationSavingProfilesUnrestricted"
+}

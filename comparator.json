@@ -1,0 +1,15 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "SharpClassificationSavingProfilesUnrestricted.first_scale_and_ratio_subsequence",
+    "SharpClassificationSavingProfilesUnrestricted.layer_density_bijection",
+    "SharpClassificationSavingProfilesUnrestricted.saving_profile_classification",
+    "SharpClassificationSavingProfilesUnrestricted.constant_strength_escape_and_optimum",
+    "SharpClassificationSavingProfilesUnrestricted.exact_next_strengths",
+    "SharpClassificationSavingProfilesUnrestricted.slab_crossover",
+    "SharpClassificationSavingProfilesUnrestricted.saving_profiles_on_boxes"
+  ],
+  "permitted_axioms": ["propext", "Classical.choice", "Quot.sound"],
+  "enable_nanoda": true
+}

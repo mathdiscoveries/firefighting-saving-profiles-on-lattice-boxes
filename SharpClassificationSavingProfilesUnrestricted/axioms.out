@@ -1,0 +1,1069 @@
+'SharpClassificationSavingProfilesUnrestricted.first_scale_and_ratio_subsequence' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpClassificationSavingProfilesUnrestricted.layer_density_bijection' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpClassificationSavingProfilesUnrestricted.saving_profile_classification' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpClassificationSavingProfilesUnrestricted.constant_strength_escape_and_optimum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpClassificationSavingProfilesUnrestricted.exact_next_strengths' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpClassificationSavingProfilesUnrestricted.slab_crossover' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpClassificationSavingProfilesUnrestricted.saving_profiles_on_boxes' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpClassificationSavingProfilesUnrestricted.Adj.nd_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpClassificationSavingProfilesUnrestricted.Adj.ne' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpClassificationSavingProfilesUnrestricted.Adj.symm' does not depend on any axioms
+'SharpClassificationSavingProfilesUnrestricted.BudgetLimit.prefix_small' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpClassificationSavingProfilesUnrestricted.Extends.escaping' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpClassificationSavingProfilesUnrestricted.Fits.burning_lower' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpClassificationSavingProfilesUnrestricted.Fits.burning_quadratic' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpClassificationSavingProfilesUnrestricted.Fits.card_up_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpClassificationSavingProfilesUnrestricted.Fits.coneMass_grow' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpClassificationSavingProfilesUnrestricted.Fits.coneMass_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpClassificationSavingProfilesUnrestricted.Fits.coneMass_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpClassificationSavingProfilesUnrestricted.Fits.fireLayer_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpClassificationSavingProfilesUnrestricted.Fits.fire_persists' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpClassificationSavingProfilesUnrestricted.Fits.pos_adj' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpClassificationSavingProfilesUnrestricted.Fits.pos_inj' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpClassificationSavingProfilesUnrestricted.Fits.pos_mem_box' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpClassificationSavingProfilesUnrestricted.Fits.pos_spec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpClassificationSavingProfilesUnrestricted.Fits.sum_fire_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpClassificationSavingProfilesUnrestricted.Fits.sum_wall_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpClassificationSavingProfilesUnrestricted.IsLegal.card_defended' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpClassificationSavingProfilesUnrestricted.IsLegal.defended_subset' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpClassificationSavingProfilesUnrestricted.IsLegal.not_burning' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpClassificationSavingProfilesUnrestricted.LogConc.conv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpClassificationSavingProfilesUnrestricted.NiceDensity.bijOn' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpClassificationSavingProfilesUnrestricted.NiceDensity.density_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpClassificationSavingProfilesUnrestricted.NiceDensity.density_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpClassificationSavingProfilesUnrestricted.NiceDensity.exists_radius' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpClassificationSavingProfilesUnrestricted.NiceDensity.layerInverse_density' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpClassificationSavingProfilesUnrestricted.NiceDensity.layerInverse_spec' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpClassificationSavingProfilesUnrestricted.NiceDensity.savedMass_apply' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpClassificationSavingProfilesUnrestricted.NiceDensity.savedMass_continuousOn' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpClassificationSavingProfilesUnrestricted.NiceDensity.savedMass_le_mul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpClassificationSavingProfilesUnrestricted.NiceDensity.savedMass_lt_mul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpClassificationSavingProfilesUnrestricted.NiceDensity.savedMass_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpClassificationSavingProfilesUnrestricted.NiceDensity.savedMass_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpClassificationSavingProfilesUnrestricted.NiceDensity.savedMass_small' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpClassificationSavingProfilesUnrestricted.NiceDensity.savedMass_strictMonoOn' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpClassificationSavingProfilesUnrestricted.NiceDensity.savedMass_surjOn' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpClassificationSavingProfilesUnrestricted.NiceDensity.savedMass_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpClassificationSavingProfilesUnrestricted.NiceDensity.volume_continuousOn' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpClassificationSavingProfilesUnrestricted.NiceDensity.volume_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpClassificationSavingProfilesUnrestricted.NiceDensity.volume_strictMonoOn' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpClassificationSavingProfilesUnrestricted.NiceDensity.volume_unbounded' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpClassificationSavingProfilesUnrestricted.Sanity.adj_fails' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpClassificationSavingProfilesUnrestricted.Sanity.adj_holds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpClassificationSavingProfilesUnrestricted.Sanity.ballCount_fails' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpClassificationSavingProfilesUnrestricted.Sanity.ballCount_holds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpClassificationSavingProfilesUnrestricted.Sanity.boxVolume_fails' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpClassificationSavingProfilesUnrestricted.Sanity.boxVolume_holds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpClassificationSavingProfilesUnrestricted.Sanity.box_fails' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpClassificationSavingProfilesUnrestricted.Sanity.box_holds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpClassificationSavingProfilesUnrestricted.Sanity.budgetLimit_fails' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpClassificationSavingProfilesUnrestricted.Sanity.budgetLimit_fails_square' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpClassificationSavingProfilesUnrestricted.Sanity.budgetLimit_holds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpClassificationSavingProfilesUnrestricted.Sanity.burning_fails' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpClassificationSavingProfilesUnrestricted.Sanity.burning_guard' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpClassificationSavingProfilesUnrestricted.Sanity.burning_holds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpClassificationSavingProfilesUnrestricted.Sanity.burning_subset' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpClassificationSavingProfilesUnrestricted.Sanity.card_box' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpClassificationSavingProfilesUnrestricted.Sanity.card_burning_idle_cube' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpClassificationSavingProfilesUnrestricted.Sanity.card_cube' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpClassificationSavingProfilesUnrestricted.Sanity.constant_strength_escape_and_optimum_nonvacuous' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpClassificationSavingProfilesUnrestricted.Sanity.cube_budget' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpClassificationSavingProfilesUnrestricted.Sanity.cube_escaping' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpClassificationSavingProfilesUnrestricted.Sanity.cube_ratios' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpClassificationSavingProfilesUnrestricted.Sanity.cube_scaled' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpClassificationSavingProfilesUnrestricted.Sanity.cube_square_small' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpClassificationSavingProfilesUnrestricted.Sanity.deadlineProfiles_fails' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpClassificationSavingProfilesUnrestricted.Sanity.deadlineProfiles_holds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpClassificationSavingProfilesUnrestricted.Sanity.defended_fails' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpClassificationSavingProfilesUnrestricted.Sanity.defended_holds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpClassificationSavingProfilesUnrestricted.Sanity.defended_idle' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpClassificationSavingProfilesUnrestricted.Sanity.escapingLimits_fails' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpClassificationSavingProfilesUnrestricted.Sanity.escapingLimits_holds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpClassificationSavingProfilesUnrestricted.Sanity.escaping_fails' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpClassificationSavingProfilesUnrestricted.Sanity.escaping_holds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpClassificationSavingProfilesUnrestricted.Sanity.exact_next_strengths_nonvacuous' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpClassificationSavingProfilesUnrestricted.Sanity.firstLayer_fails' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpClassificationSavingProfilesUnrestricted.Sanity.firstLayer_holds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpClassificationSavingProfilesUnrestricted.Sanity.firstScale_cube' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpClassificationSavingProfilesUnrestricted.Sanity.firstScale_fails' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpClassificationSavingProfilesUnrestricted.Sanity.firstScale_holds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpClassificationSavingProfilesUnrestricted.Sanity.firstScale_isLeast_cube' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpClassificationSavingProfilesUnrestricted.Sanity.firstScale_path2' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpClassificationSavingProfilesUnrestricted.Sanity.first_scale_and_ratio_subsequence_nonvacuous' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpClassificationSavingProfilesUnrestricted.Sanity.freeCoordinates_fails' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpClassificationSavingProfilesUnrestricted.Sanity.freeCoordinates_holds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpClassificationSavingProfilesUnrestricted.Sanity.idle_legal' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpClassificationSavingProfilesUnrestricted.Sanity.ignition_mem_burning' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpClassificationSavingProfilesUnrestricted.Sanity.interiorCount_fails' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpClassificationSavingProfilesUnrestricted.Sanity.interiorCount_holds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpClassificationSavingProfilesUnrestricted.Sanity.isCorner_fails' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpClassificationSavingProfilesUnrestricted.Sanity.isCorner_holds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpClassificationSavingProfilesUnrestricted.Sanity.isLegal_fails' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpClassificationSavingProfilesUnrestricted.Sanity.isLegal_fails_expired' depends on axioms: [propext, Quot.sound]
+'SharpClassificationSavingProfilesUnrestricted.Sanity.isLegal_holds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpClassificationSavingProfilesUnrestricted.Sanity.l1Dist_fails' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpClassificationSavingProfilesUnrestricted.Sanity.l1Dist_holds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpClassificationSavingProfilesUnrestricted.Sanity.layerCount_fails' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpClassificationSavingProfilesUnrestricted.Sanity.layerCount_holds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpClassificationSavingProfilesUnrestricted.Sanity.layerDensity_fails' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpClassificationSavingProfilesUnrestricted.Sanity.layerDensity_holds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpClassificationSavingProfilesUnrestricted.Sanity.layerDensity_plane' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpClassificationSavingProfilesUnrestricted.Sanity.layerInverse_fails' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpClassificationSavingProfilesUnrestricted.Sanity.layerInverse_holds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpClassificationSavingProfilesUnrestricted.Sanity.layerInverse_plane' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpClassificationSavingProfilesUnrestricted.Sanity.layer_density_bijection_nonvacuous' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpClassificationSavingProfilesUnrestricted.Sanity.legalSequence_fails' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpClassificationSavingProfilesUnrestricted.Sanity.legalSequence_holds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpClassificationSavingProfilesUnrestricted.Sanity.maxSaved_fails' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpClassificationSavingProfilesUnrestricted.Sanity.maxSaved_holds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpClassificationSavingProfilesUnrestricted.Sanity.mem_box' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpClassificationSavingProfilesUnrestricted.Sanity.mem_burning_idle' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpClassificationSavingProfilesUnrestricted.Sanity.mem_defended_guard' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpClassificationSavingProfilesUnrestricted.Sanity.profileVolume_fails' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpClassificationSavingProfilesUnrestricted.Sanity.profileVolume_holds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpClassificationSavingProfilesUnrestricted.Sanity.profileVolume_holds_short' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpClassificationSavingProfilesUnrestricted.Sanity.profileVolume_plane' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpClassificationSavingProfilesUnrestricted.Sanity.radius_fails' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpClassificationSavingProfilesUnrestricted.Sanity.radius_holds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpClassificationSavingProfilesUnrestricted.Sanity.savedMass_fails' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpClassificationSavingProfilesUnrestricted.Sanity.savedMass_holds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpClassificationSavingProfilesUnrestricted.Sanity.savedMass_plane' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpClassificationSavingProfilesUnrestricted.Sanity.savedMeasure_fails' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpClassificationSavingProfilesUnrestricted.Sanity.savedMeasure_holds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpClassificationSavingProfilesUnrestricted.Sanity.savedMeasure_idle' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpClassificationSavingProfilesUnrestricted.Sanity.saved_fails' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpClassificationSavingProfilesUnrestricted.Sanity.saved_guard' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpClassificationSavingProfilesUnrestricted.Sanity.saved_holds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpClassificationSavingProfilesUnrestricted.Sanity.saved_path2_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpClassificationSavingProfilesUnrestricted.Sanity.saving_profile_classification_nonvacuous' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpClassificationSavingProfilesUnrestricted.Sanity.saving_profiles_on_boxes_nonvacuous' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpClassificationSavingProfilesUnrestricted.Sanity.scaledBoxes_fails' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpClassificationSavingProfilesUnrestricted.Sanity.scaledBoxes_holds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpClassificationSavingProfilesUnrestricted.Sanity.sideRatios_fails' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpClassificationSavingProfilesUnrestricted.Sanity.sideRatios_holds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpClassificationSavingProfilesUnrestricted.Sanity.slabLambda_at_switch' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpClassificationSavingProfilesUnrestricted.Sanity.slabLambda_fails' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpClassificationSavingProfilesUnrestricted.Sanity.slabLambda_holds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpClassificationSavingProfilesUnrestricted.Sanity.slab_crossover_nonvacuous' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpClassificationSavingProfilesUnrestricted.Sanity.weaklyConverges_fails' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpClassificationSavingProfilesUnrestricted.Sanity.weaklyConverges_holds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpClassificationSavingProfilesUnrestricted.Sanity.weaklyConverges_mass' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpClassificationSavingProfilesUnrestricted.ScaledBoxes.exists_side_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpClassificationSavingProfilesUnrestricted.ScaledBoxes.limit_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpClassificationSavingProfilesUnrestricted.Setting.F_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpClassificationSavingProfilesUnrestricted.Setting.M_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpClassificationSavingProfilesUnrestricted.Setting.M_top' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpClassificationSavingProfilesUnrestricted.Setting.atom_cost' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpClassificationSavingProfilesUnrestricted.Setting.atom_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpClassificationSavingProfilesUnrestricted.Setting.ball_le_window' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpClassificationSavingProfilesUnrestricted.Setting.burn_most' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpClassificationSavingProfilesUnrestricted.Setting.cost_core' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpClassificationSavingProfilesUnrestricted.Setting.crude_phase' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpClassificationSavingProfilesUnrestricted.Setting.defended_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpClassificationSavingProfilesUnrestricted.Setting.dim_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpClassificationSavingProfilesUnrestricted.Setting.exists_limit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpClassificationSavingProfilesUnrestricted.Setting.exists_mesh' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpClassificationSavingProfilesUnrestricted.Setting.exists_time' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpClassificationSavingProfilesUnrestricted.Setting.finite_budget' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpClassificationSavingProfilesUnrestricted.Setting.finite_good' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpClassificationSavingProfilesUnrestricted.Setting.first_layer' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpClassificationSavingProfilesUnrestricted.Setting.ge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpClassificationSavingProfilesUnrestricted.Setting.grid_price' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpClassificationSavingProfilesUnrestricted.Setting.ignition' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpClassificationSavingProfilesUnrestricted.Setting.iso_limit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpClassificationSavingProfilesUnrestricted.Setting.iso_limit_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpClassificationSavingProfilesUnrestricted.Setting.limit_mem_profiles' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpClassificationSavingProfilesUnrestricted.Setting.limit_support' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpClassificationSavingProfilesUnrestricted.Setting.local_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpClassificationSavingProfilesUnrestricted.Setting.mass_tendsto' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpClassificationSavingProfilesUnrestricted.Setting.max_tendsto' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpClassificationSavingProfilesUnrestricted.Setting.mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpClassificationSavingProfilesUnrestricted.Setting.nM_small' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpClassificationSavingProfilesUnrestricted.Setting.nice' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpClassificationSavingProfilesUnrestricted.Setting.no_diffuse' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpClassificationSavingProfilesUnrestricted.Setting.patch_time' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpClassificationSavingProfilesUnrestricted.Setting.product_small' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpClassificationSavingProfilesUnrestricted.Setting.realize_profile' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpClassificationSavingProfilesUnrestricted.Setting.saved_bounded' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpClassificationSavingProfilesUnrestricted.Setting.scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpClassificationSavingProfilesUnrestricted.Setting.scale_div' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpClassificationSavingProfilesUnrestricted.Setting.scale_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpClassificationSavingProfilesUnrestricted.Setting.scale_top' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpClassificationSavingProfilesUnrestricted.Setting.side_ge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpClassificationSavingProfilesUnrestricted.Setting.sides' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpClassificationSavingProfilesUnrestricted.Setting.small_radius' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpClassificationSavingProfilesUnrestricted.Setting.supply' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpClassificationSavingProfilesUnrestricted.Setting.time_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpClassificationSavingProfilesUnrestricted.Setting.upper_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpClassificationSavingProfilesUnrestricted.Setting.volume_lower' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpClassificationSavingProfilesUnrestricted.Setting.volume_upper' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpClassificationSavingProfilesUnrestricted.Setting.window_near' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpClassificationSavingProfilesUnrestricted.Setting.window_sides' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpClassificationSavingProfilesUnrestricted.add_mem_up' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpClassificationSavingProfilesUnrestricted.ballCount_congr' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpClassificationSavingProfilesUnrestricted.ballCount_eq_ray' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpClassificationSavingProfilesUnrestricted.ballCount_logConc' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpClassificationSavingProfilesUnrestricted.ballCount_mono' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpClassificationSavingProfilesUnrestricted.ballCount_mono_side' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpClassificationSavingProfilesUnrestricted.ballCount_tendsto' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpClassificationSavingProfilesUnrestricted.ballCount_update' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpClassificationSavingProfilesUnrestricted.ballInt_update' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpClassificationSavingProfilesUnrestricted.boundary_ge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpClassificationSavingProfilesUnrestricted.boxVolume_continuous' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpClassificationSavingProfilesUnrestricted.boxVolume_le_cutVol' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpClassificationSavingProfilesUnrestricted.boxVolume_le_pow' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpClassificationSavingProfilesUnrestricted.boxVolume_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpClassificationSavingProfilesUnrestricted.bump_apply' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpClassificationSavingProfilesUnrestricted.bump_eq_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpClassificationSavingProfilesUnrestricted.bump_eq_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpClassificationSavingProfilesUnrestricted.bump_le_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpClassificationSavingProfilesUnrestricted.bump_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpClassificationSavingProfilesUnrestricted.burning_congr' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpClassificationSavingProfilesUnrestricted.burning_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpClassificationSavingProfilesUnrestricted.burning_outer_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpClassificationSavingProfilesUnrestricted.burning_repair_subset' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpClassificationSavingProfilesUnrestricted.burning_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpClassificationSavingProfilesUnrestricted.burning_subset' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpClassificationSavingProfilesUnrestricted.burning_succ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpClassificationSavingProfilesUnrestricted.card_blocked_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpClassificationSavingProfilesUnrestricted.card_box' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpClassificationSavingProfilesUnrestricted.card_cone_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpClassificationSavingProfilesUnrestricted.card_le_of_boundary_lt' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpClassificationSavingProfilesUnrestricted.card_le_ray' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpClassificationSavingProfilesUnrestricted.card_nbrs_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpClassificationSavingProfilesUnrestricted.card_nbrs_off_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpClassificationSavingProfilesUnrestricted.card_near_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpClassificationSavingProfilesUnrestricted.card_plus_enc_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpClassificationSavingProfilesUnrestricted.card_plus_inter_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpClassificationSavingProfilesUnrestricted.card_plus_pair' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpClassificationSavingProfilesUnrestricted.card_plus_singleton' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpClassificationSavingProfilesUnrestricted.card_plus_triple' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpClassificationSavingProfilesUnrestricted.card_reg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpClassificationSavingProfilesUnrestricted.card_saved_add_burning_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpClassificationSavingProfilesUnrestricted.card_sphere_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpClassificationSavingProfilesUnrestricted.card_squash' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpClassificationSavingProfilesUnrestricted.card_steps' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpClassificationSavingProfilesUnrestricted.climb' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpClassificationSavingProfilesUnrestricted.climb_stage' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpClassificationSavingProfilesUnrestricted.column_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpClassificationSavingProfilesUnrestricted.coneMass_succ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpClassificationSavingProfilesUnrestricted.cone_disjoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpClassificationSavingProfilesUnrestricted.cone_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpClassificationSavingProfilesUnrestricted.constant_budget' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpClassificationSavingProfilesUnrestricted.constant_escaping' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpClassificationSavingProfilesUnrestricted.continuousOn_of_strictMonoOn_surjOn' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpClassificationSavingProfilesUnrestricted.cost_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpClassificationSavingProfilesUnrestricted.countLimits_of_ratios' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpClassificationSavingProfilesUnrestricted.cutVol_eq_card' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpClassificationSavingProfilesUnrestricted.cutVol_le_boxVolume' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpClassificationSavingProfilesUnrestricted.cutVol_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpClassificationSavingProfilesUnrestricted.cutVol_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpClassificationSavingProfilesUnrestricted.cutVol_two_mul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpClassificationSavingProfilesUnrestricted.cut_core' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpClassificationSavingProfilesUnrestricted.cut_inner' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpClassificationSavingProfilesUnrestricted.cut_outer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpClassificationSavingProfilesUnrestricted.defended_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpClassificationSavingProfilesUnrestricted.density_facts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpClassificationSavingProfilesUnrestricted.enc_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpClassificationSavingProfilesUnrestricted.eq_beside' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpClassificationSavingProfilesUnrestricted.eq_sum_dirac' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpClassificationSavingProfilesUnrestricted.eventually_cellSet_subset' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpClassificationSavingProfilesUnrestricted.eventually_fits' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpClassificationSavingProfilesUnrestricted.eventually_mem_cellSet' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpClassificationSavingProfilesUnrestricted.excess_four' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpClassificationSavingProfilesUnrestricted.excess_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpClassificationSavingProfilesUnrestricted.excess_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpClassificationSavingProfilesUnrestricted.excess_two_labels' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpClassificationSavingProfilesUnrestricted.exists_doubling' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpClassificationSavingProfilesUnrestricted.exists_maxSaved' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpClassificationSavingProfilesUnrestricted.exists_max_profile' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpClassificationSavingProfilesUnrestricted.exists_median' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpClassificationSavingProfilesUnrestricted.exists_rank' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpClassificationSavingProfilesUnrestricted.exists_ratios' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpClassificationSavingProfilesUnrestricted.exists_scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpClassificationSavingProfilesUnrestricted.exists_schedule' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpClassificationSavingProfilesUnrestricted.exists_single' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpClassificationSavingProfilesUnrestricted.exists_subset_excess' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpClassificationSavingProfilesUnrestricted.fall' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpClassificationSavingProfilesUnrestricted.fall_stage' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpClassificationSavingProfilesUnrestricted.farCorner_isCorner' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpClassificationSavingProfilesUnrestricted.farCorner_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpClassificationSavingProfilesUnrestricted.finset_cost_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpClassificationSavingProfilesUnrestricted.fireLayer_subset' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpClassificationSavingProfilesUnrestricted.firstScale_isLeast' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpClassificationSavingProfilesUnrestricted.gridPoint_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpClassificationSavingProfilesUnrestricted.grid_cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpClassificationSavingProfilesUnrestricted.grid_overlap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpClassificationSavingProfilesUnrestricted.idle_legal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpClassificationSavingProfilesUnrestricted.ignition_mem_burning' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpClassificationSavingProfilesUnrestricted.integral_savedMeasure' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpClassificationSavingProfilesUnrestricted.interiorCount_corner' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpClassificationSavingProfilesUnrestricted.isCorner_of_interiorCount' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpClassificationSavingProfilesUnrestricted.iso_reg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpClassificationSavingProfilesUnrestricted.l1Dist_le_farCorner' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpClassificationSavingProfilesUnrestricted.l1Dist_le_radius' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpClassificationSavingProfilesUnrestricted.l1Dist_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpClassificationSavingProfilesUnrestricted.lay_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpClassificationSavingProfilesUnrestricted.lay_mono_side' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpClassificationSavingProfilesUnrestricted.lay_slab' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpClassificationSavingProfilesUnrestricted.lay_slab_bounds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpClassificationSavingProfilesUnrestricted.layerCount_eq_lay' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpClassificationSavingProfilesUnrestricted.le_card_ball' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpClassificationSavingProfilesUnrestricted.le_maxSaved_add' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpClassificationSavingProfilesUnrestricted.le_tri' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpClassificationSavingProfilesUnrestricted.logConc_ballInt' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpClassificationSavingProfilesUnrestricted.maps_squash' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpClassificationSavingProfilesUnrestricted.maxSaved_add_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpClassificationSavingProfilesUnrestricted.measurableSet_cellSet' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpClassificationSavingProfilesUnrestricted.measurableSet_forall_coord' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpClassificationSavingProfilesUnrestricted.measurableSet_limitSet' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpClassificationSavingProfilesUnrestricted.measureReal_le_integral_bump' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpClassificationSavingProfilesUnrestricted.mem_box' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpClassificationSavingProfilesUnrestricted.mem_box_update' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpClassificationSavingProfilesUnrestricted.mem_burning_succ' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpClassificationSavingProfilesUnrestricted.mem_cone' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpClassificationSavingProfilesUnrestricted.mem_defended' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpClassificationSavingProfilesUnrestricted.mem_defended_repair' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpClassificationSavingProfilesUnrestricted.mem_inner' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpClassificationSavingProfilesUnrestricted.mem_nbrs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpClassificationSavingProfilesUnrestricted.mem_outer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpClassificationSavingProfilesUnrestricted.mem_plus' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpClassificationSavingProfilesUnrestricted.mem_reg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpClassificationSavingProfilesUnrestricted.mem_repair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpClassificationSavingProfilesUnrestricted.mem_saved' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpClassificationSavingProfilesUnrestricted.mem_squash' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpClassificationSavingProfilesUnrestricted.mem_tri' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpClassificationSavingProfilesUnrestricted.mem_up' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpClassificationSavingProfilesUnrestricted.natAbs_le_of_sum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpClassificationSavingProfilesUnrestricted.natSub_cast_max' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpClassificationSavingProfilesUnrestricted.nd_cast' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpClassificationSavingProfilesUnrestricted.nd_comm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpClassificationSavingProfilesUnrestricted.nd_le_of_mem_burning' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpClassificationSavingProfilesUnrestricted.nd_self' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpClassificationSavingProfilesUnrestricted.nd_triangle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpClassificationSavingProfilesUnrestricted.niceDensity_of_ratios' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpClassificationSavingProfilesUnrestricted.one_sided' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpClassificationSavingProfilesUnrestricted.outer_split' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpClassificationSavingProfilesUnrestricted.patch_burn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpClassificationSavingProfilesUnrestricted.planState_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpClassificationSavingProfilesUnrestricted.plan_line' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpClassificationSavingProfilesUnrestricted.plan_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpClassificationSavingProfilesUnrestricted.plan_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpClassificationSavingProfilesUnrestricted.planeCard_congr' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpClassificationSavingProfilesUnrestricted.planeCard_mono' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpClassificationSavingProfilesUnrestricted.planeCard_squash' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpClassificationSavingProfilesUnrestricted.plug_a' depends on axioms: [propext]
+'SharpClassificationSavingProfilesUnrestricted.plug_eq_iff' depends on axioms: [propext, Quot.sound]
+'SharpClassificationSavingProfilesUnrestricted.plug_i' depends on axioms: [propext]
+'SharpClassificationSavingProfilesUnrestricted.plug_ne' depends on axioms: [propext]
+'SharpClassificationSavingProfilesUnrestricted.plug_zero_eq_iff' depends on axioms: [propext, Quot.sound]
+'SharpClassificationSavingProfilesUnrestricted.plus_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpClassificationSavingProfilesUnrestricted.prod_le_ballCount' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpClassificationSavingProfilesUnrestricted.prod_min_update' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpClassificationSavingProfilesUnrestricted.profileVolume_mono_of_limit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpClassificationSavingProfilesUnrestricted.profileVolume_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpClassificationSavingProfilesUnrestricted.profile_extremal' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpClassificationSavingProfilesUnrestricted.profile_mass_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpClassificationSavingProfilesUnrestricted.profile_univ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpClassificationSavingProfilesUnrestricted.quadratic_growth' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpClassificationSavingProfilesUnrestricted.radius_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpClassificationSavingProfilesUnrestricted.radius_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpClassificationSavingProfilesUnrestricted.radius_slab_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpClassificationSavingProfilesUnrestricted.rank2_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpClassificationSavingProfilesUnrestricted.rank2_inj' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpClassificationSavingProfilesUnrestricted.rank2_neighbour_lt' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpClassificationSavingProfilesUnrestricted.rank2_sum_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpClassificationSavingProfilesUnrestricted.rank2_surj' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpClassificationSavingProfilesUnrestricted.ratio_eventually_ge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpClassificationSavingProfilesUnrestricted.ratio_macroscopic' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpClassificationSavingProfilesUnrestricted.ratio_second' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpClassificationSavingProfilesUnrestricted.ratio_update' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpClassificationSavingProfilesUnrestricted.ray_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpClassificationSavingProfilesUnrestricted.ray_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpClassificationSavingProfilesUnrestricted.ray_mono_side' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpClassificationSavingProfilesUnrestricted.ray_mul_lay' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpClassificationSavingProfilesUnrestricted.ray_slab' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpClassificationSavingProfilesUnrestricted.ray_slab_bounds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpClassificationSavingProfilesUnrestricted.reach' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpClassificationSavingProfilesUnrestricted.realize_finite' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpClassificationSavingProfilesUnrestricted.realize_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpClassificationSavingProfilesUnrestricted.reg_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpClassificationSavingProfilesUnrestricted.repair_eq_of_legal' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpClassificationSavingProfilesUnrestricted.repair_legal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpClassificationSavingProfilesUnrestricted.repair_subset' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpClassificationSavingProfilesUnrestricted.savedMeasure_univ' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpClassificationSavingProfilesUnrestricted.saved_card_le_maxSaved' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpClassificationSavingProfilesUnrestricted.scale_isLittleO' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpClassificationSavingProfilesUnrestricted.scale_product_small' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpClassificationSavingProfilesUnrestricted.scale_spec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpClassificationSavingProfilesUnrestricted.scale_tendsto' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpClassificationSavingProfilesUnrestricted.scale_volume' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpClassificationSavingProfilesUnrestricted.sh_fst' does not depend on any axioms
+'SharpClassificationSavingProfilesUnrestricted.sh_index_injective' depends on axioms: [propext, Quot.sound]
+'SharpClassificationSavingProfilesUnrestricted.sh_injective' depends on axioms: [propext, Quot.sound]
+'SharpClassificationSavingProfilesUnrestricted.sh_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpClassificationSavingProfilesUnrestricted.sh_ne' depends on axioms: [propext]
+'SharpClassificationSavingProfilesUnrestricted.sh_self' depends on axioms: [propext]
+'SharpClassificationSavingProfilesUnrestricted.single_mem_cone' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpClassificationSavingProfilesUnrestricted.slabC_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpClassificationSavingProfilesUnrestricted.slabC_scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpClassificationSavingProfilesUnrestricted.slabL_strictMono' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpClassificationSavingProfilesUnrestricted.slabLambda_not_power' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpClassificationSavingProfilesUnrestricted.slabLambda_of_ge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpClassificationSavingProfilesUnrestricted.slabRadius_spec' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpClassificationSavingProfilesUnrestricted.slab_ball_asymptotic' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpClassificationSavingProfilesUnrestricted.slab_firstLayer' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpClassificationSavingProfilesUnrestricted.slab_thick' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpClassificationSavingProfilesUnrestricted.slab_thin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpClassificationSavingProfilesUnrestricted.slice_le_outer' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpClassificationSavingProfilesUnrestricted.square_small' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpClassificationSavingProfilesUnrestricted.squash_inRay' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpClassificationSavingProfilesUnrestricted.squash_neighbour' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpClassificationSavingProfilesUnrestricted.step_add_single' depends on axioms: [propext]
+'SharpClassificationSavingProfilesUnrestricted.sum_exchange' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpClassificationSavingProfilesUnrestricted.sum_limit_lower' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpClassificationSavingProfilesUnrestricted.sum_limit_upper' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpClassificationSavingProfilesUnrestricted.sum_plug' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpClassificationSavingProfilesUnrestricted.sum_update_vertex' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpClassificationSavingProfilesUnrestricted.sum_vertex' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpClassificationSavingProfilesUnrestricted.supply_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpClassificationSavingProfilesUnrestricted.tendsto_ballCount_aux' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpClassificationSavingProfilesUnrestricted.tendsto_ball_atom' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpClassificationSavingProfilesUnrestricted.tendsto_floor_mul_div' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpClassificationSavingProfilesUnrestricted.tendsto_min_div' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpClassificationSavingProfilesUnrestricted.total_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpClassificationSavingProfilesUnrestricted.total_squash_lt' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpClassificationSavingProfilesUnrestricted.translate_count' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpClassificationSavingProfilesUnrestricted.tri_excess' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpClassificationSavingProfilesUnrestricted.tri_excess_values' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpClassificationSavingProfilesUnrestricted.tri_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpClassificationSavingProfilesUnrestricted.tri_subset_plus' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpClassificationSavingProfilesUnrestricted.tri_succ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpClassificationSavingProfilesUnrestricted.truncated_volume_ge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpClassificationSavingProfilesUnrestricted.unburnt_inner_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpClassificationSavingProfilesUnrestricted.unburnt_window_step' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpClassificationSavingProfilesUnrestricted.uniform_growth' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpClassificationSavingProfilesUnrestricted.units_cancel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpClassificationSavingProfilesUnrestricted.up_dim_four' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpClassificationSavingProfilesUnrestricted.up_dim_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpClassificationSavingProfilesUnrestricted.up_first_layer' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpClassificationSavingProfilesUnrestricted.up_large' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpClassificationSavingProfilesUnrestricted.up_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpClassificationSavingProfilesUnrestricted.up_radius_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpClassificationSavingProfilesUnrestricted.up_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpClassificationSavingProfilesUnrestricted.up_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpClassificationSavingProfilesUnrestricted.volume_cellSet' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpClassificationSavingProfilesUnrestricted.volume_levelSet' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpClassificationSavingProfilesUnrestricted.volume_limitSet' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpClassificationSavingProfilesUnrestricted.volume_limitSet_ne_top' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpClassificationSavingProfilesUnrestricted.volume_triangle' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpClassificationSavingProfilesUnrestricted.win_side_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpClassificationSavingProfilesUnrestricted.window_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpClassificationSavingProfilesUnrestricted.window_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpClassificationSavingProfilesUnrestricted.window_step' depends on axioms: [propext, Classical.choice, Quot.sound]

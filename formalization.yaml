@@ -1,0 +1,267 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/mathlib-initiative/formalization.yaml/main/schema/formalization.schema.json
+version: v0.4
+project:
+  name: Saving profiles of escaping fires on lattice boxes
+  description: A fire starts at one vertex of a d-dimensional lattice box. In every turn a limited number
+    of vertices anywhere may be defended, then the fire spreads to all undefended neighbours. Under scaling
+    hypotheses that the theorems state in full, we classify the weak subsequential limits of the normalized
+    counting measures of the saved vertices over all sequences of strategies under which the fire escapes,
+    if one exists. They are exactly the countable sums of point masses satisfying an explicit budget inequality
+    at every distance from the ignition. This gives the sharp maximum of the limiting normalized number saved.
+    For constant numbers of firefighters we find, under further hypotheses, the asymptotic maximum at small
+    strengths for d >= 3 and the exact maximum at larger strengths in large boxes. For slabs n x n x w with
+    one firefighter, w tending to infinity, w = o(n) and ignition/n converging, we find an explicit crossover
+    at thickness order sqrt(n). Lean proves 7 of 7 compared statements. Generated and checked by AI systems.
+    No human mathematician has yet refereed the proof. https://mathdiscoveries.org/results/firefighting-saving-profiles-on-lattice-boxes
+  authors:
+  - Tyler B. Hughes
+  license: Apache-2.0
+  responsible_maintainers:
+  - Tyler B. Hughes
+classification:
+  arxiv:
+  - math.CO
+  - math.PR
+  msc2020:
+  - 05C57
+  - 05C35
+  - 60B10
+sources:
+- title: Saving profiles of escaping fires on lattice boxes
+  authors:
+  - Tyler B. Hughes
+  id: https://mathdiscoveries.org/results/firefighting-saving-profiles-on-lattice-boxes
+  type: paper
+  location: https://mathdiscoveries.org/results/firefighting-saving-profiles-on-lattice-boxes
+  relationship: formalizes
+  author_endorsement: participated
+  note: Companion paper with the written proof. The package formalizes its results in seven compared theorems.
+    Generated and checked by AI systems. No human mathematician has yet refereed the proof.
+- title: Firefighting with a distance-based restriction
+  authors:
+  - Andrea C. Burgess
+  - John Marcoux
+  - David A. Pike
+  id: https://doi.org/10.1016/j.dam.2025.08.026
+  type: paper
+  location: Discrete Applied Mathematics 378 (2026), 480-491
+  relationship: background
+  author_endorsement: n/a
+  note: 'The work from which this study started. It treats firefighters who can move only a bounded distance
+    per turn, on infinite two-dimensional grids. The text read is the preprint, arXiv:2204.01908v2.'
+- title: Fire control on graphs
+  authors:
+  - Ping Wang
+  - Stephanie A. Moeller
+  id: https://combinatorialpress.com/article/jcmcc/Volume%20041/vol-041-paper%203.pdf
+  type: paper
+  location: Theorem 4.4; Journal of Combinatorial Mathematics and Combinatorial Computing 41 (2002), 19-34
+  relationship: adapts
+  author_endorsement: n/a
+  note: 'Theorem 4.4: in a regular graph of degree r, r - 1 firefighters per turn contain a fire in two turns.
+    The first part of exact_next_strengths adapts this strategy (plan_two in the library) to boxes in dimension
+    d >= 2 with every side tending to infinity. If exactly f >= 1 coordinates of the ignition recede from
+    both ends and the others are endpoints for every n >= 1, then with d + f - 1 firefighters exactly two
+    vertices burn under an optimal strategy for all large n.'
+- title: Fire containment in grids of dimension three and higher
+  authors:
+  - Mike Develin
+  - Stephen G. Hartke
+  id: https://doi.org/10.1016/j.dam.2007.06.002
+  type: paper
+  location: Discrete Applied Mathematics 155 (2007), 2257-2268; Theorems 2, 6 and 10
+  relationship: adapts
+  author_endorsement: n/a
+  note: 'Theorem 6: in the infinite d-dimensional grid with d >= 3, 2d - 1 firefighters per turn are needed
+    to contain a fire that starts at one vertex. Its proof, by Theorem 2, follows the layers of the fire and
+    keeps account of firefighters placed in advance. The first part of constant_strength_escape_and_optimum
+    adapts this method to scaled boxes with d >= 3, all sides tending to infinity, n^2 = o(|Q_n|), at least
+    f coordinates of the ignition receding from both ends and 1 <= k <= d + f - 2 firefighters. For all large
+    n and all turns t beyond a fixed threshold, at least min(t^2/4, |Q_n|/2) vertices burn (uniform_growth
+    in the library). Theorem 10 bounds the number of vertices that one firefighter saves in an n x n x n box
+    by O(n^2). Theorems are numbered as in the preprint, arXiv:math/0409195v1.'
+- title: Compressions and isoperimetric inequalities
+  authors:
+  - Béla Bollobás
+  - Imre Leader
+  id: https://doi.org/10.1016/0097-3165(91)90021-8
+  type: paper
+  location: Journal of Combinatorial Theory, Series A 56 (1991), 47-62
+  relationship: adapts
+  author_endorsement: n/a
+  note: The written proof uses the vertex-isoperimetric theorem of Bollobás and Leader for finite products
+    of paths, as quoted in Otachi and Suda, Theorem 2.5, to prove its bound (6). Lean does not prove that theorem.
+    It proves the path times ray bound rank2_neighbour_lt by counting columns and uses plane compressions to
+    prove, for d >= 2, the weaker bound one_sided with a radius shift of 2(d - 1). We consulted secondary
+    statements and reviews only for this original.
+- title: Bandwidth of the product of n paths
+  authors:
+  - Hosien S. Moghadam
+  id: https://zbmath.org/1093.05061
+  type: paper
+  location: Congressus Numerantium 173 (2005), 3-15
+  relationship: adapts
+  author_endorsement: n/a
+  note: The written proof uses the vertex-isoperimetric theorem of Moghadam for finite products
+    of paths, as quoted in Otachi and Suda, Theorem 2.5, to prove its bound (6). Lean does not prove that theorem.
+    It proves the path times ray bound rank2_neighbour_lt by counting columns and uses plane compressions to
+    prove, for d >= 2, the weaker bound one_sided with a radius shift of 2(d - 1). We consulted secondary
+    statements and reviews only for this original.
+- title: Bandwidth and pathwidth of three-dimensional grids
+  authors:
+  - Yota Otachi
+  - Ryohei Suda
+  id: https://arxiv.org/abs/1101.0964
+  type: paper
+  location: Theorem 2.5; Discrete Mathematics 311 (2011), 881-887
+  relationship: adapts
+  author_endorsement: n/a
+  note: 'Theorem 2.5 is the form of the vertex-isoperimetric theorem that the written proof quotes. Lean proves
+    the weaker bound one_sided in its place. Journal version: doi:10.1016/j.disc.2011.02.019.'
+- title: Firefighting on square, hexagonal, and triangular grids
+  authors:
+  - Tomáš Gavenčiak
+  - Jan Kratochvíl
+  - Paweł Prałat
+  id: https://arxiv.org/abs/1305.7076
+  type: paper
+  location: Discrete Mathematics 337 (2014), 142-155
+  relationship: background
+  author_endorsement: n/a
+  note: 'Bounds on the surviving rate of two-dimensional grids with one firefighter. Journal version: doi:10.1016/j.disc.2014.06.020.'
+- title: Multi-layered planar firefighting
+  authors:
+  - Arye Deutsch
+  - Ohad Noy Feldheim
+  - Rani Hod
+  id: https://doi.org/10.1016/j.disc.2022.113103
+  type: paper
+  location: Theorem 1; Discrete Mathematics 345 (2022), 113103
+  relationship: background
+  author_endorsement: n/a
+  note: 'Critical protection rates for infinite planar grids with a fixed number of layers. Theorem 1 is
+    numbered as in the preprint, arXiv:2105.03759v1.'
+- title: Online Firefighting on Grids
+  authors:
+  - Marc Demange
+  - David Ellison
+  - Raffaella Gentilini
+  id: https://arxiv.org/abs/1907.07450
+  type: paper
+  location: Theorems 1 and 2; arXiv:1907.07450
+  relationship: background
+  author_endorsement: n/a
+  note: Containment on the infinite square grid when the numbers of firefighters are revealed over time.
+- title: How to cool a grid
+  authors:
+  - Anthony Bonato
+  id: https://arxiv.org/abs/2612.06458
+  type: paper
+  location: arXiv:2612.06458
+  relationship: background
+  author_endorsement: n/a
+  note: Uses vertex isoperimetry on grids for another spreading process, graph cooling, which has no firefighters.
+lean:
+  version: leanprover/lean4:v4.35.0
+  mathlib_version: v4.35.0
+  target: SharpClassificationSavingProfilesUnrestricted
+  challenge_file: Challenge.lean
+  solution_file: Solution.lean
+  comparator_config: comparator.json
+  verify_file: SharpClassificationSavingProfilesUnrestricted/Verify.lean
+  sanity_file: SharpClassificationSavingProfilesUnrestricted/Sanity.lean
+verification:
+  status: verified
+  compared_theorems: 7
+  exact_claims: 12
+  total_claims: 12
+  sorry_count: 0
+  native_decide_count: 0
+  axioms:
+  - propext
+  - Classical.choice
+  - Quot.sound
+  human_refereed: false
+  disclosure: Generated and checked by AI systems. No human mathematician has yet refereed the proof.
+related_formalizations: []
+status:
+  scope: All 7 compared statements, which cover all 11 parts of the result. The audit counts
+    12 claims because it grades the exact next strengths twice, as a part of saving_profiles_on_boxes and
+    in the more general form of exact_next_strengths. The counts and axioms here are those of the library. Challenge.lean contains the statements with placeholders for the proofs.
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms:
+  - propext
+  - Classical.choice
+  - Quot.sound
+automation:
+  methods:
+  - method: agent
+    models: []
+    framework: Lean 4 and Mathlib
+    tool_setup: An AI system wrote the statements, library and proofs. Lean checks the proofs and reports
+      their axioms.
+    prompting_notes: The model worked from the written statement and the written proof.
+  spend_usd: not tracked
+  notes: The human author built and operated the automated workflow and oversees release decisions. AI systems
+    handled mathematical discovery, proof drafting and the Lean 4 formalization. The models used for discovery
+    and for the written proof are not recorded in this file. The mechanical checking was done by the Lean
+    4 kernel through lake build, and Verify.lean reports the axioms of the declarations of the library that
+    it lists. Challenge.lean, Solution.lean and comparator.json are the input for the Palomar Comparator.
+fidelity:
+  divergences: The macroscopic coordinates may be in any positions, so no permutation of the coordinates is
+    made. Sequences are indexed by the natural numbers, and hypotheses at a single index are asked only for
+    n >= 1. The exact formulas are written as sums instead of differences.
+review:
+  status: unchecked
+  reviewers: []
+  notes: No human mathematician has yet refereed the proof.
+alignment:
+  namespace: SharpClassificationSavingProfilesUnrestricted
+  theorems:
+  - name: first_scale_and_ratio_subsequence
+    informal: 'Let d >= 2, let the sides N_{i,n} divided by n converge to a_i with some a_i > 0, let the ignition
+      divided by n converge to z, and let the allowances g_n, the scale M_n and the limit F satisfy the budget
+      hypotheses: M_n > 0 tends to infinity, n M_n = o(|Q_n|), the allowances through turn floor(un) divided
+      by M_n tend to F(u) for every u >= 0, and F is continuous and nondecreasing with F(0) = 0. For all large
+      n the equation V_n(t)/t = M_n has a smallest solution T_n >= 1. Along some subsequence all ratios N_{i,n}/T_n
+      converge in [0, infinity].'
+  - name: layer_density_bijection
+    informal: Under the hypotheses of first_scale_and_ratio_subsequence, if the ratios N_{i,n}/T_n converge
+      to alpha_i in [0, infinity], then at least two alpha_i are infinite, V has derivative A on [0, infinity),
+      which is a right derivative at 0, and A is a continuous strictly increasing bijection of [0, infinity)
+      onto itself.
+  - name: saving_profile_classification
+    informal: Under the hypotheses of layer_density_bijection, suppose that a legal escaping sequence exists.
+      Then the weak subsequential limits of the saved measures over all legal escaping sequences are exactly
+      the countable sums of point masses H_{q(x)}(b_x) at distinct points x of the limiting box with b_x >
+      0, where the b_x with |x - z|_1 <= r add up to at most F(r) for every r >= 0. Each of them is the limit
+      along the full sequence of one legal escaping sequence. The normalized number saved by a legal escaping
+      sequence is at most H_0(F(R)) + epsilon for every epsilon > 0 and all large n, and some legal escaping
+      sequence attains H_0(F(R)) in the limit. If F(R) > 0, every limit of mass H_0(F(R)) is a point mass
+      at one corner x of the limiting box with F(|x - z|_1) = F(R).
+  - name: constant_strength_escape_and_optimum
+    informal: Let d >= 3, let the sides and the ignition divided by n converge as above, let all sides tend
+      to infinity, let n^2 = o(|Q_n|), let at least f coordinates of the ignition recede from both ends, and
+      let 1 <= k <= d + f - 2. With k firefighters per turn every legal sequence escapes for M_n = n, and
+      the budget hypotheses hold with F(r) = kr. If the side ratios converge, S_n/(T_n n) tends to H_0(kR)
+      and the limits of the saved measures are as in saving_profile_classification. Without that convergence,
+      S_n is asymptotic to the number of vertices with coordinate sum at most h_n, where h_n is the smallest
+      sum whose layer has at least kRn vertices. Every weak subsequential limit of the saved measures of a
+      legal sequence that saves (1 + o(1)) S_n vertices is a positive point mass at one corner at distance
+      R from z.
+  - name: exact_next_strengths
+    informal: Let d >= 2, let all sides tend to infinity, and let exactly f coordinates of the ignition recede
+      from both ends while every other coordinate is an endpoint for every n >= 1. For all large n, S_n =
+      |Q_n| - 2 if f >= 1 and k = d + f - 1, S_n = |Q_n| - 1 - min_i(N_{i,n} - 1) if f = 0 and k = d - 1,
+      and S_n = |Q_n| - 1 if k >= d + f.
+  - name: slab_crossover
+    informal: For the slabs P_n x P_n x P_w with w >= 1 tending to infinity and w = o(n), one firefighter
+      per turn and an ignition s_n with s_n/n converging to z, let b = R. Then S_n is asymptotic to n^(3/2)
+      Lambda_b(w/sqrt(n)). It is asymptotic to b^2 n^2/(2w) if w/sqrt(n) tends to 0, and to (sqrt(2)/3) b^(3/2)
+      n^(3/2) if w/sqrt(n) >= sqrt(2b) for all large n. On 0 < c <= sqrt(2b) the function Lambda_b is not
+      a constant times a power of c.
+  - name: saving_profiles_on_boxes
+    informal: 'The six statements above in one theorem, each part under its own hypotheses. The exact values
+      at the next strengths are stated there under further hypotheses: the convergence of the sides and of
+      the ignition divided by n as in the first statement, d >= 3 and n^2 = o(|Q_n|).'
