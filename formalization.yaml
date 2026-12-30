@@ -1,7 +1,7 @@
 # yaml-language-server: $schema=https://raw.githubusercontent.com/mathlib-initiative/formalization.yaml/main/schema/formalization.schema.json
 version: v0.4
 project:
-  name: Saving profiles of escaping fires on lattice boxes
+  name: "Firefighting saving profiles on lattice boxes"
   description: A fire starts at one vertex of a d-dimensional lattice box. In every turn a limited number
     of vertices anywhere may be defended, then the fire spreads to all undefended neighbours. Under scaling
     hypotheses that the theorems state in full, we classify the weak subsequential limits of the normalized
@@ -27,7 +27,7 @@ classification:
   - 05C35
   - 60B10
 sources:
-- title: Saving profiles of escaping fires on lattice boxes
+- title: "Firefighting saving profiles on lattice boxes"
   authors:
   - Tyler B. Hughes
   id: "https://doi.org/10.5281/zenodo.25722401"

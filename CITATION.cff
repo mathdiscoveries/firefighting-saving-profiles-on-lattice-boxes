@@ -1,7 +1,7 @@
 cff-version: 1.2.0
 type: software
 message: "If you use or cite this Lean 4 formalization, please cite it using the metadata below."
-title: "Saving profiles of escaping fires on lattice boxes"
+title: "Firefighting saving profiles on lattice boxes"
 authors:
   - family-names: "Hughes"
     given-names: "Tyler B."

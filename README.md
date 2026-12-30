@@ -1,4 +1,4 @@
-# Saving profiles of escaping fires on lattice boxes (Lean 4)
+# Firefighting saving profiles on lattice boxes (Lean 4)
 
 > **Disclosure:** Generated and checked by AI systems. No human mathematician has yet refereed the proof.
 

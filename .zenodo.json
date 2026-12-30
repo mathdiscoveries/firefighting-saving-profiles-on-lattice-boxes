@@ -5,7 +5,7 @@
       "orcid": "0000-0001-6221-9014"
     }
   ],
-  "title": "Saving profiles of escaping fires on lattice boxes",
+  "title": "Firefighting saving profiles on lattice boxes",
   "description": "A fire starts at one vertex of a d-dimensional lattice box. In every turn a limited number of vertices anywhere may be defended, then the fire spreads to all undefended neighbours. Under scaling hypotheses that the theorems state in full, we classify the weak subsequential limits of the normalized counting measures of the saved vertices over all sequences of strategies under which the fire escapes, if one exists. They are exactly the countable sums of point masses satisfying an explicit budget inequality at every distance from the ignition. This gives the sharp maximum of the limiting normalized number saved. For constant numbers of firefighters we find, under further hypotheses, the asymptotic maximum at small strengths for d >= 3 and the exact maximum at larger strengths in large boxes. For slabs n x n x w with one firefighter, w tending to infinity, w = o(n) and ignition/n converging, we find an explicit crossover at thickness order sqrt(n). Lean proves 7 of 7 compared statements. Generated and checked by AI systems. No human mathematician has yet refereed the proof.",
   "upload_type": "software",
   "access_right": "open",
